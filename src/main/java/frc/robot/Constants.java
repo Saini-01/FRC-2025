@@ -34,4 +34,7 @@ public final class Constants {
     /** Replaying from a log file. */
     REPLAY
   }
+
+  public static final int elevatorLeft = 0;
+  public static final int elevatorRight = 0;
 }
