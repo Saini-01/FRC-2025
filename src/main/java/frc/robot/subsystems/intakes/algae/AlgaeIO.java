@@ -1,6 +1,3 @@
 package frc.robot.subsystems.intakes.algae;
 
-public interface AlgaeIO {
-
-    
-} 
+public interface AlgaeIO {}

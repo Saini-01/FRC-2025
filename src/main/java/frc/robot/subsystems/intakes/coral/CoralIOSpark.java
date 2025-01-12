@@ -1,5 +1,3 @@
 package frc.robot.subsystems.intakes.coral;
 
-public class CoralIOSpark implements CoralIO {
-    
-}
+public class CoralIOSpark implements CoralIO {}
