@@ -15,7 +15,7 @@ public class Elevator extends SubsystemBase {
   @Override
   public void periodic() {
     mElevator.updateInputs(elevatorInputs);
-    Logger.processInputs("Shooter/Shooter", elevatorInputs);
+    Logger.processInputs("Elevator/Elevator", elevatorInputs);
   }
 
   public void stop() {
