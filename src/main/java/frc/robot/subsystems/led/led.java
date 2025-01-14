@@ -5,14 +5,14 @@ import edu.wpi.first.wpilibj.AddressableLEDBuffer;
 import edu.wpi.first.wpilibj2.command.SubsystemBase;
 import org.littletonrobotics.junction.Logger;
 
-public class led extends SubsystemBase {
+public class LED extends SubsystemBase {
 
   AddressableLED m_led = new AddressableLED(0);
   AddressableLEDBuffer m_ledBuffer = new AddressableLEDBuffer(350);
   int m_rainbowFirstPixelHue = 0;
   String colorVal;
 
-  public led() {
+  public LED() {
     m_led.setLength(m_ledBuffer.getLength());
     for (var i = 0; i < m_ledBuffer.getLength(); i++) {
       m_rainbowFirstPixelHue %= 180;
