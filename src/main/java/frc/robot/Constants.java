@@ -37,4 +37,6 @@ public final class Constants {
 
   public static final int elevatorLeft = 0;
   public static final int elevatorRight = 0;
+  public static final int limitSwitchBottom = 0;
+  public static final int limitSwitchTop = 0;
 }
