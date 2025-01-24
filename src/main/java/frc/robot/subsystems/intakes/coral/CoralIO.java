@@ -1,11 +1,9 @@
 package frc.robot.subsystems.intakes.coral;
 
-
 import org.littletonrobotics.junction.AutoLog;
 
 public interface CoralIO {
     @AutoLog
-
     public static class CoralIOInputs {
         public double speed = 0.0;
     }
