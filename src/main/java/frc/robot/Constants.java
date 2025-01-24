@@ -39,4 +39,7 @@ public final class Constants {
   public static final int elevatorRight = 0;
   public static final int limitSwitchBottom = 0;
   public static final int limitSwitchTop = 0;
+  public static final int coralLeft = 0;
+  public static final int coralRight = 0;
+  public static final int coralSpeed = 0;
 }
