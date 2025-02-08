@@ -35,8 +35,8 @@ public final class Constants {
     REPLAY
   }
 
-  public static final int elevatorLeft = 0;
-  public static final int elevatorRight = 0;
+  public static final int elevatorLeft = 40;
+  public static final int elevatorRight = 41;
   public static final int limitSwitchBottom = 0;
   public static final int limitSwitchTop = 0;
 }

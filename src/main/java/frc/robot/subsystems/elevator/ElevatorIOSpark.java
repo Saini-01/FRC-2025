@@ -12,28 +12,27 @@ import com.revrobotics.spark.SparkMax;
 import com.revrobotics.spark.config.ClosedLoopConfig.FeedbackSensor;
 import com.revrobotics.spark.config.SparkBaseConfig.IdleMode;
 import com.revrobotics.spark.config.SparkMaxConfig;
-import edu.wpi.first.wpilibj.DigitalInput;
 import frc.robot.Constants;
 
 public class ElevatorIOSpark implements ElevatorIO {
   private final SparkBase elevatorMotorLeft;
   private final SparkBase elevatorMotorRight;
   private final SparkClosedLoopController elevatorMotorLeftController;
-  private final DigitalInput limitSwitchBottom;
-  private final DigitalInput limitSwitchTop;
-
-  public ElevatorIOSpark() {
-    //Create both SparkMax motor controllers
+    // private final DigitalInput limitSwitchBottom;
+    // private final DigitalInput limitSwitchTop;
+  
+    public ElevatorIOSpark() {
+    // Create both SparkMax motor controllers
     elevatorMotorLeft = new SparkMax(Constants.elevatorLeft, MotorType.kBrushless);
     elevatorMotorRight = new SparkMax(Constants.elevatorRight, MotorType.kBrushless);
 
-    //Config for left elevator motor controller
+    // Config for left elevator motor controller
     var elevatorMotorLeftConfig = new SparkMaxConfig();
     elevatorMotorLeftConfig.idleMode(IdleMode.kBrake);
-    elevatorMotorLeftConfig.closedLoop.pidf(0.05, 0.0, 0.0, 0.0);
-    elevatorMotorLeftConfig.closedLoop.feedbackSensor(FeedbackSensor.kAlternateOrExternalEncoder);
+    elevatorMotorLeftConfig.closedLoop.pid(0.5, 0.0, 0.0);
+    elevatorMotorLeftConfig.closedLoop.feedbackSensor(FeedbackSensor.kPrimaryEncoder);
 
-    //Safely apply config to motor controller 
+    // Safely apply config to motor controller
     tryUntilOk(
         elevatorMotorLeft,
         5,
@@ -43,13 +42,13 @@ public class ElevatorIOSpark implements ElevatorIO {
                 ResetMode.kResetSafeParameters,
                 PersistMode.kPersistParameters));
 
-    //Config for right elevator motor controller
+    // Config for right elevator motor controller
     var elevatorMotorRightConfig = new SparkMaxConfig();
     elevatorMotorRightConfig.follow(elevatorMotorLeft);
     elevatorMotorRightConfig.idleMode(IdleMode.kBrake);
-    elevatorMotorRightConfig.closedLoop.pidf(0.05, 0.0, 0.0, 0.0);
+    elevatorMotorRightConfig.closedLoop.pid(0.5, 0.0, 0.0);
 
-    //Safely apply config to motor controller
+    // Safely apply config to motor controller
     tryUntilOk(
         elevatorMotorRight,
         5,
@@ -59,32 +58,35 @@ public class ElevatorIOSpark implements ElevatorIO {
                 ResetMode.kResetSafeParameters,
                 PersistMode.kPersistParameters));
 
-    //Get PID controller for only left motor controller as right motor controller blindly mimics left motor controller
+    // Get PID controller for only left motor controller as right motor controller blindly mimics
+    // left motor controller
     elevatorMotorLeftController = elevatorMotorLeft.getClosedLoopController();
 
-    //Initialize limit switches
-    limitSwitchBottom = new DigitalInput(Constants.limitSwitchBottom);
-    limitSwitchTop = new DigitalInput(Constants.limitSwitchTop);
+    // Initialize limit switches
+    // limitSwitchBottom = new DigitalInput(Constants.limitSwitchBottom);
+    // limitSwitchTop = new DigitalInput(Constants.limitSwitchTop);
   }
 
   public void goTo(double setpoint) {
     var currentVal = elevatorMotorLeft.getEncoder().getPosition();
-    if ((currentVal < setpoint) && limitSwitchTop.get()) {
+    if ((currentVal < setpoint)) {
+      // if ((currentVal < setpoint) && limitSwitchTop.get()) {
       // trying to go up but already hit top limit switch, do nothing
       elevatorMotorLeft.stopMotor();
       elevatorMotorRight.stopMotor();
-    } else if ((currentVal > setpoint) && limitSwitchBottom.get()) {
+    } else if ((currentVal > setpoint)) {
+      // } else if ((currentVal > setpoint) && limitSwitchBottom.get()) {
       // trying to go down but already hit lower limit switch, do nothing
       elevatorMotorLeft.stopMotor();
       elevatorMotorRight.stopMotor();
     } else {
-      //Go to setpoint using PID 
+      // Go to setpoint using PID
       elevatorMotorLeftController.setReference(setpoint, ControlType.kMAXMotionPositionControl);
     }
   }
 
   public void stop() {
-    //Stop motors
+    // Stop motors
     elevatorMotorLeft.stopMotor();
     elevatorMotorRight.stopMotor();
   }
