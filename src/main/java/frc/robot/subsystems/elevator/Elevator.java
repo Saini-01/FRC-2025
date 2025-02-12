@@ -22,6 +22,14 @@ public class Elevator extends SubsystemBase {
     mElevator.stop();
   }
 
+  public void goUp() {
+    mElevator.goUp();
+  }
+
+  public void goDown() {
+    mElevator.goDown();
+  }
+
   public void setPosition(double position) {
     mElevator.goTo(position);
   }

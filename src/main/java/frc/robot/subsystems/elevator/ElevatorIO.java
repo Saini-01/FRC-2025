@@ -13,4 +13,8 @@ public interface ElevatorIO {
   public default void goTo(double setpoint) {}
 
   public default void stop() {}
+
+  public default void goUp() {}
+
+  public default void goDown() {}
 }

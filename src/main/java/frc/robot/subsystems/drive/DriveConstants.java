@@ -45,13 +45,13 @@ public class DriveConstants {
 
   public static final int frontLeftDriveCanId = 31;
   public static final int backLeftDriveCanId = 20;
-  public static final int frontRightDriveCanId = 18;
+  public static final int frontRightDriveCanId = 22;
   public static final int backRightDriveCanId = 30;
 
   public static final int frontLeftTurnCanId = 7;
   public static final int backLeftTurnCanId = 17;
-  public static final int frontRightTurnCanId = 16;
-  public static final int backRightTurnCanId = 62;
+  public static final int frontRightTurnCanId = 18;
+  public static final int backRightTurnCanId = 29;
 
   // Drive motor configuration
   public static final int driveMotorCurrentLimit = 50;
@@ -83,11 +83,11 @@ public class DriveConstants {
 
   // Turn encoder configuration
   public static final boolean turnEncoderInverted = false;
-  public static final double turnEncoderPositionFactor = (-2.0 * Math.PI); // Rotations -> Radians
-  public static final double turnEncoderVelocityFactor = (-2.0 * Math.PI) / 60.0; // RPM -> Rad/Sec
+  public static final double turnEncoderPositionFactor = (2.0 * Math.PI); // Rotations -> Radians
+  public static final double turnEncoderVelocityFactor = (2.0 * Math.PI) / 60.0; // RPM -> Rad/Sec
 
   // Turn PID configuration
-  public static final double turnKp = 2.0;
+  public static final double turnKp = 0.0;
   public static final double turnKd = 0.0;
   public static final double turnSimP = 8.0;
   public static final double turnSimD = 0.0;
