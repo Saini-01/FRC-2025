@@ -126,7 +126,7 @@ public class RobotContainer {
             drive,
             () -> -controller.getLeftY(),
             () -> -controller.getLeftX(),
-            () -> -controller.getRightX()));
+            () -> -controller.getRawAxis(2)));
 
     // // Lock to 0° when triangle button is held
     controller
@@ -160,7 +160,7 @@ public class RobotContainer {
     controller
         .povRight()
         .whileTrue(
-            Commands.runEnd(() -> elevator.setPosition(1.5), () -> elevator.stop(), elevator));
+            Commands.runEnd(() -> elevator.setPosition(50), () -> elevator.stop(), elevator));
   }
 
   /**

@@ -29,7 +29,7 @@ public class ElevatorIOSpark implements ElevatorIO {
     // Config for left elevator motor controller
     var elevatorMotorLeftConfig = new SparkMaxConfig();
     elevatorMotorLeftConfig.idleMode(IdleMode.kBrake);
-    elevatorMotorLeftConfig.closedLoop.pid(0.95, 0.0, 0.0);
+    elevatorMotorLeftConfig.closedLoop.pid(5.0, 0.0, 0.0);
     elevatorMotorLeftConfig.closedLoop.feedbackSensor(FeedbackSensor.kPrimaryEncoder);
 
     // Safely apply config to motor controller
@@ -67,13 +67,13 @@ public class ElevatorIOSpark implements ElevatorIO {
   }
 
   public void goUp() {
-    elevatorMotorLeft.set(0.2);
-    elevatorMotorRight.set(-0.2);
+    elevatorMotorLeft.set(0.4);
+    elevatorMotorRight.set(-0.4);
   }
 
   public void goDown() {
-    elevatorMotorLeft.set(-0.2);
-    elevatorMotorRight.set(0.2);
+    elevatorMotorLeft.set(-0.4);
+    elevatorMotorRight.set(0.4);
   }
 
   public void goTo(double setpoint) {
