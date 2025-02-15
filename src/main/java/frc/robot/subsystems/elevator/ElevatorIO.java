@@ -18,4 +18,6 @@ public interface ElevatorIO {
   public default void goUp() {}
 
   public default void goDown() {}
+
+  public default void resetEncoder() {}
 }

@@ -54,7 +54,7 @@ public class DriveConstants {
   public static final int backRightTurnCanId = 29;
 
   // Drive motor configuration
-  public static final int driveMotorCurrentLimit = 50;
+  public static final int driveMotorCurrentLimit = 40;
   public static final double wheelRadiusMeters = Units.inchesToMeters(1.5);
   public static final double driveMotorReduction = (50.0 / 14.0) * (19.0 / 25.0) * (45.0 / 15.0);
   public static final DCMotor driveGearbox = DCMotor.getNEO(1);
@@ -87,7 +87,7 @@ public class DriveConstants {
   public static final double turnEncoderVelocityFactor = (2.0 * Math.PI) / 60.0; // RPM -> Rad/Sec
 
   // Turn PID configuration
-  public static final double turnKp = 1.5;
+  public static final double turnKp = 1;
   public static final double turnKd = 0.0;
   public static final double turnSimP = 8.0;
   public static final double turnSimD = 0.0;

@@ -39,8 +39,8 @@ public final class Constants {
   public static final int elevatorRight = 41;
   public static final int limitSwitchBottom = 0;
   public static final int limitSwitchTop = 0;
-  public static final int coralLeft = 0;
-  public static final int coralRight = 0;
-  public static final int algaeLeft = 0;
-  public static final int algaeRight = 0;
+  public static final int coralLeft = -1;
+  public static final int coralRight = -1;
+  public static final int algaeLeft = -1;
+  public static final int algaeRight = -1;
 }

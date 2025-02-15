@@ -29,7 +29,7 @@ public class ElevatorIOSpark implements ElevatorIO {
     // Config for left elevator motor controller
     var elevatorMotorLeftConfig = new SparkMaxConfig();
     elevatorMotorLeftConfig.idleMode(IdleMode.kBrake);
-    elevatorMotorLeftConfig.closedLoop.pid(5.0, 0.0, 0.0);
+    elevatorMotorLeftConfig.closedLoop.pid(0.025, 0.0, 0.005);
     elevatorMotorLeftConfig.closedLoop.feedbackSensor(FeedbackSensor.kPrimaryEncoder);
 
     // Safely apply config to motor controller
@@ -67,13 +67,13 @@ public class ElevatorIOSpark implements ElevatorIO {
   }
 
   public void goUp() {
-    elevatorMotorLeft.set(0.4);
-    elevatorMotorRight.set(-0.4);
+    elevatorMotorLeft.set(0.2);
+    elevatorMotorRight.set(-0.2);
   }
 
   public void goDown() {
-    elevatorMotorLeft.set(-0.4);
-    elevatorMotorRight.set(0.4);
+    elevatorMotorLeft.set(-0.2);
+    elevatorMotorRight.set(0.2);
   }
 
   public void goTo(double setpoint) {
@@ -90,7 +90,7 @@ public class ElevatorIOSpark implements ElevatorIO {
     //   elevatorMotorRight.stopMotor();
     // } else {
     // Go to setpoint using PID
-    elevatorMotorLeftController.setReference(setpoint, ControlType.kMAXMotionPositionControl);
+    elevatorMotorLeftController.setReference(setpoint, ControlType.kPosition);
     // }
   }
 
@@ -103,5 +103,11 @@ public class ElevatorIOSpark implements ElevatorIO {
   @Override
   public void updateInputs(ElevatorIOInputs inputs) {
     inputs.position = elevatorMotorLeft.getEncoder().getPosition();
+  }
+
+  @Override
+  public void resetEncoder() {
+    elevatorMotorLeft.getEncoder().setPosition(0);
+    elevatorMotorRight.getEncoder().setPosition(0);
   }
 }

@@ -33,4 +33,8 @@ public class Elevator extends SubsystemBase {
   public void setPosition(double position) {
     mElevator.goTo(position);
   }
+
+  public void resetEncoders() {
+    mElevator.resetEncoder();
+  }
 }

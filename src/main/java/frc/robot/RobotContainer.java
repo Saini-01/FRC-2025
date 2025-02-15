@@ -139,7 +139,9 @@ public class RobotContainer {
                 () -> new Rotation2d()));
 
     // // Switch to X pattern when cross is pressed
-    // controller.cross().onTrue(Commands.runOnce(drive::stopWithX, drive));
+    controller.cross().onTrue(Commands.runOnce(drive::stopWithX, drive));
+
+    controller.touchpad().onTrue(Commands.runOnce(elevator::resetEncoders, elevator));
 
     // // Reset gyro to 0° when circle button is pressed
     controller
@@ -161,6 +163,9 @@ public class RobotContainer {
         .povRight()
         .whileTrue(
             Commands.runEnd(() -> elevator.setPosition(50), () -> elevator.stop(), elevator));
+    controller
+        .povLeft()
+        .whileTrue(Commands.runEnd(() -> elevator.setPosition(0), () -> elevator.stop(), elevator));
   }
 
   /**
