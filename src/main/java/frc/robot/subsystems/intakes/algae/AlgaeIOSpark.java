@@ -62,7 +62,7 @@ public class AlgaeIOSpark implements AlgaeIO {
 
   @Override
   public void setPivot(double setpoint) {
-    algaeLiftMotorController.setReference(setpoint, ControlType.kMAXMotionPositionControl);
+    algaeLiftMotorController.setReference(setpoint, ControlType.kPosition);
   }
 
   @Override
