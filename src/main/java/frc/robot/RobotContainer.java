@@ -21,7 +21,6 @@ import edu.wpi.first.wpilibj.XboxController;
 import edu.wpi.first.wpilibj2.command.Command;
 import edu.wpi.first.wpilibj2.command.Commands;
 import edu.wpi.first.wpilibj2.command.button.CommandPS4Controller;
-import edu.wpi.first.wpilibj2.command.sysid.SysIdRoutine;
 import frc.robot.commands.DriveCommands;
 import frc.robot.subsystems.drive.Drive;
 import frc.robot.subsystems.drive.GyroIO;
@@ -29,6 +28,9 @@ import frc.robot.subsystems.drive.GyroIONavX;
 import frc.robot.subsystems.drive.ModuleIO;
 import frc.robot.subsystems.drive.ModuleIOSim;
 import frc.robot.subsystems.drive.ModuleIOSpark;
+import frc.robot.subsystems.elevator.Elevator;
+import frc.robot.subsystems.elevator.ElevatorIO;
+import frc.robot.subsystems.elevator.ElevatorIOSpark;
 import org.littletonrobotics.junction.networktables.LoggedDashboardChooser;
 
 /**
@@ -40,6 +42,7 @@ import org.littletonrobotics.junction.networktables.LoggedDashboardChooser;
 public class RobotContainer {
   // Subsystems
   private final Drive drive;
+  private final Elevator elevator;
 
   // Controller
   private final CommandPS4Controller controller = new CommandPS4Controller(0);
@@ -51,6 +54,7 @@ public class RobotContainer {
   public RobotContainer() {
     switch (Constants.currentMode) {
       case REAL:
+        elevator = new Elevator(new ElevatorIOSpark());
         // Real robot, instantiate hardware IO implementations
         drive =
             new Drive(
@@ -63,6 +67,7 @@ public class RobotContainer {
 
       case SIM:
         // Sim robot, instantiate physics sim IO implementations
+        elevator = new Elevator(new ElevatorIO() {});
         drive =
             new Drive(
                 new GyroIO() {},
@@ -74,6 +79,7 @@ public class RobotContainer {
 
       default:
         // Replayed robot, disable IO implementations
+        elevator = new Elevator(new ElevatorIO() {});
         drive =
             new Drive(
                 new GyroIO() {},
@@ -92,16 +98,16 @@ public class RobotContainer {
         "Drive Wheel Radius Characterization", DriveCommands.wheelRadiusCharacterization(drive));
     autoChooser.addOption(
         "Drive Simple FF Characterization", DriveCommands.feedforwardCharacterization(drive));
-    autoChooser.addOption(
-        "Drive SysId (Quasistatic Forward)",
-        drive.sysIdQuasistatic(SysIdRoutine.Direction.kForward));
-    autoChooser.addOption(
-        "Drive SysId (Quasistatic Reverse)",
-        drive.sysIdQuasistatic(SysIdRoutine.Direction.kReverse));
-    autoChooser.addOption(
-        "Drive SysId (Dynamic Forward)", drive.sysIdDynamic(SysIdRoutine.Direction.kForward));
-    autoChooser.addOption(
-        "Drive SysId (Dynamic Reverse)", drive.sysIdDynamic(SysIdRoutine.Direction.kReverse));
+    // autoChooser.addOption(
+    //     "Drive SysId (Quasistatic Forward)",
+    //     drive.sysIdQuasistatic(SysIdRoutine.Direction.kForward));
+    // autoChooser.addOption(
+    //     "Drive SysId (Quasistatic Reverse)",
+    //     drive.sysIdQuasistatic(SysIdRoutine.Direction.kReverse));
+    // autoChooser.addOption(
+    //     "Drive SysId (Dynamic Forward)", drive.sysIdDynamic(SysIdRoutine.Direction.kForward));
+    // autoChooser.addOption(
+    //     "Drive SysId (Dynamic Reverse)", drive.sysIdDynamic(SysIdRoutine.Direction.kReverse));
 
     // Configure the button bindings
     configureButtonBindings();
@@ -120,9 +126,9 @@ public class RobotContainer {
             drive,
             () -> -controller.getLeftY(),
             () -> -controller.getLeftX(),
-            () -> -controller.getRightX()));
+            () -> -controller.getRawAxis(2)));
 
-    // Lock to 0° when triangle button is held
+    // // Lock to 0° when triangle button is held
     controller
         .triangle()
         .whileTrue(
@@ -132,10 +138,10 @@ public class RobotContainer {
                 () -> -controller.getLeftX(),
                 () -> new Rotation2d()));
 
-    // Switch to X pattern when cross is pressed
-    controller.cross().onTrue(Commands.runOnce(drive::stopWithX, drive));
+    // // Switch to X pattern when cross is pressed
+    // controller.cross().onTrue(Commands.runOnce(drive::stopWithX, drive));
 
-    // Reset gyro to 0° when circle button is pressed
+    // // Reset gyro to 0° when circle button is pressed
     controller
         .circle()
         .onTrue(
@@ -145,6 +151,16 @@ public class RobotContainer {
                             new Pose2d(drive.getPose().getTranslation(), new Rotation2d())),
                     drive)
                 .ignoringDisable(true));
+    controller
+        .povUp()
+        .whileTrue(Commands.runEnd(() -> elevator.goUp(), () -> elevator.stop(), elevator));
+    controller
+        .povDown()
+        .whileTrue(Commands.runEnd(() -> elevator.goDown(), () -> elevator.stop(), elevator));
+    controller
+        .povRight()
+        .whileTrue(
+            Commands.runEnd(() -> elevator.setPosition(50), () -> elevator.stop(), elevator));
   }
 
   /**
@@ -153,6 +169,7 @@ public class RobotContainer {
    * @return the command to run in autonomous
    */
   public Command getAutonomousCommand() {
-    return autoChooser.get();
+    // return autoChooser.get();
+    return new Command() {};
   }
 }
