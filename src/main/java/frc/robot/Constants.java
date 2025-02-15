@@ -23,8 +23,6 @@ import edu.wpi.first.wpilibj.RobotBase;
 public final class Constants {
   public static final Mode simMode = Mode.SIM;
   public static final Mode currentMode = RobotBase.isReal() ? Mode.REAL : simMode;
-  public static final int algaeLeft = 0;
-  public static final int algaeRight = 0;
 
   public static enum Mode {
     /** Running on a real robot. */
@@ -43,5 +41,6 @@ public final class Constants {
   public static final int limitSwitchTop = 0;
   public static final int coralLeft = 0;
   public static final int coralRight = 0;
-  public static final int coralSpeed = 0;
+  public static final int algaeLeft = 0;
+  public static final int algaeRight = 0;
 }
