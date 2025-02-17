@@ -31,7 +31,11 @@ public class Elevator extends SubsystemBase {
   }
 
   public void setPosition(double position) {
-    mElevator.goTo(position);
+    mElevator.setTargetPosition(position);
+  }
+
+  public void setVoltage(double voltage) {
+    mElevator.setVoltage(voltage);
   }
 
   public void resetEncoders() {

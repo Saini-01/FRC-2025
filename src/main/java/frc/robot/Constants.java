@@ -35,10 +35,18 @@ public final class Constants {
     REPLAY
   }
 
-  public static final int elevatorLeft = 40;
-  public static final int elevatorRight = 41;
-  public static final int limitSwitchBottom = 0;
-  public static final int limitSwitchTop = 0;
+  public static final class Elevator {
+    public static final int elevatorLeft = 40;
+    public static final int elevatorRight = 41;
+    public static final double elevatorMaxVelocity = 0.5;
+    public static final double elevatorMaxAcceleration = 0.125;
+    public static final double ks = 0.0;
+    public static final double kg = 0.236;
+    public static final double kv = 0;
+    public static final int limitSwitchBottom = 0;
+    public static final int limitSwitchTop = 0;
+  }
+
   public static final int coralLeft = -1;
   public static final int coralRight = -1;
   public static final int algaeLeft = -1;
