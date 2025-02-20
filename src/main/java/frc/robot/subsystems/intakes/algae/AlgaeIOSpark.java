@@ -23,7 +23,7 @@ public class AlgaeIOSpark implements AlgaeIO {
   public AlgaeIOSpark() {
     algaeMotorLeft = new SparkMax(Constants.algaeLeft, MotorType.kBrushless);
     algaeMotorRight = new SparkMax(Constants.algaeRight, MotorType.kBrushless);
-    algaeLiftMotor = new SparkMax(Constants.algaeRight, MotorType.kBrushless);
+    algaeLiftMotor = new SparkMax(Constants.algaeLift, MotorType.kBrushless);
     var algaeMotorLeftConfig = new SparkMaxConfig();
     algaeMotorLeftConfig.idleMode(IdleMode.kBrake);
     var algaeMotorRightConfig = new SparkMaxConfig();
@@ -47,7 +47,7 @@ public class AlgaeIOSpark implements AlgaeIO {
                 PersistMode.kPersistParameters));
     var algaeLiftMotorConfig = new SparkMaxConfig();
     algaeLiftMotorConfig.idleMode(IdleMode.kBrake);
-    algaeLiftMotorConfig.closedLoop.pid(0.5, 0.0, 0.0);
+    algaeLiftMotorConfig.closedLoop.pid(1.5, 0.0, 0.005);
     algaeLiftMotorConfig.closedLoop.feedbackSensor(FeedbackSensor.kAbsoluteEncoder);
     tryUntilOk(
         algaeLiftMotor,
@@ -63,6 +63,11 @@ public class AlgaeIOSpark implements AlgaeIO {
   @Override
   public void setPivot(double setpoint) {
     algaeLiftMotorController.setReference(setpoint, ControlType.kPosition);
+  }
+
+  @Override
+  public void setPivotSpeed(double speed) {
+    algaeLiftMotor.set(speed);
   }
 
   @Override

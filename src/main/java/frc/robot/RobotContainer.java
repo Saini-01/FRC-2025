@@ -20,6 +20,7 @@ import edu.wpi.first.wpilibj.GenericHID;
 import edu.wpi.first.wpilibj.XboxController;
 import edu.wpi.first.wpilibj2.command.Command;
 import edu.wpi.first.wpilibj2.command.Commands;
+import edu.wpi.first.wpilibj2.command.button.CommandGenericHID;
 import edu.wpi.first.wpilibj2.command.button.CommandPS4Controller;
 import frc.robot.commands.DriveCommands;
 import frc.robot.subsystems.drive.Drive;
@@ -31,6 +32,12 @@ import frc.robot.subsystems.drive.ModuleIOSpark;
 import frc.robot.subsystems.elevator.Elevator;
 import frc.robot.subsystems.elevator.ElevatorIO;
 import frc.robot.subsystems.elevator.ElevatorIOSpark;
+import frc.robot.subsystems.intakes.algae.Algae;
+import frc.robot.subsystems.intakes.algae.AlgaeIO;
+import frc.robot.subsystems.intakes.algae.AlgaeIOSpark;
+import frc.robot.subsystems.intakes.coral.Coral;
+import frc.robot.subsystems.intakes.coral.CoralIO;
+import frc.robot.subsystems.intakes.coral.CoralIOSpark;
 import org.littletonrobotics.junction.networktables.LoggedDashboardChooser;
 
 /**
@@ -43,9 +50,12 @@ public class RobotContainer {
   // Subsystems
   private final Drive drive;
   private final Elevator elevator;
+  private final Algae algae;
+  private final Coral coral;
 
   // Controller
   private final CommandPS4Controller controller = new CommandPS4Controller(0);
+  private final CommandGenericHID jimmy = new CommandGenericHID(1);
 
   // Dashboard inputs
   private final LoggedDashboardChooser<Command> autoChooser;
@@ -55,6 +65,8 @@ public class RobotContainer {
     switch (Constants.currentMode) {
       case REAL:
         elevator = new Elevator(new ElevatorIOSpark());
+        algae = new Algae(new AlgaeIOSpark());
+        coral = new Coral(new CoralIOSpark());
         // Real robot, instantiate hardware IO implementations
         drive =
             new Drive(
@@ -68,6 +80,8 @@ public class RobotContainer {
       case SIM:
         // Sim robot, instantiate physics sim IO implementations
         elevator = new Elevator(new ElevatorIO() {});
+        algae = new Algae(new AlgaeIO() {});
+        coral = new Coral(new CoralIO() {});
         drive =
             new Drive(
                 new GyroIO() {},
@@ -80,6 +94,8 @@ public class RobotContainer {
       default:
         // Replayed robot, disable IO implementations
         elevator = new Elevator(new ElevatorIO() {});
+        algae = new Algae(new AlgaeIO() {});
+        coral = new Coral(new CoralIO() {});
         drive =
             new Drive(
                 new GyroIO() {},
@@ -129,6 +145,7 @@ public class RobotContainer {
             () -> -controller.getRightX()));
 
     // // Lock to 0° when triangle button is held
+
     controller
         .triangle()
         .whileTrue(
@@ -144,6 +161,7 @@ public class RobotContainer {
     controller.touchpad().onTrue(Commands.runOnce(elevator::resetEncoders, elevator));
 
     // // Reset gyro to 0° when circle button is pressed
+
     controller
         .circle()
         .onTrue(
@@ -162,10 +180,39 @@ public class RobotContainer {
     controller
         .povRight()
         .whileTrue(
-            Commands.runEnd(() -> elevator.setPosition(50), () -> elevator.stop(), elevator));
+            Commands.runEnd(() -> elevator.setPosition(6.05), () -> elevator.stop(), elevator));
     controller
         .povLeft()
-        .whileTrue(Commands.runEnd(() -> elevator.setPosition(0), () -> elevator.stop(), elevator));
+        .whileTrue(
+            Commands.runEnd(() -> elevator.setPosition(76.9), () -> elevator.stop(), elevator));
+    controller
+        .R1()
+        .whileTrue(Commands.runEnd(() -> algae.setPivotSpeed(0.3), () -> algae.stopPivot(), algae));
+    controller
+        .L1()
+        .whileTrue(
+            Commands.runEnd(() -> algae.setPivotSpeed(-0.3), () -> algae.stopPivot(), algae));
+
+    controller
+        .options()
+        .whileTrue(Commands.runEnd(() -> algae.setPosition(0.48), () -> algae.stopPivot(), algae));
+    controller
+        .share()
+        .whileTrue(Commands.runEnd(() -> algae.setPosition(0.243), () -> algae.stopPivot(), algae));
+    jimmy
+        .button(5)
+        .whileTrue(Commands.runEnd(() -> coral.setSpeed(-0.2), () -> coral.setSpeed(0), coral));
+    jimmy
+        .button(4)
+        .whileTrue(Commands.runEnd(() -> coral.setSpeed(0.2), () -> coral.setSpeed(0), coral));
+    jimmy
+        .button(13)
+        .whileTrue(
+            Commands.runEnd(() -> elevator.setPosition(19.5), () -> elevator.stop(), elevator));
+    jimmy
+        .button(16)
+        .whileTrue(
+            Commands.runEnd(() -> elevator.setPosition(44.0), () -> elevator.stop(), elevator));
   }
 
   /**

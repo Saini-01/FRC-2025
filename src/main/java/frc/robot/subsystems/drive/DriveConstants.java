@@ -48,7 +48,7 @@ public class DriveConstants {
   public static final int frontRightDriveCanId = 22;
   public static final int backRightDriveCanId = 30;
 
-  public static final int frontLeftTurnCanId = 7;
+  public static final int frontLeftTurnCanId = 26;
   public static final int backLeftTurnCanId = 17;
   public static final int frontRightTurnCanId = 18;
   public static final int backRightTurnCanId = 29;
@@ -61,7 +61,7 @@ public class DriveConstants {
 
   // Drive encoder configuration
   public static final double driveEncoderPositionFactor =
-      2 * Math.PI / driveMotorReduction; // Rotor Rotations -> Wheel Radians
+      (2 * Math.PI) / driveMotorReduction; // Rotor Rotations -> Wheel Radians
   public static final double driveEncoderVelocityFactor =
       (2 * Math.PI) / 60.0 / driveMotorReduction; // Rotor RPM -> Wheel Rad/Sec
 
@@ -76,7 +76,7 @@ public class DriveConstants {
   public static final double driveSimKv = 0.0789;
 
   // Turn motor configuration
-  public static final boolean turnInverted = true;
+  public static final boolean turnInverted = false;
   public static final int turnMotorCurrentLimit = 20;
   public static final double turnMotorReduction = 12.8 / 1.0;
   public static final DCMotor turnGearbox = DCMotor.getNEO(1);

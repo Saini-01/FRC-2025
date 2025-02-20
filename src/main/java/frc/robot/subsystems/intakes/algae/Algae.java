@@ -29,7 +29,19 @@ public class Algae extends SubsystemBase {
     mAlgae.runIntake(speed);
   }
 
+  public void stopPivot() {
+    mAlgae.stopPivot();
+  }
+
+  public void stopIntake() {
+    mAlgae.stopIntake();
+  }
+
   public void reverseAlgae(double speed) {
     mAlgae.runIntake(-speed);
+  }
+
+  public void setPivotSpeed(double speed) {
+    mAlgae.setPivotSpeed(speed);
   }
 }

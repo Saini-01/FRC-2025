@@ -20,4 +20,6 @@ public interface AlgaeIO {
   public default void stopIntake() {}
 
   public default void stopPivot() {}
+
+  public default void setPivotSpeed(double speed) {}
 }
