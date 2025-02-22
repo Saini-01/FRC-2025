@@ -140,8 +140,8 @@ public class RobotContainer {
     drive.setDefaultCommand(
         DriveCommands.joystickDrive(
             drive,
-            () -> controller.getLeftY(),
-            () -> controller.getLeftX(),
+            () -> -controller.getLeftY(),
+            () -> -controller.getLeftX(),
             () -> -controller.getRightX()));
 
     // // Lock to 0° when triangle button is held
@@ -158,7 +158,7 @@ public class RobotContainer {
     // // Switch to X pattern when cross is pressed
     controller.cross().onTrue(Commands.runOnce(drive::stopWithX, drive));
 
-    controller.touchpad().onTrue(Commands.runOnce(elevator::resetEncoders, elevator));
+    // controller.touchpad().onTrue(Commands.runOnce(elevator::resetEncoders, elevator));
 
     // // Reset gyro to 0° when circle button is pressed
 
@@ -180,7 +180,7 @@ public class RobotContainer {
     controller
         .povRight()
         .whileTrue(
-            Commands.runEnd(() -> elevator.setPosition(6.05), () -> elevator.stop(), elevator));
+            Commands.runEnd(() -> elevator.setPosition(3.45), () -> elevator.stop(), elevator));
     controller
         .povLeft()
         .whileTrue(
@@ -201,10 +201,10 @@ public class RobotContainer {
         .whileTrue(Commands.runEnd(() -> algae.setPosition(0.243), () -> algae.stopPivot(), algae));
     jimmy
         .button(5)
-        .whileTrue(Commands.runEnd(() -> coral.setSpeed(-0.2), () -> coral.setSpeed(0), coral));
+        .whileTrue(Commands.runEnd(() -> coral.setSpeed(-0.5), () -> coral.setSpeed(0), coral));
     jimmy
         .button(4)
-        .whileTrue(Commands.runEnd(() -> coral.setSpeed(0.2), () -> coral.setSpeed(0), coral));
+        .whileTrue(Commands.runEnd(() -> coral.setSpeed(0.5), () -> coral.setSpeed(0), coral));
     jimmy
         .button(13)
         .whileTrue(
@@ -213,6 +213,12 @@ public class RobotContainer {
         .button(16)
         .whileTrue(
             Commands.runEnd(() -> elevator.setPosition(44.0), () -> elevator.stop(), elevator));
+    jimmy
+        .button(1)
+        .whileTrue(Commands.runEnd(() -> algae.runAlgae(0.2), () -> algae.stop(), algae));
+    jimmy
+        .button(2)
+        .whileTrue(Commands.runEnd(() -> algae.reverseAlgae(0.2), () -> algae.stop(), algae));
   }
 
   /**
