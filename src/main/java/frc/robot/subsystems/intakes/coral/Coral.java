@@ -21,13 +21,13 @@ public class Coral extends SubsystemBase {
     m_coral.stopAll();
   }
 
-  // public void stopIntake() {
-  //   m_coral.stopIntake();
-  // }
+  public void stopIntake() {
+    m_coral.stopIntake();
+  }
 
-  // public void runIntake(double intakeSpeed) {
-  //   m_coral.runIntake(intakeSpeed);
-  // }
+  public void runIntake(double intakeSpeed) {
+    m_coral.runIntake(intakeSpeed);
+  }
 
   public void setSpeed(double speed) {
     m_coral.setSpeed(speed);

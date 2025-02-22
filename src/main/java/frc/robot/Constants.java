@@ -51,8 +51,6 @@ public final class Constants {
   public static final int algaeLeft = 7;
   public static final int algaeRight = 45;
   public static final int algaeLift = 16;
-  public static final int intakeRight1 = 0;
-  public static final int intakeRight2 = 0;
-  public static final int intakeLeft1 = 0;
-  public static final int intakeLeft2 = 0;
+  public static final int intakeLeft = 0;
+  public static final int intakeRight = 0;
 }
