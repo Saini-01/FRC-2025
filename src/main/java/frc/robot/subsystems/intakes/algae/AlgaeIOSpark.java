@@ -25,9 +25,9 @@ public class AlgaeIOSpark implements AlgaeIO {
     algaeMotorRight = new SparkMax(Constants.algaeRight, MotorType.kBrushless);
     algaeLiftMotor = new SparkMax(Constants.algaeLift, MotorType.kBrushless);
     var algaeMotorLeftConfig = new SparkMaxConfig();
-    algaeMotorLeftConfig.idleMode(IdleMode.kBrake);
+    algaeMotorLeftConfig.idleMode(IdleMode.kBrake).smartCurrentLimit(30);
     var algaeMotorRightConfig = new SparkMaxConfig();
-    algaeMotorRightConfig.idleMode(IdleMode.kBrake);
+    algaeMotorRightConfig.idleMode(IdleMode.kBrake).smartCurrentLimit(30);
 
     tryUntilOk(
         algaeMotorLeft,

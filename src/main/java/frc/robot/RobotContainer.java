@@ -20,6 +20,7 @@ import edu.wpi.first.wpilibj.GenericHID;
 import edu.wpi.first.wpilibj.XboxController;
 import edu.wpi.first.wpilibj2.command.Command;
 import edu.wpi.first.wpilibj2.command.Commands;
+import edu.wpi.first.wpilibj2.command.InstantCommand;
 import edu.wpi.first.wpilibj2.command.button.CommandGenericHID;
 import edu.wpi.first.wpilibj2.command.button.CommandPS4Controller;
 import frc.robot.commands.DriveCommands;
@@ -143,6 +144,8 @@ public class RobotContainer {
             () -> -controller.getLeftY(),
             () -> -controller.getLeftX(),
             () -> -controller.getRightX()));
+    
+    elevator.setDefaultCommand(new InstantCommand(() -> elevator.setPosition(elevator.getPosition()), elevator));
 
     // // Lock to 0° when triangle button is held
 
@@ -158,7 +161,7 @@ public class RobotContainer {
     // // Switch to X pattern when cross is pressed
     controller.cross().onTrue(Commands.runOnce(drive::stopWithX, drive));
 
-    // controller.touchpad().onTrue(Commands.runOnce(elevator::resetEncoders, elevator));
+    controller.touchpad().onTrue(Commands.runOnce(elevator::resetEncoders, elevator));
 
     // // Reset gyro to 0° when circle button is pressed
 

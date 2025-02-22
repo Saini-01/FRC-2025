@@ -30,6 +30,10 @@ public class Elevator extends SubsystemBase {
     mElevator.goDown();
   }
 
+  public double getPosition() {
+    return mElevator.getPosition();
+  }
+
   public void setPosition(double position) {
     mElevator.setTargetPosition(position);
   }
