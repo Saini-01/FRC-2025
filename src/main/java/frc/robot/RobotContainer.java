@@ -177,12 +177,12 @@ public class RobotContainer {
     controller
         .povDown()
         .whileTrue(Commands.runEnd(() -> elevator.goDown(), () -> elevator.stop(), elevator));
-    controller
-        .povRight()
+    jimmy
+        .button(14)
         .whileTrue(
-            Commands.runEnd(() -> elevator.setPosition(3.45), () -> elevator.stop(), elevator));
-    controller
-        .povLeft()
+            Commands.runEnd(() -> elevator.setPosition(3.3), () -> elevator.stop(), elevator));
+    jimmy
+        .button(16)
         .whileTrue(
             Commands.runEnd(() -> elevator.setPosition(76.9), () -> elevator.stop(), elevator));
     controller
@@ -200,19 +200,37 @@ public class RobotContainer {
         .share()
         .whileTrue(Commands.runEnd(() -> algae.setPosition(0.243), () -> algae.stopPivot(), algae));
     jimmy
-        .button(5)
-        .whileTrue(Commands.runEnd(() -> coral.setSpeed(-0.5), () -> coral.setSpeed(0), coral));
+        .button(20)
+        .whileTrue(Commands.runEnd(() -> coral.setSpeed(-0.15), () -> coral.setSpeed(0), coral));
+
     jimmy
-        .button(4)
-        .whileTrue(Commands.runEnd(() -> coral.setSpeed(0.5), () -> coral.setSpeed(0), coral));
+        .button(21)
+        .whileTrue(Commands.runEnd(() -> coral.setSpeed(0.15), () -> coral.setSpeed(0), coral));
     jimmy
-        .button(13)
+        .button(8)
+        .whileTrue(Commands.runEnd(() -> coral.setSpeed(-0.6), () -> coral.setSpeed(0), coral));
+
+    jimmy
+        .button(22)
         .whileTrue(
             Commands.runEnd(() -> elevator.setPosition(19.5), () -> elevator.stop(), elevator));
     jimmy
-        .button(16)
+        .button(13)
         .whileTrue(
             Commands.runEnd(() -> elevator.setPosition(44.0), () -> elevator.stop(), elevator));
+    jimmy
+        .button(12)
+        .whileTrue(
+            Commands.runEnd(() -> elevator.setPosition(11.0), () -> elevator.stop(), elevator));
+    jimmy
+        .button(18)
+        .whileTrue(
+            Commands.runEnd(() -> elevator.setPosition(55.0), () -> elevator.stop(), elevator));
+
+    jimmy
+        .button(15)
+        .whileTrue(
+            Commands.runEnd(() -> elevator.setPosition(35.0), () -> elevator.stop(), elevator));
     jimmy
         .button(1)
         .whileTrue(Commands.runEnd(() -> algae.runAlgae(0.2), () -> algae.stop(), algae));
