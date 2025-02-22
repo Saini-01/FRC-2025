@@ -144,8 +144,9 @@ public class RobotContainer {
             () -> -controller.getLeftY(),
             () -> -controller.getLeftX(),
             () -> -controller.getRightX()));
-    
-    elevator.setDefaultCommand(new InstantCommand(() -> elevator.setPosition(elevator.getPosition()), elevator));
+
+    elevator.setDefaultCommand(
+        new InstantCommand(() -> elevator.setPosition(elevator.getPosition()), elevator));
 
     // // Lock to 0° when triangle button is held
 
