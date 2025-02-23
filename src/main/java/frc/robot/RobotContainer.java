@@ -39,6 +39,10 @@ import frc.robot.subsystems.intakes.algae.AlgaeIOSpark;
 import frc.robot.subsystems.intakes.coral.Coral;
 import frc.robot.subsystems.intakes.coral.CoralIO;
 import frc.robot.subsystems.intakes.coral.CoralIOSpark;
+import frc.robot.subsystems.vision.Vision;
+import frc.robot.subsystems.vision.VisionConstants;
+import frc.robot.subsystems.vision.VisionIO;
+import frc.robot.subsystems.vision.VisionIOPhotonVision;
 import org.littletonrobotics.junction.networktables.LoggedDashboardChooser;
 
 /**
@@ -53,6 +57,7 @@ public class RobotContainer {
   private final Elevator elevator;
   private final Algae algae;
   private final Coral coral;
+  private final Vision vision;
 
   // Controller
   private final CommandPS4Controller controller = new CommandPS4Controller(0);
@@ -76,6 +81,14 @@ public class RobotContainer {
                 new ModuleIOSpark(1),
                 new ModuleIOSpark(2),
                 new ModuleIOSpark(3));
+        vision =
+            new Vision(
+                drive::addVisionMeasurement,
+                new VisionIOPhotonVision(
+                    VisionConstants.camera0Name,
+                    VisionConstants.camera1Name,
+                    VisionConstants.robotToCamera0,
+                    VisionConstants.robotToCamera1));
         break;
 
       case SIM:
@@ -90,6 +103,7 @@ public class RobotContainer {
                 new ModuleIOSim(),
                 new ModuleIOSim(),
                 new ModuleIOSim());
+        vision = new Vision(drive::addVisionMeasurement, new VisionIO() {});
         break;
 
       default:
@@ -104,6 +118,7 @@ public class RobotContainer {
                 new ModuleIO() {},
                 new ModuleIO() {},
                 new ModuleIO() {});
+        vision = new Vision(drive::addVisionMeasurement, new VisionIO() {});
         break;
     }
 
