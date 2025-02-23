@@ -197,7 +197,7 @@ public class RobotContainer {
     controller
         .R1()
         .whileTrue(Commands.runEnd(() -> algae.setPivotSpeed(0.3), () -> algae.stopPivot(), algae));
-    
+
     // Manually pivot algae down
     controller
         .L1()
@@ -220,7 +220,7 @@ public class RobotContainer {
     jimmy
         .button(21)
         .whileTrue(Commands.runEnd(() -> coral.setSpeed(0.15), () -> coral.setSpeed(0), coral));
-    
+
     // Intake the coral with higher speed and score L1
     jimmy
         .button(8)
@@ -231,13 +231,13 @@ public class RobotContainer {
         .button(22)
         .whileTrue(
             Commands.runEnd(() -> elevator.setPosition(19.5), () -> elevator.stop(), elevator));
-    
+
     // Score L3
     jimmy
         .button(13)
         .whileTrue(
             Commands.runEnd(() -> elevator.setPosition(44.0), () -> elevator.stop(), elevator));
-    
+
     // Score processor
     jimmy
         .button(12)
