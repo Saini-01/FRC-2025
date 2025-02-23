@@ -44,6 +44,7 @@ public class ElevatorIOSpark implements ElevatorIO {
     elevatorMotorLeftConfig.idleMode(IdleMode.kBrake);
     elevatorMotorLeftConfig.closedLoop.pid(0.02, 0.0, 0.005);
     elevatorMotorLeftConfig.closedLoopRampRate(2.0);
+    elevatorMotorLeftConfig.smartCurrentLimit(40);
     // elevatorMotorLeftConfig.closedLoop.feedbackSensor(FeedbackSensor.kPrimaryEncoder);
 
     // Safely apply config to motor controller
@@ -60,6 +61,7 @@ public class ElevatorIOSpark implements ElevatorIO {
     var elevatorMotorRightConfig = new SparkMaxConfig();
     elevatorMotorRightConfig.follow(elevatorMotorLeft, true);
     elevatorMotorRightConfig.idleMode(IdleMode.kBrake);
+    elevatorMotorLeftConfig.smartCurrentLimit(40);
 
     // Safely apply config to motor controller
     tryUntilOk(
@@ -155,6 +157,10 @@ public class ElevatorIOSpark implements ElevatorIO {
   public void stop() {
     elevatorMotorLeft.stopMotor();
     elevatorMotorRight.stopMotor();
+  }
+
+  public double getPosition() {
+    return elevatorMotorLeft.getEncoder().getPosition();
   }
 
   @Override

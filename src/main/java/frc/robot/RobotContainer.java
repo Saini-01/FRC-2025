@@ -20,6 +20,7 @@ import edu.wpi.first.wpilibj.GenericHID;
 import edu.wpi.first.wpilibj.XboxController;
 import edu.wpi.first.wpilibj2.command.Command;
 import edu.wpi.first.wpilibj2.command.Commands;
+import edu.wpi.first.wpilibj2.command.InstantCommand;
 import edu.wpi.first.wpilibj2.command.button.CommandGenericHID;
 import edu.wpi.first.wpilibj2.command.button.CommandPS4Controller;
 import frc.robot.commands.DriveCommands;
@@ -144,6 +145,9 @@ public class RobotContainer {
             () -> -controller.getLeftX(),
             () -> -controller.getRightX()));
 
+    elevator.setDefaultCommand(
+        new InstantCommand(() -> elevator.setPosition(elevator.getPosition()), elevator));
+
     // // Lock to 0° when triangle button is held
 
     controller
@@ -158,7 +162,7 @@ public class RobotContainer {
     // // Switch to X pattern when cross is pressed
     controller.cross().onTrue(Commands.runOnce(drive::stopWithX, drive));
 
-    // controller.touchpad().onTrue(Commands.runOnce(elevator::resetEncoders, elevator));
+    controller.touchpad().onTrue(Commands.runOnce(elevator::resetEncoders, elevator));
 
     // // Reset gyro to 0° when circle button is pressed
 
@@ -171,69 +175,89 @@ public class RobotContainer {
                             new Pose2d(drive.getPose().getTranslation(), new Rotation2d())),
                     drive)
                 .ignoringDisable(true));
+    // Manually bring elevator up
     controller
         .povUp()
         .whileTrue(Commands.runEnd(() -> elevator.goUp(), () -> elevator.stop(), elevator));
+    // Manually bring elevator down
     controller
         .povDown()
         .whileTrue(Commands.runEnd(() -> elevator.goDown(), () -> elevator.stop(), elevator));
+    // Intake coral
     jimmy
         .button(14)
         .whileTrue(
             Commands.runEnd(() -> elevator.setPosition(3.3), () -> elevator.stop(), elevator));
+    // Score L4
     jimmy
         .button(16)
         .whileTrue(
             Commands.runEnd(() -> elevator.setPosition(76.9), () -> elevator.stop(), elevator));
+    // Manually pivot algae up
     controller
         .R1()
         .whileTrue(Commands.runEnd(() -> algae.setPivotSpeed(0.3), () -> algae.stopPivot(), algae));
+    
+    // Manually pivot algae down
     controller
         .L1()
         .whileTrue(
             Commands.runEnd(() -> algae.setPivotSpeed(-0.3), () -> algae.stopPivot(), algae));
-
+    // Bring arms up
     controller
         .options()
         .whileTrue(Commands.runEnd(() -> algae.setPosition(0.48), () -> algae.stopPivot(), algae));
+    // Bring arms down
     controller
         .share()
         .whileTrue(Commands.runEnd(() -> algae.setPosition(0.243), () -> algae.stopPivot(), algae));
+    // Intake the coral
     jimmy
         .button(20)
         .whileTrue(Commands.runEnd(() -> coral.setSpeed(-0.15), () -> coral.setSpeed(0), coral));
 
+    // Outtake the coral
     jimmy
         .button(21)
         .whileTrue(Commands.runEnd(() -> coral.setSpeed(0.15), () -> coral.setSpeed(0), coral));
+    
+    // Intake the coral with higher speed and score L1
     jimmy
         .button(8)
         .whileTrue(Commands.runEnd(() -> coral.setSpeed(-0.6), () -> coral.setSpeed(0), coral));
 
+    // Score L2
     jimmy
         .button(22)
         .whileTrue(
             Commands.runEnd(() -> elevator.setPosition(19.5), () -> elevator.stop(), elevator));
+    
+    // Score L3
     jimmy
         .button(13)
         .whileTrue(
             Commands.runEnd(() -> elevator.setPosition(44.0), () -> elevator.stop(), elevator));
+    
+    // Score processor
     jimmy
         .button(12)
         .whileTrue(
             Commands.runEnd(() -> elevator.setPosition(11.0), () -> elevator.stop(), elevator));
+    // Go to Algae Level 2
     jimmy
         .button(18)
         .whileTrue(
             Commands.runEnd(() -> elevator.setPosition(55.0), () -> elevator.stop(), elevator));
-
+    // Go to Algae Level 1
     jimmy
         .button(15)
         .whileTrue(
             Commands.runEnd(() -> elevator.setPosition(35.0), () -> elevator.stop(), elevator));
+    // Intake Algae
     jimmy
         .button(1)
         .whileTrue(Commands.runEnd(() -> algae.runAlgae(0.2), () -> algae.stop(), algae));
+    // Outtake Algae
     jimmy
         .button(2)
         .whileTrue(Commands.runEnd(() -> algae.reverseAlgae(0.2), () -> algae.stop(), algae));

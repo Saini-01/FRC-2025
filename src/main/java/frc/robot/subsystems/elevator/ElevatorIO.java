@@ -13,6 +13,10 @@ public interface ElevatorIO {
 
   public default void updateInputs(ElevatorIOInputs inputs) {}
 
+  public default double getPosition() {
+    return 0;
+  }
+
   public default void setTargetPosition(double setpoint) {}
 
   public default void setVoltage(double voltage) {}
