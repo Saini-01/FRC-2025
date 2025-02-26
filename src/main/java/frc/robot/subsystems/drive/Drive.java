@@ -96,7 +96,8 @@ public class Drive extends SubsystemBase {
         this::getChassisSpeeds,
         this::runVelocity,
         new PPHolonomicDriveController(
-            new PIDConstants(DriveConstants.driveKp, 0.0, DriveConstants.driveKd), new PIDConstants(DriveConstants.turnKp, 0.0, DriveConstants.turnKd)),
+            new PIDConstants(DriveConstants.driveKp, 0.0, DriveConstants.driveKd),
+            new PIDConstants(DriveConstants.turnKp, 0.0, DriveConstants.turnKd)),
         ppConfig,
         () -> DriverStation.getAlliance().orElse(Constants.backupAlliance) == Alliance.Red,
         this);

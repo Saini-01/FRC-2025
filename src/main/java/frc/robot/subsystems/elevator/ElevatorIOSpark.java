@@ -43,6 +43,7 @@ public class ElevatorIOSpark implements ElevatorIO {
     var elevatorMotorLeftConfig = new SparkMaxConfig();
     elevatorMotorLeftConfig.idleMode(IdleMode.kBrake);
     elevatorMotorLeftConfig.closedLoop.pid(0.02, 0.0, 0.005);
+    elevatorMotorLeftConfig.closedLoop.iZone(6);
     elevatorMotorLeftConfig.closedLoopRampRate(2.0);
     elevatorMotorLeftConfig.smartCurrentLimit(40);
     // elevatorMotorLeftConfig.closedLoop.feedbackSensor(FeedbackSensor.kPrimaryEncoder);

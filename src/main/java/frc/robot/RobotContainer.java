@@ -39,6 +39,7 @@ import frc.robot.subsystems.intakes.algae.AlgaeIOSpark;
 import frc.robot.subsystems.intakes.coral.Coral;
 import frc.robot.subsystems.intakes.coral.CoralIO;
 import frc.robot.subsystems.intakes.coral.CoralIOSpark;
+import frc.robot.subsystems.led.led;
 import frc.robot.subsystems.vision.Vision;
 import frc.robot.subsystems.vision.VisionConstants;
 import frc.robot.subsystems.vision.VisionIO;
@@ -58,7 +59,7 @@ public class RobotContainer {
   private final Algae algae;
   private final Coral coral;
   private final Vision vision;
-
+  private final led mled;
   // Controller
   private final CommandPS4Controller controller = new CommandPS4Controller(0);
   private final CommandGenericHID jimmy = new CommandGenericHID(1);
@@ -70,6 +71,7 @@ public class RobotContainer {
   public RobotContainer() {
     switch (Constants.currentMode) {
       case REAL:
+        mled = new led();
         elevator = new Elevator(new ElevatorIOSpark());
         algae = new Algae(new AlgaeIOSpark());
         coral = new Coral(new CoralIOSpark());
@@ -93,6 +95,7 @@ public class RobotContainer {
 
       case SIM:
         // Sim robot, instantiate physics sim IO implementations
+        mled = new led();
         elevator = new Elevator(new ElevatorIO() {});
         algae = new Algae(new AlgaeIO() {});
         coral = new Coral(new CoralIO() {});
@@ -107,7 +110,9 @@ public class RobotContainer {
         break;
 
       default:
+
         // Replayed robot, disable IO implementations
+        mled = new led();
         elevator = new Elevator(new ElevatorIO() {});
         algae = new Algae(new AlgaeIO() {});
         coral = new Coral(new CoralIO() {});
@@ -160,9 +165,9 @@ public class RobotContainer {
             () -> -controller.getLeftX(),
             () -> -controller.getRightX()));
 
-    elevator.setDefaultCommand(
-        new InstantCommand(() -> elevator.setPosition(elevator.getPosition()), elevator));
+    elevator.setDefaultCommand(new InstantCommand(() -> elevator.setPosition(3.3), elevator));
 
+    // algae.setDefaultCommand(new InstantCommand(() -> algae.setPosition(36.6), algae));
     // // Lock to 0° when triangle button is held
 
     controller
@@ -221,11 +226,11 @@ public class RobotContainer {
     // Bring arms up
     controller
         .options()
-        .whileTrue(Commands.runEnd(() -> algae.setPosition(0.48), () -> algae.stopPivot(), algae));
+        .whileTrue(Commands.runEnd(() -> algae.setPosition(36.6), () -> algae.stopPivot(), algae));
     // Bring arms down
     controller
         .share()
-        .whileTrue(Commands.runEnd(() -> algae.setPosition(0.243), () -> algae.stopPivot(), algae));
+        .whileTrue(Commands.runEnd(() -> algae.setPosition(16.9), () -> algae.stopPivot(), algae));
     // Intake the coral
     jimmy
         .button(20)
@@ -272,6 +277,7 @@ public class RobotContainer {
     jimmy
         .button(1)
         .whileTrue(Commands.runEnd(() -> algae.runAlgae(0.2), () -> algae.stop(), algae));
+    // Outtake Algae
     // Outtake Algae
     jimmy
         .button(2)

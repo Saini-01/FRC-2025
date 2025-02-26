@@ -13,8 +13,8 @@
 
 package frc.robot;
 
-import edu.wpi.first.wpilibj.RobotBase;
 import edu.wpi.first.wpilibj.DriverStation.Alliance;
+import edu.wpi.first.wpilibj.RobotBase;
 
 /**
  * This class defines the runtime mode used by AdvantageKit. The mode is always "real" when running
@@ -41,8 +41,8 @@ public final class Constants {
   public static final class Elevator {
     public static final int elevatorLeft = 40;
     public static final int elevatorRight = 41;
-    public static final double elevatorMaxVelocity = 0.5;
-    public static final double elevatorMaxAcceleration = 0.125;
+    public static final double elevatorMaxVelocity = 0.3;
+    public static final double elevatorMaxAcceleration = 0.095;
     public static final double ks = 2.0;
     public static final double kg = 0.712;
     public static final double kv = 0.95;

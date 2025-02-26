@@ -7,7 +7,7 @@ import org.littletonrobotics.junction.Logger;
 
 public class led extends SubsystemBase {
 
-  AddressableLED m_led = new AddressableLED(0);
+  AddressableLED m_led = new AddressableLED(9);
   AddressableLEDBuffer m_ledBuffer = new AddressableLEDBuffer(350);
   int m_rainbowFirstPixelHue = 0;
   String colorVal;

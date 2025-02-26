@@ -92,8 +92,9 @@ public class DriveCommands {
                   linearVelocity.getY() * drive.getMaxLinearSpeedMetersPerSec(),
                   omega * drive.getMaxAngularSpeedRadPerSec());
           boolean isFlipped =
-                  DriverStation.getAlliance().isPresent() ?
-                      DriverStation.getAlliance().orElse(Constants.backupAlliance) == Alliance.Red : Constants.backupAlliance == Alliance.Red;
+              DriverStation.getAlliance().isPresent()
+                  ? DriverStation.getAlliance().orElse(Constants.backupAlliance) == Alliance.Red
+                  : Constants.backupAlliance == Alliance.Red;
           drive.runVelocity(
               ChassisSpeeds.fromFieldRelativeSpeeds(
                   speeds,
@@ -143,8 +144,9 @@ public class DriveCommands {
                       linearVelocity.getY() * drive.getMaxLinearSpeedMetersPerSec(),
                       omega);
               boolean isFlipped =
-                  DriverStation.getAlliance().isPresent() ?
-                      DriverStation.getAlliance().orElse(Constants.backupAlliance) == Alliance.Red : Constants.backupAlliance == Alliance.Red;
+                  DriverStation.getAlliance().isPresent()
+                      ? DriverStation.getAlliance().orElse(Constants.backupAlliance) == Alliance.Red
+                      : Constants.backupAlliance == Alliance.Red;
               drive.runVelocity(
                   ChassisSpeeds.fromFieldRelativeSpeeds(
                       speeds,
