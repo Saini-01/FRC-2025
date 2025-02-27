@@ -161,9 +161,9 @@ public class RobotContainer {
     drive.setDefaultCommand(
         DriveCommands.joystickDrive(
             drive,
-            () -> -controller.getLeftY(),
-            () -> -controller.getLeftX(),
-            () -> -controller.getRightX()));
+            () -> controller.getLeftY(),
+            () -> controller.getLeftX(),
+            () -> controller.getRightX()));
 
     elevator.setDefaultCommand(new InstantCommand(() -> elevator.setPosition(3.3), elevator));
 
@@ -213,14 +213,14 @@ public class RobotContainer {
         .button(16)
         .whileTrue(
             Commands.runEnd(() -> elevator.setPosition(76.9), () -> elevator.stop(), elevator));
-    // Manually pivot algae up
-    controller
-        .R1()
-        .whileTrue(Commands.runEnd(() -> algae.setPivotSpeed(0.3), () -> algae.stopPivot(), algae));
-
     // Manually pivot algae down
     controller
         .L1()
+        .whileTrue(Commands.runEnd(() -> algae.setPivotSpeed(0.3), () -> algae.stopPivot(), algae));
+
+    // Manually pivot algae up
+    controller
+        .R1()
         .whileTrue(
             Commands.runEnd(() -> algae.setPivotSpeed(-0.3), () -> algae.stopPivot(), algae));
     // Bring arms up
