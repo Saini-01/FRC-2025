@@ -19,6 +19,7 @@ import static frc.robot.subsystems.drive.DriveConstants.*;
 import com.pathplanner.lib.auto.AutoBuilder;
 import com.pathplanner.lib.config.PIDConstants;
 import com.pathplanner.lib.controllers.PPHolonomicDriveController;
+import com.pathplanner.lib.path.PathConstraints;
 import com.pathplanner.lib.pathfinding.Pathfinding;
 import com.pathplanner.lib.util.PathPlannerLogging;
 import edu.wpi.first.hal.FRCNetComm.tInstances;
@@ -35,6 +36,7 @@ import edu.wpi.first.math.kinematics.SwerveModulePosition;
 import edu.wpi.first.math.kinematics.SwerveModuleState;
 import edu.wpi.first.math.numbers.N1;
 import edu.wpi.first.math.numbers.N3;
+import edu.wpi.first.math.util.Units;
 import edu.wpi.first.wpilibj.Alert;
 import edu.wpi.first.wpilibj.Alert.AlertType;
 import edu.wpi.first.wpilibj.DriverStation;
@@ -47,10 +49,29 @@ import frc.robot.Constants.Mode;
 import frc.robot.util.LocalADStarAK;
 import java.util.concurrent.locks.Lock;
 import java.util.concurrent.locks.ReentrantLock;
+import java.util.function.Supplier;
 import org.littletonrobotics.junction.AutoLogOutput;
 import org.littletonrobotics.junction.Logger;
 
 public class Drive extends SubsystemBase {
+
+  public static final Pose2d[] reefPosListRed = {
+    new Pose2d(1, 2, new Rotation2d(Math.PI / 2)), new Pose2d(3, 4, new Rotation2d(Math.PI))
+  };
+
+  public static final Pose2d[] reefPosListBlue = {
+    new Pose2d(1, 2, new Rotation2d(Math.PI / 2)), new Pose2d(3, 4, new Rotation2d(Math.PI))
+  };
+
+  public final Supplier<Pose2d[]> desiredPoseList =
+      () ->
+          (DriverStation.getAlliance().orElse(Alliance.Red) == Alliance.Red)
+              ? reefPosListRed
+              : reefPosListBlue;
+
+  private final PathConstraints constraints =
+      new PathConstraints(3, 4, Units.degreesToRadians(540), Units.degreesToRadians(720));
+
   static final Lock odometryLock = new ReentrantLock();
   private final GyroIO gyroIO;
   private final GyroIOInputsAutoLogged gyroInputs = new GyroIOInputsAutoLogged();
@@ -320,5 +341,23 @@ public class Drive extends SubsystemBase {
   /** Returns the maximum angular speed in radians per sec. */
   public double getMaxAngularSpeedRadPerSec() {
     return maxSpeedMetersPerSec / driveBaseRadius;
+  }
+
+  public Command goToReefPos() {
+    Pose2d pose = poseEstimator.getEstimatedPosition();
+    double currentX = pose.getX();
+    double currentY = pose.getY();
+    double minDist = Double.MAX_VALUE;
+    Pose2d minPos = null;
+    double currentDist;
+    for (Pose2d pos : desiredPoseList.get()) {
+      currentDist =
+          Math.sqrt(Math.pow(currentX - pos.getX(), 2) + Math.pow(currentY - pos.getY(), 2));
+      if (currentDist < minDist) {
+        minDist = currentDist;
+        minPos = pos;
+      }
+    }
+    return AutoBuilder.pathfindToPose(minPos, constraints);
   }
 }

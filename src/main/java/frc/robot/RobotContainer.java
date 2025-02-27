@@ -282,6 +282,11 @@ public class RobotContainer {
     jimmy
         .button(2)
         .whileTrue(Commands.runEnd(() -> algae.reverseAlgae(0.2), () -> algae.stop(), algae));
+
+    // go to closest reef position
+    jimmy
+        .button(25)
+        .whileTrue(Commands.runEnd(() -> drive.goToReefPos(), () -> drive.stop(), drive));
   }
 
   /**
