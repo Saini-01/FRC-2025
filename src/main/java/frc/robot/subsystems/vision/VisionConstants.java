@@ -31,10 +31,9 @@ public class VisionConstants {
   // Robot to camera transforms
   public static Transform3d robotToCamera0 =
       new Transform3d(
-          -0.3925, 0.1651, 0.647, new Rotation3d(0.0, -Units.degreesToRadians(20), 0.0));
+          -0.1069, -0.2898, 0.396, new Rotation3d(0.0, Units.degreesToRadians(0), Math.PI));
   public static Transform3d robotToCamera1 =
-      new Transform3d(
-          -0.2165, -0.1755, 0.145, new Rotation3d(0.0, Units.degreesToRadians(40), Math.PI));
+      new Transform3d(0.1841, 0.2954, 0.6502, new Rotation3d(0.0, Units.degreesToRadians(-20), 0));
 
   // Basic filtering thresholds
   public static double maxAmbiguity = 0.3;

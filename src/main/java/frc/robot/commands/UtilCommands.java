@@ -1,6 +1,7 @@
 package frc.robot.commands;
 
 import edu.wpi.first.wpilibj2.command.Command;
+import edu.wpi.first.wpilibj2.command.Commands;
 import edu.wpi.first.wpilibj2.command.InstantCommand;
 import edu.wpi.first.wpilibj2.command.SequentialCommandGroup;
 import edu.wpi.first.wpilibj2.command.WaitCommand;
@@ -11,7 +12,10 @@ import frc.robot.subsystems.intakes.coral.Coral;
 
 public class UtilCommands {
   public static Command intakeCoral(Coral coral) {
-    return new LimitSwitchCommand(coral);
+    return Commands.runEnd(() -> coral.setSpeed(-0.15), () -> coral.stop(), coral)
+        .raceWith(new LimitSwitchCommand(coral))
+        .andThen(Commands.runOnce(() -> coral.resetEncoder()))
+        .andThen(Commands.runEnd(() -> coral.intakeCoral(), () -> coral.stop(), coral));
   }
 
   public static Command scoreL4(Coral coral, Elevator elevator) {

@@ -23,8 +23,8 @@ import edu.wpi.first.math.util.Units;
 public class DriveConstants {
   public static final double maxSpeedMetersPerSec = Units.feetToMeters(11);
   public static final double odometryFrequency = 50.0; // Hz
-  public static final double trackWidth = Units.inchesToMeters(30);
-  public static final double wheelBase = Units.inchesToMeters(30);
+  public static final double trackWidth = Units.inchesToMeters(25);
+  public static final double wheelBase = Units.inchesToMeters(25);
   public static final double driveBaseRadius = Math.hypot(trackWidth / 2.0, wheelBase / 2.0);
   public static final Translation2d[] moduleTranslations =
       new Translation2d[] {
@@ -55,7 +55,7 @@ public class DriveConstants {
 
   // Drive motor configuration
   public static final int driveMotorCurrentLimit = 40;
-  public static final double wheelRadiusMeters = Units.inchesToMeters(1.5);
+  public static final double wheelRadiusMeters = Units.inchesToMeters(2.134);
   public static final double driveMotorReduction = (50.0 / 14.0) * (19.0 / 25.0) * (45.0 / 15.0);
   public static final DCMotor driveGearbox = DCMotor.getNEO(1);
 
@@ -69,8 +69,8 @@ public class DriveConstants {
   public static final boolean driveInverted = true;
   public static final double driveKp = 0.0;
   public static final double driveKd = 0.0;
-  public static final double driveKs = 0.0;
-  public static final double driveKv = 0.1;
+  public static final double driveKs = 0.09341;
+  public static final double driveKv = 0.16444;
   public static final double driveSimP = 0.05;
   public static final double driveSimD = 0.0;
   public static final double driveSimKs = 0.0;
