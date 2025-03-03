@@ -29,6 +29,7 @@ import edu.wpi.first.math.Matrix;
 import edu.wpi.first.math.estimator.SwerveDrivePoseEstimator;
 import edu.wpi.first.math.geometry.Pose2d;
 import edu.wpi.first.math.geometry.Rotation2d;
+import edu.wpi.first.math.geometry.Translation2d;
 import edu.wpi.first.math.geometry.Twist2d;
 import edu.wpi.first.math.kinematics.ChassisSpeeds;
 import edu.wpi.first.math.kinematics.SwerveDriveKinematics;
@@ -49,25 +50,25 @@ import frc.robot.Constants.Mode;
 import frc.robot.util.LocalADStarAK;
 import java.util.concurrent.locks.Lock;
 import java.util.concurrent.locks.ReentrantLock;
-import java.util.function.Supplier;
 import org.littletonrobotics.junction.AutoLogOutput;
 import org.littletonrobotics.junction.Logger;
 
 public class Drive extends SubsystemBase {
 
-  public static final Pose2d[] reefPosListRed = {
-    new Pose2d(1, 2, new Rotation2d(Math.PI / 2)), new Pose2d(3, 4, new Rotation2d(Math.PI))
-  };
-
   public static final Pose2d[] reefPosListBlue = {
-    new Pose2d(1, 2, new Rotation2d(Math.PI / 2)), new Pose2d(3, 4, new Rotation2d(Math.PI))
+    new Pose2d(2.979, 4.177, new Rotation2d(0)), // A
+    new Pose2d(2.979, 3.860, new Rotation2d(0)), // B
+    new Pose2d(3.627, 2.865, new Rotation2d(Math.PI / 3)), // C
+    new Pose2d(3.916, 2.702, new Rotation2d(Math.PI / 3)), // D
+    new Pose2d(5.079, 2.670, new Rotation2d(2 * Math.PI / 3)), // E
+    new Pose2d(5.325, 2.829, new Rotation2d(2 * Math.PI / 3)), // F
+    new Pose2d(5.870, 3.862, new Rotation2d(Math.PI)), // G
+    new Pose2d(5.870, 4.183, new Rotation2d(Math.PI)), // H
+    new Pose2d(5.335, 5.159, new Rotation2d(-2 * Math.PI / 3)), // I
+    new Pose2d(5.058, 5.324, new Rotation2d(-2 * Math.PI / 3)), // J
+    new Pose2d(3.919, 5.341, new Rotation2d(-Math.PI / 3)), // K
+    new Pose2d(3.649, 6.158, new Rotation2d(-Math.PI / 3)), // L
   };
-
-  public final Supplier<Pose2d[]> desiredPoseList =
-      () ->
-          (DriverStation.getAlliance().orElse(Alliance.Red) == Alliance.Red)
-              ? reefPosListRed
-              : reefPosListBlue;
 
   private final PathConstraints constraints =
       new PathConstraints(3, 4, Units.degreesToRadians(540), Units.degreesToRadians(720));
@@ -350,14 +351,20 @@ public class Drive extends SubsystemBase {
     double minDist = Double.MAX_VALUE;
     Pose2d minPos = null;
     double currentDist;
-    for (Pose2d pos : desiredPoseList.get()) {
-      currentDist =
-          Math.sqrt(Math.pow(currentX - pos.getX(), 2) + Math.pow(currentY - pos.getY(), 2));
+    for (Pose2d pos : reefPosListBlue) {
+      currentDist = Math.pow(currentX - pos.getX(), 2) + Math.pow(currentY - pos.getY(), 2);
       if (currentDist < minDist) {
         minDist = currentDist;
         minPos = pos;
       }
     }
-    return AutoBuilder.pathfindToPose(minPos, constraints);
+    return (DriverStation.getAlliance().orElse(Constants.backupAlliance) == Alliance.Red
+        ? AutoBuilder.pathfindToPoseFlipped(minPos, constraints)
+        : AutoBuilder.pathfindToPose(minPos, constraints));
+  }
+
+  public Command testReefPos() {
+    return AutoBuilder.pathfindToPose(
+        new Pose2d(new Translation2d(3.789, 3.182), new Rotation2d((1.25))), constraints);
   }
 }

@@ -6,6 +6,8 @@ public interface CoralIO {
   @AutoLog
   public static class CoralIOInputs {
     public double speed = 0.0;
+    public boolean hitLimitSwitch = false;
+    public double position = 0.0;
   }
 
   public default void updateInputs(CoralIOInputs inputs) {}
@@ -17,4 +19,18 @@ public interface CoralIO {
   public default void stopAll() {}
 
   public default void stopIntake() {}
+
+  public default double getPos() {
+    return 0.0;
+  }
+
+  public default void resetEncoder() {}
+
+  public default boolean getLimitState() {
+    return false;
+  }
+
+  public default void limitCoral() {}
+
+  public default void runTo(double reference) {}
 }

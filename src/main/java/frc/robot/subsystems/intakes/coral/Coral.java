@@ -21,7 +21,19 @@ public class Coral extends SubsystemBase {
     m_coral.stopAll();
   }
 
+  public void resetEncoder() {
+    m_coral.resetEncoder();
+  }
+
   public void setSpeed(double speed) {
     m_coral.setSpeed(speed);
+  }
+
+  public void intakeCoral() {
+    m_coral.limitCoral();
+  }
+
+  public boolean getLimitState() {
+    return m_coral.getLimitState();
   }
 }

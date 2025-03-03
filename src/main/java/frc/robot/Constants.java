@@ -25,7 +25,7 @@ public final class Constants {
   public static final Mode simMode = Mode.SIM;
   public static final Mode currentMode = RobotBase.isReal() ? Mode.REAL : simMode;
   // Set backup alliance in case .get() fails
-  public static final Alliance backupAlliance = Alliance.Red;
+  public static final Alliance backupAlliance = Alliance.Blue;
 
   public static enum Mode {
     /** Running on a real robot. */
@@ -48,6 +48,13 @@ public final class Constants {
     public static final double kv = 0.95;
     public static final int limitSwitchBottom = 0;
     public static final int limitSwitchTop = 0;
+    public static final double processor = 11.0;
+    public static final double L2 = 19.5;
+    public static final double L3 = 44.0;
+    public static final double L4 = 76.9;
+    public static final double algae2 = 55.0;
+    public static final double algae1 = 35.0;
+    public static final double intake = 3.3;
   }
 
   public static final int inOut = 44;

@@ -14,6 +14,7 @@
 package frc.robot;
 
 import com.pathplanner.lib.auto.AutoBuilder;
+import com.pathplanner.lib.auto.NamedCommands;
 import edu.wpi.first.math.geometry.Pose2d;
 import edu.wpi.first.math.geometry.Rotation2d;
 import edu.wpi.first.wpilibj.GenericHID;
@@ -23,7 +24,9 @@ import edu.wpi.first.wpilibj2.command.Commands;
 import edu.wpi.first.wpilibj2.command.InstantCommand;
 import edu.wpi.first.wpilibj2.command.button.CommandGenericHID;
 import edu.wpi.first.wpilibj2.command.button.CommandPS4Controller;
+import edu.wpi.first.wpilibj2.command.sysid.SysIdRoutine;
 import frc.robot.commands.DriveCommands;
+import frc.robot.commands.UtilCommands;
 import frc.robot.subsystems.drive.Drive;
 import frc.robot.subsystems.drive.GyroIO;
 import frc.robot.subsystems.drive.GyroIONavX;
@@ -135,19 +138,30 @@ public class RobotContainer {
         "Drive Wheel Radius Characterization", DriveCommands.wheelRadiusCharacterization(drive));
     autoChooser.addOption(
         "Drive Simple FF Characterization", DriveCommands.feedforwardCharacterization(drive));
-    // autoChooser.addOption(
-    //     "Drive SysId (Quasistatic Forward)",
-    //     drive.sysIdQuasistatic(SysIdRoutine.Direction.kForward));
-    // autoChooser.addOption(
-    //     "Drive SysId (Quasistatic Reverse)",
-    //     drive.sysIdQuasistatic(SysIdRoutine.Direction.kReverse));
-    // autoChooser.addOption(
-    //     "Drive SysId (Dynamic Forward)", drive.sysIdDynamic(SysIdRoutine.Direction.kForward));
-    // autoChooser.addOption(
-    //     "Drive SysId (Dynamic Reverse)", drive.sysIdDynamic(SysIdRoutine.Direction.kReverse));
+    autoChooser.addOption(
+        "Drive SysId (Quasistatic Forward)",
+        drive.sysIdQuasistatic(SysIdRoutine.Direction.kForward));
+    autoChooser.addOption(
+        "Drive SysId (Quasistatic Reverse)",
+        drive.sysIdQuasistatic(SysIdRoutine.Direction.kReverse));
+    autoChooser.addOption(
+        "Drive SysId (Dynamic Forward)", drive.sysIdDynamic(SysIdRoutine.Direction.kForward));
+    autoChooser.addOption(
+        "Drive SysId (Dynamic Reverse)", drive.sysIdDynamic(SysIdRoutine.Direction.kReverse));
 
     // Configure the button bindings
     configureButtonBindings();
+
+    // Configure NamedCommands
+    configureNamedCommands();
+  }
+
+  public void configureNamedCommands() {
+    NamedCommands.registerCommand("intakeWithStop", UtilCommands.intakeCoral(coral));
+    NamedCommands.registerCommand("scoreL2", UtilCommands.scoreL2(coral, elevator));
+    NamedCommands.registerCommand("scoreL3", UtilCommands.scoreL3(coral, elevator));
+    NamedCommands.registerCommand("scoreProcessor", UtilCommands.scoreProcessor(algae, elevator));
+    NamedCommands.registerCommand("scoreL4", UtilCommands.scoreL4(coral, elevator));
   }
 
   /**
@@ -161,11 +175,12 @@ public class RobotContainer {
     drive.setDefaultCommand(
         DriveCommands.joystickDrive(
             drive,
-            () -> controller.getLeftY(),
-            () -> controller.getLeftX(),
-            () -> controller.getRightX()));
+            () -> -controller.getLeftY(),
+            () -> -controller.getLeftX(),
+            () -> -controller.getRightX()));
 
-    elevator.setDefaultCommand(new InstantCommand(() -> elevator.setPosition(3.3), elevator));
+    elevator.setDefaultCommand(
+        new InstantCommand(() -> elevator.setPosition(Constants.Elevator.intake), elevator));
 
     // algae.setDefaultCommand(new InstantCommand(() -> algae.setPosition(36.6), algae));
     // // Lock to 0° when triangle button is held
@@ -203,16 +218,14 @@ public class RobotContainer {
     controller
         .povDown()
         .whileTrue(Commands.runEnd(() -> elevator.goDown(), () -> elevator.stop(), elevator));
-    // Intake coral
-    jimmy
-        .button(14)
-        .whileTrue(
-            Commands.runEnd(() -> elevator.setPosition(3.3), () -> elevator.stop(), elevator));
     // Score L4
     jimmy
         .button(16)
         .whileTrue(
-            Commands.runEnd(() -> elevator.setPosition(76.9), () -> elevator.stop(), elevator));
+            Commands.runEnd(
+                () -> elevator.setPosition(Constants.Elevator.L4),
+                () -> elevator.stop(),
+                elevator));
     // Manually pivot algae down
     controller
         .L1()
@@ -223,14 +236,16 @@ public class RobotContainer {
         .R1()
         .whileTrue(
             Commands.runEnd(() -> algae.setPivotSpeed(-0.3), () -> algae.stopPivot(), algae));
-    // Bring arms up
-    controller
-        .options()
-        .whileTrue(Commands.runEnd(() -> algae.setPosition(36.6), () -> algae.stopPivot(), algae));
-    // Bring arms down
-    controller
-        .share()
-        .whileTrue(Commands.runEnd(() -> algae.setPosition(16.9), () -> algae.stopPivot(), algae));
+    // // Bring arms up
+    // controller
+    //     .options()
+    //     .whileTrue(Commands.runEnd(() -> algae.setPosition(36.6), () -> algae.stopPivot(),
+    // algae));
+    // // Bring arms down
+    // controller
+    //     .share()
+    //     .whileTrue(Commands.runEnd(() -> algae.setPosition(16.9), () -> algae.stopPivot(),
+    // algae));
     // Intake the coral
     jimmy
         .button(20)
@@ -250,43 +265,62 @@ public class RobotContainer {
     jimmy
         .button(22)
         .whileTrue(
-            Commands.runEnd(() -> elevator.setPosition(19.5), () -> elevator.stop(), elevator));
+            Commands.runEnd(
+                () -> elevator.setPosition(Constants.Elevator.L2),
+                () -> elevator.stop(),
+                elevator));
 
     // Score L3
     jimmy
         .button(13)
         .whileTrue(
-            Commands.runEnd(() -> elevator.setPosition(44.0), () -> elevator.stop(), elevator));
+            Commands.runEnd(
+                () -> elevator.setPosition(Constants.Elevator.L3),
+                () -> elevator.stop(),
+                elevator));
 
     // Score processor
     jimmy
         .button(12)
         .whileTrue(
-            Commands.runEnd(() -> elevator.setPosition(11.0), () -> elevator.stop(), elevator));
+            Commands.runEnd(
+                () -> elevator.setPosition(Constants.Elevator.processor),
+                () -> elevator.stop(),
+                elevator));
     // Go to Algae Level 2
     jimmy
         .button(18)
         .whileTrue(
-            Commands.runEnd(() -> elevator.setPosition(55.0), () -> elevator.stop(), elevator));
+            Commands.runEnd(
+                () -> elevator.setPosition(Constants.Elevator.algae2),
+                () -> elevator.stop(),
+                elevator));
     // Go to Algae Level 1
     jimmy
         .button(15)
         .whileTrue(
-            Commands.runEnd(() -> elevator.setPosition(35.0), () -> elevator.stop(), elevator));
+            Commands.runEnd(
+                () -> elevator.setPosition(Constants.Elevator.algae1),
+                () -> elevator.stop(),
+                elevator));
     // Intake Algae
     jimmy
         .button(1)
         .whileTrue(Commands.runEnd(() -> algae.runAlgae(0.2), () -> algae.stop(), algae));
     // Outtake Algae
-    // Outtake Algae
     jimmy
         .button(2)
         .whileTrue(Commands.runEnd(() -> algae.reverseAlgae(0.2), () -> algae.stop(), algae));
 
-    // go to closest reef position
+    // Go to closest reef position
     jimmy
         .button(25)
         .whileTrue(Commands.runEnd(() -> drive.goToReefPos(), () -> drive.stop(), drive));
+    // Auto intake Coral
+    jimmy.button(3).whileTrue(UtilCommands.intakeCoral(coral));
+
+    // Test pathfollowing
+    // jimmy.button(14).whileTrue(drive.testReefPos());
   }
 
   /**
@@ -295,7 +329,10 @@ public class RobotContainer {
    * @return the command to run in autonomous
    */
   public Command getAutonomousCommand() {
-    // return autoChooser.get();
-    return new Command() {};
+    if (autoChooser.get() == null) {
+      return new Command() {};
+    } else {
+      return autoChooser.get();
+    }
   }
 }
