@@ -29,7 +29,6 @@ import edu.wpi.first.math.Matrix;
 import edu.wpi.first.math.estimator.SwerveDrivePoseEstimator;
 import edu.wpi.first.math.geometry.Pose2d;
 import edu.wpi.first.math.geometry.Rotation2d;
-import edu.wpi.first.math.geometry.Translation2d;
 import edu.wpi.first.math.geometry.Twist2d;
 import edu.wpi.first.math.kinematics.ChassisSpeeds;
 import edu.wpi.first.math.kinematics.SwerveDriveKinematics;
@@ -71,7 +70,7 @@ public class Drive extends SubsystemBase {
   };
 
   private final PathConstraints constraints =
-      new PathConstraints(3, 4, Units.degreesToRadians(540), Units.degreesToRadians(720));
+      new PathConstraints(1.5, 0.5, Units.degreesToRadians(540), Units.degreesToRadians(720));
 
   static final Lock odometryLock = new ReentrantLock();
   private final GyroIO gyroIO;
@@ -364,7 +363,6 @@ public class Drive extends SubsystemBase {
   }
 
   public Command testReefPos() {
-    return AutoBuilder.pathfindToPose(
-        new Pose2d(new Translation2d(3.789, 3.182), new Rotation2d((1.25))), constraints);
+    return AutoBuilder.pathfindToPose(new Pose2d(3.801, 2.706, new Rotation2d(1.049)), constraints);
   }
 }

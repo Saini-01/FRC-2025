@@ -310,17 +310,17 @@ public class RobotContainer {
     // Outtake Algae
     jimmy
         .button(2)
-        .whileTrue(Commands.runEnd(() -> algae.reverseAlgae(0.2), () -> algae.stop(), algae));
+        .whileTrue(Commands.runEnd(() -> algae.reverseAlgae(0.5), () -> algae.stop(), algae));
 
     // Go to closest reef position
-    jimmy
-        .button(25)
-        .whileTrue(Commands.runEnd(() -> drive.goToReefPos(), () -> drive.stop(), drive));
+    // jimmy
+    //     .button(14)
+    //     .whileTrue(Commands.runEnd(() -> drive.goToReefPos(), () -> drive.stop(), drive));
     // Auto intake Coral
     jimmy.button(3).whileTrue(UtilCommands.intakeCoral(coral));
 
     // Test pathfollowing
-    // jimmy.button(14).whileTrue(drive.testReefPos());
+    jimmy.button(14).whileTrue(drive.testReefPos());
   }
 
   /**
