@@ -63,14 +63,14 @@ public class Drive extends SubsystemBase {
     new Pose2d(5.325, 2.829, new Rotation2d(2 * Math.PI / 3)), // F
     new Pose2d(5.870, 3.862, new Rotation2d(Math.PI)), // G
     new Pose2d(5.870, 4.183, new Rotation2d(Math.PI)), // H
-    new Pose2d(5.371, 5.592, new Rotation2d(-2.2112)), // I
+    new Pose2d(5.335, 5.159, new Rotation2d(-2 * Math.PI / 3)), // I
     new Pose2d(5.058, 5.324, new Rotation2d(-2 * Math.PI / 3)), // J
     new Pose2d(3.919, 5.341, new Rotation2d(-Math.PI / 3)), // K
     new Pose2d(3.649, 6.158, new Rotation2d(-Math.PI / 3)), // L
   };
 
   private final PathConstraints constraints =
-      new PathConstraints(1.5, 0.5, Units.degreesToRadians(540), Units.degreesToRadians(720));
+      new PathConstraints(2.5, 1, Units.degreesToRadians(540), Units.degreesToRadians(720));
 
   static final Lock odometryLock = new ReentrantLock();
   private final GyroIO gyroIO;
@@ -117,8 +117,8 @@ public class Drive extends SubsystemBase {
         this::getChassisSpeeds,
         this::runVelocity,
         new PPHolonomicDriveController(
-            new PIDConstants(DriveConstants.driveKp, 0.0, DriveConstants.driveKd),
-            new PIDConstants(DriveConstants.turnKp, 0.0, DriveConstants.turnKd)),
+            new PIDConstants(DriveConstants.robotDrivekP, 0.0, DriveConstants.robotDrivekD),
+            new PIDConstants(DriveConstants.robotTurnkP, 0.0, DriveConstants.robotTurnkD)),
         ppConfig,
         () -> DriverStation.getAlliance().orElse(Constants.backupAlliance) == Alliance.Red,
         this);
@@ -363,7 +363,8 @@ public class Drive extends SubsystemBase {
   }
 
   public Command testReefPos() {
+    //Go to I
     return AutoBuilder.pathfindToPose(
-        new Pose2d(5.058, 5.324, new Rotation2d(-2 * Math.PI / 3)), constraints);
+      new Pose2d(5.335, 5.159, new Rotation2d(-2 * Math.PI / 3)), constraints);
   }
 }
