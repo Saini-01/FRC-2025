@@ -63,7 +63,7 @@ public class Drive extends SubsystemBase {
     new Pose2d(5.325, 2.829, new Rotation2d(2 * Math.PI / 3)), // F
     new Pose2d(5.870, 3.862, new Rotation2d(Math.PI)), // G
     new Pose2d(5.870, 4.183, new Rotation2d(Math.PI)), // H
-    new Pose2d(5.335, 5.159, new Rotation2d(-2 * Math.PI / 3)), // I
+    new Pose2d(5.371, 5.592, new Rotation2d(-2.2112)), // I
     new Pose2d(5.058, 5.324, new Rotation2d(-2 * Math.PI / 3)), // J
     new Pose2d(3.919, 5.341, new Rotation2d(-Math.PI / 3)), // K
     new Pose2d(3.649, 6.158, new Rotation2d(-Math.PI / 3)), // L
@@ -363,6 +363,7 @@ public class Drive extends SubsystemBase {
   }
 
   public Command testReefPos() {
-    return AutoBuilder.pathfindToPose(new Pose2d(3.801, 2.706, new Rotation2d(1.049)), constraints);
+    return AutoBuilder.pathfindToPose(
+        new Pose2d(5.058, 5.324, new Rotation2d(-2 * Math.PI / 3)), constraints);
   }
 }

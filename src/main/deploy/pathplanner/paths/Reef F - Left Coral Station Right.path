@@ -1,0 +1,70 @@
+{
+  "version": "2025.0",
+  "waypoints": [
+    {
+      "anchor": {
+        "x": 5.325411947325327,
+        "y": 2.829384296533842
+      },
+      "prevControl": null,
+      "nextControl": {
+        "x": 6.386523789430591,
+        "y": 2.871805349165421
+      },
+      "isLocked": false,
+      "linkedName": "Reef F"
+    },
+    {
+      "anchor": {
+        "x": 5.946217105263157,
+        "y": 5.160361842105263
+      },
+      "prevControl": {
+        "x": 6.1539348077107885,
+        "y": 3.617316052494288
+      },
+      "nextControl": {
+        "x": 5.811513157894736,
+        "y": 6.161019736842105
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 1.482,
+        "y": 7.155
+      },
+      "prevControl": {
+        "x": 4.502960526315789,
+        "y": 6.237993421052631
+      },
+      "nextControl": null,
+      "isLocked": false,
+      "linkedName": "LCS"
+    }
+  ],
+  "rotationTargets": [],
+  "constraintZones": [],
+  "pointTowardsZones": [],
+  "eventMarkers": [],
+  "globalConstraints": {
+    "maxVelocity": 3.0,
+    "maxAcceleration": 3.0,
+    "maxAngularVelocity": 540.0,
+    "maxAngularAcceleration": 720.0,
+    "nominalVoltage": 12.0,
+    "unlimited": false
+  },
+  "goalEndState": {
+    "velocity": 0,
+    "rotation": -54.0
+  },
+  "reversed": false,
+  "folder": "LCS",
+  "idealStartingState": {
+    "velocity": 0,
+    "rotation": 119.99999999999999
+  },
+  "useDefaultConstraints": true
+}

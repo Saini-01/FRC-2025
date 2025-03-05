@@ -1,0 +1,70 @@
+{
+  "version": "2025.0",
+  "waypoints": [
+    {
+      "anchor": {
+        "x": 3.783,
+        "y": 5.273
+      },
+      "prevControl": null,
+      "nextControl": {
+        "x": 2.5799822771990732,
+        "y": 5.200647063078703
+      },
+      "isLocked": false,
+      "linkedName": "Reef LK"
+    },
+    {
+      "anchor": {
+        "x": 2.801846426504629,
+        "y": 3.7146231192129626
+      },
+      "prevControl": {
+        "x": 2.769968449404831,
+        "y": 4.282595369734969
+      },
+      "nextControl": {
+        "x": 2.8973470052083328,
+        "y": 2.013082320601851
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 6.318,
+        "y": 0.593
+      },
+      "prevControl": {
+        "x": 5.807203052662036,
+        "y": 1.387087673611111
+      },
+      "nextControl": null,
+      "isLocked": false,
+      "linkedName": "Processor"
+    }
+  ],
+  "rotationTargets": [],
+  "constraintZones": [],
+  "pointTowardsZones": [],
+  "eventMarkers": [],
+  "globalConstraints": {
+    "maxVelocity": 3.0,
+    "maxAcceleration": 3.0,
+    "maxAngularVelocity": 540.0,
+    "maxAngularAcceleration": 720.0,
+    "nominalVoltage": 12.0,
+    "unlimited": false
+  },
+  "goalEndState": {
+    "velocity": 0,
+    "rotation": -90.0
+  },
+  "reversed": false,
+  "folder": "Processor",
+  "idealStartingState": {
+    "velocity": 0,
+    "rotation": -59.99999999999999
+  },
+  "useDefaultConstraints": true
+}

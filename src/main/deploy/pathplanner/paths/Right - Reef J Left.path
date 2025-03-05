@@ -1,0 +1,70 @@
+{
+  "version": "2025.0",
+  "waypoints": [
+    {
+      "anchor": {
+        "x": 7.588,
+        "y": 1.9
+      },
+      "prevControl": null,
+      "nextControl": {
+        "x": 4.348831963018558,
+        "y": 1.9047941116266365
+      },
+      "isLocked": false,
+      "linkedName": "Right Start Point"
+    },
+    {
+      "anchor": {
+        "x": 2.505430327868852,
+        "y": 3.5994364754098354
+      },
+      "prevControl": {
+        "x": 2.4430130505314254,
+        "y": 2.699587393795264
+      },
+      "nextControl": {
+        "x": 2.6492827868852458,
+        "y": 5.673309426229508
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 5.0578901368724125,
+        "y": 5.324300247090787
+      },
+      "prevControl": {
+        "x": 3.9738767399017467,
+        "y": 6.407450020469432
+      },
+      "nextControl": null,
+      "isLocked": false,
+      "linkedName": "Reef J"
+    }
+  ],
+  "rotationTargets": [],
+  "constraintZones": [],
+  "pointTowardsZones": [],
+  "eventMarkers": [],
+  "globalConstraints": {
+    "maxVelocity": 3.0,
+    "maxAcceleration": 3.0,
+    "maxAngularVelocity": 540.0,
+    "maxAngularAcceleration": 720.0,
+    "nominalVoltage": 12.0,
+    "unlimited": false
+  },
+  "goalEndState": {
+    "velocity": 0,
+    "rotation": -119.99999999999999
+  },
+  "reversed": false,
+  "folder": "Right Start",
+  "idealStartingState": {
+    "velocity": 0,
+    "rotation": 180.0
+  },
+  "useDefaultConstraints": true
+}

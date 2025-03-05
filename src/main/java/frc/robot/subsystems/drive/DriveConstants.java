@@ -67,8 +67,8 @@ public class DriveConstants {
 
   // Drive PID configuration
   public static final boolean driveInverted = true;
-  public static final double driveKp = 0.0;
-  public static final double driveKd = 0.0;
+  public static final double driveKp = 0.005;
+  public static final double driveKd = 0.0001;
   public static final double driveKs = 0.09341;
   public static final double driveKv = 0.16444;
   public static final double driveSimP = 0.05;
@@ -87,7 +87,7 @@ public class DriveConstants {
   public static final double turnEncoderVelocityFactor = (2.0 * Math.PI) / 60.0; // RPM -> Rad/Sec
 
   // Turn PID configuration
-  public static final double turnKp = 1.5;
+  public static final double turnKp = 1.1;
   public static final double turnKd = 0.0;
   public static final double turnSimP = 8.0;
   public static final double turnSimD = 0.0;
