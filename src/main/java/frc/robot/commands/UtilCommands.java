@@ -19,10 +19,7 @@ public class UtilCommands {
   }
 
   public static Command scoreL4(Coral coral, Elevator elevator) {
-    return new SequentialCommandGroup(
-        new InstantCommand(() -> elevator.setPosition(Constants.Elevator.L4), elevator)
-            .andThen(new WaitCommand(3.0))
-            .andThen(() -> coral.setSpeed(-0.15)));
+    return new InstantCommand(() -> elevator.setPosition(Constants.Elevator.L4), elevator);
   }
 
   public static Command scoreL3(Coral coral, Elevator elevator) {

@@ -365,6 +365,6 @@ public class Drive extends SubsystemBase {
   public Command testReefPos() {
     // Go to I
     return AutoBuilder.pathfindToPose(
-        new Pose2d(5.335, 5.159, new Rotation2d(-2 * Math.PI / 3)), constraints);
+        new Pose2d(3.735, 2.904, new Rotation2d(Math.PI / 3)), constraints);
   }
 }
