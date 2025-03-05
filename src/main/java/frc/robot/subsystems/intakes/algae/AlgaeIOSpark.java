@@ -47,6 +47,7 @@ public class AlgaeIOSpark implements AlgaeIO {
                 PersistMode.kPersistParameters));
     var algaeLiftMotorConfig = new SparkMaxConfig();
     algaeLiftMotorConfig.idleMode(IdleMode.kBrake);
+    algaeLiftMotorConfig.smartCurrentLimit(40);
     algaeLiftMotorConfig.closedLoop.pid(0.05, 0.0, 0.0005);
     algaeLiftMotorConfig.closedLoop.feedbackSensor(FeedbackSensor.kAbsoluteEncoder);
     tryUntilOk(
