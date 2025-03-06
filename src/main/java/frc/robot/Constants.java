@@ -13,6 +13,8 @@
 
 package frc.robot;
 
+import edu.wpi.first.math.geometry.Pose2d;
+import edu.wpi.first.math.geometry.Rotation2d;
 import edu.wpi.first.wpilibj.DriverStation.Alliance;
 import edu.wpi.first.wpilibj.RobotBase;
 
@@ -55,6 +57,21 @@ public final class Constants {
     public static final double algae2 = 55.0;
     public static final double algae1 = 35.0;
     public static final double intake = 3.3;
+  }
+
+  public static final class Poses {
+    public static final Pose2d A = new Pose2d(3.153, 4.193, new Rotation2d(0)); // A
+    public static final Pose2d B = new Pose2d(3.153, 3.857, new Rotation2d(0)); // B
+    public static final Pose2d C = new Pose2d(3.675, 2.938, new Rotation2d(Math.PI / 3)); // C
+    public static final Pose2d D = new Pose2d(3.957, 2.789, new Rotation2d(Math.PI / 3)); // D
+    public static final Pose2d E = new Pose2d(5.024, 2.775, new Rotation2d(2 * Math.PI / 3)); // E
+    public static final Pose2d F = new Pose2d(5.299, 2.936, new Rotation2d(2 * Math.PI / 3)); // F
+    public static final Pose2d G = new Pose2d(5.827, 3.845, new Rotation2d(Math.PI)); // G
+    public static final Pose2d H = new Pose2d(5.827, 4.163, new Rotation2d(Math.PI)); // H
+    public static final Pose2d I = new Pose2d(5.298, 5.090, new Rotation2d(-2 * Math.PI / 3)); // I
+    public static final Pose2d J = new Pose2d(5.016, 5.256, new Rotation2d(-2 * Math.PI / 3)); // J
+    public static final Pose2d K = new Pose2d(3.969, 5.264, new Rotation2d(-Math.PI / 3)); // K
+    public static final Pose2d L = new Pose2d(3.677, 5.091, new Rotation2d(-Math.PI / 3)); // L
   }
 
   public static final int inOut = 44;

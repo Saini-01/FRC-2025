@@ -100,7 +100,7 @@ public class DriveConstants {
   public static final double robotTurnkP = 2.75;
   public static final double robotTurnkD = 0.07;
   public static final double robotMassKg = 54.4311;
-  public static final double robotMOI = 7.85085;
+  public static final double robotMOI = 5.2675;
   public static final double wheelCOF = 1.2;
   public static final RobotConfig ppConfig =
       new RobotConfig(

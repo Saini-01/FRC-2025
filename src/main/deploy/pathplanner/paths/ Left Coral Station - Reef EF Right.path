@@ -1,0 +1,70 @@
+{
+  "version": "2025.0",
+  "waypoints": [
+    {
+      "anchor": {
+        "x": 1.482,
+        "y": 7.155
+      },
+      "prevControl": null,
+      "nextControl": {
+        "x": 3.281003289473684,
+        "y": 5.997450657894737
+      },
+      "isLocked": false,
+      "linkedName": "LCS"
+    },
+    {
+      "anchor": {
+        "x": 6.206003289473683,
+        "y": 4.217434210526315
+      },
+      "prevControl": {
+        "x": 6.408059210526315,
+        "y": 5.843503289473684
+      },
+      "nextControl": {
+        "x": 6.069059506081048,
+        "y": 3.1153628108427323
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 5.193,
+        "y": 2.751
+      },
+      "prevControl": {
+        "x": 6.263733552631578,
+        "y": 3.197532894736842
+      },
+      "nextControl": null,
+      "isLocked": false,
+      "linkedName": "Reef EF"
+    }
+  ],
+  "rotationTargets": [],
+  "constraintZones": [],
+  "pointTowardsZones": [],
+  "eventMarkers": [],
+  "globalConstraints": {
+    "maxVelocity": 2.5,
+    "maxAcceleration": 1.0,
+    "maxAngularVelocity": 540.0,
+    "maxAngularAcceleration": 720.0,
+    "nominalVoltage": 12.0,
+    "unlimited": false
+  },
+  "goalEndState": {
+    "velocity": 0,
+    "rotation": 119.99999999999999
+  },
+  "reversed": false,
+  "folder": "LCS",
+  "idealStartingState": {
+    "velocity": 0,
+    "rotation": -54.0
+  },
+  "useDefaultConstraints": true
+}

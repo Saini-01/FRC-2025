@@ -3,45 +3,45 @@
   "waypoints": [
     {
       "anchor": {
-        "x": 1.482,
-        "y": 7.155
+        "x": 2.0,
+        "y": 7.0
       },
       "prevControl": null,
       "nextControl": {
-        "x": 3.281003289473684,
-        "y": 5.997450657894737
-      },
-      "isLocked": false,
-      "linkedName": "LCS"
-    },
-    {
-      "anchor": {
-        "x": 6.206003289473683,
-        "y": 4.217434210526315
-      },
-      "prevControl": {
-        "x": 6.408059210526315,
-        "y": 5.843503289473684
-      },
-      "nextControl": {
-        "x": 6.069059506081048,
-        "y": 3.1153628108427323
+        "x": 3.013282910175676,
+        "y": 6.5274984191074985
       },
       "isLocked": false,
       "linkedName": null
     },
     {
       "anchor": {
-        "x": 5.193,
-        "y": 2.751
+        "x": 5.166769560390973,
+        "y": 5.0964860911203305
       },
       "prevControl": {
-        "x": 6.263733552631578,
-        "y": 3.197532894736842
+        "x": 4.166769560390973,
+        "y": 6.0964860911203305
+      },
+      "nextControl": {
+        "x": 6.166769560390973,
+        "y": 4.0964860911203305
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 7.0,
+        "y": 1.0
+      },
+      "prevControl": {
+        "x": 6.75,
+        "y": 2.5
       },
       "nextControl": null,
       "isLocked": false,
-      "linkedName": "Reef EF"
+      "linkedName": null
     }
   ],
   "rotationTargets": [],
@@ -49,8 +49,8 @@
   "pointTowardsZones": [],
   "eventMarkers": [],
   "globalConstraints": {
-    "maxVelocity": 1.5,
-    "maxAcceleration": 0.5,
+    "maxVelocity": 3.0,
+    "maxAcceleration": 3.0,
     "maxAngularVelocity": 540.0,
     "maxAngularAcceleration": 720.0,
     "nominalVoltage": 12.0,
@@ -58,13 +58,13 @@
   },
   "goalEndState": {
     "velocity": 0,
-    "rotation": 119.99999999999999
+    "rotation": 0.0
   },
   "reversed": false,
-  "folder": "LCS",
+  "folder": null,
   "idealStartingState": {
     "velocity": 0,
-    "rotation": -54.0
+    "rotation": 0.0
   },
-  "useDefaultConstraints": true
+  "useDefaultConstraints": false
 }

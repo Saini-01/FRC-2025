@@ -55,18 +55,18 @@ import org.littletonrobotics.junction.Logger;
 public class Drive extends SubsystemBase {
 
   public static final Pose2d[] reefPosListBlue = {
-    new Pose2d(2.979, 4.177, new Rotation2d(0)), // A
-    new Pose2d(2.979, 3.860, new Rotation2d(0)), // B
-    new Pose2d(3.627, 2.865, new Rotation2d(Math.PI / 3)), // C
-    new Pose2d(3.916, 2.702, new Rotation2d(Math.PI / 3)), // D
-    new Pose2d(5.079, 2.670, new Rotation2d(2 * Math.PI / 3)), // E
-    new Pose2d(5.325, 2.829, new Rotation2d(2 * Math.PI / 3)), // F
-    new Pose2d(5.870, 3.862, new Rotation2d(Math.PI)), // G
-    new Pose2d(5.870, 4.183, new Rotation2d(Math.PI)), // H
-    new Pose2d(5.335, 5.159, new Rotation2d(-2 * Math.PI / 3)), // I
-    new Pose2d(5.058, 5.324, new Rotation2d(-2 * Math.PI / 3)), // J
-    new Pose2d(3.919, 5.341, new Rotation2d(-Math.PI / 3)), // K
-    new Pose2d(3.649, 6.158, new Rotation2d(-Math.PI / 3)), // L
+    Constants.Poses.A,
+    Constants.Poses.B,
+    Constants.Poses.C,
+    Constants.Poses.D,
+    Constants.Poses.E,
+    Constants.Poses.F,
+    Constants.Poses.G,
+    Constants.Poses.H,
+    Constants.Poses.I,
+    Constants.Poses.J,
+    Constants.Poses.K,
+    Constants.Poses.L
   };
 
   private final PathConstraints constraints =
@@ -357,14 +357,10 @@ public class Drive extends SubsystemBase {
         minPos = pos;
       }
     }
-    return (DriverStation.getAlliance().orElse(Constants.backupAlliance) == Alliance.Red
-        ? AutoBuilder.pathfindToPoseFlipped(minPos, constraints)
-        : AutoBuilder.pathfindToPose(minPos, constraints));
+    return AutoBuilder.pathfindToPoseFlipped(minPos, constraints);
   }
 
   public Command testReefPos() {
-    // Go to I
-    return AutoBuilder.pathfindToPose(
-        new Pose2d(3.735, 2.904, new Rotation2d(Math.PI / 3)), constraints);
+    return AutoBuilder.pathfindToPoseFlipped(Constants.Poses.C, constraints);
   }
 }
