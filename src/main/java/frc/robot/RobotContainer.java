@@ -324,7 +324,7 @@ public class RobotContainer {
     // // Go to closest reef position
     jimmy
         .button(14)
-        .whileTrue((Commands.runEnd(() -> drive.goToReefPos(), () -> drive.stop(), drive)));
+        .whileTrue(drive.goToReefPos());
     // Auto intake Coral
     jimmy
         .button(3)
