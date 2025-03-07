@@ -25,7 +25,7 @@ import edu.wpi.first.wpilibj2.command.Command;
 import edu.wpi.first.wpilibj2.command.Commands;
 import edu.wpi.first.wpilibj2.command.InstantCommand;
 import edu.wpi.first.wpilibj2.command.button.CommandGenericHID;
-import edu.wpi.first.wpilibj2.command.button.CommandPS4Controller;
+import edu.wpi.first.wpilibj2.command.button.CommandPS5Controller;
 import edu.wpi.first.wpilibj2.command.sysid.SysIdRoutine;
 import frc.robot.commands.DriveCommands;
 import frc.robot.commands.UtilCommands;
@@ -69,7 +69,7 @@ public class RobotContainer {
   private final Vision vision;
   private final led mled;
   // Controller
-  private final CommandPS4Controller controller = new CommandPS4Controller(0);
+  private final CommandPS5Controller controller = new CommandPS5Controller(0);
   private final CommandGenericHID jimmy = new CommandGenericHID(1);
 
   // Dashboard inputs
@@ -188,7 +188,7 @@ public class RobotContainer {
         new InstantCommand(() -> elevator.setPosition(Constants.Elevator.intake), elevator));
 
     // algae.setDefaultCommand(new InstantCommand(() -> algae.setPosition(36.6), algae));
-    // // Lock to 0° when triangle button is held
+    // // // Lock to 0° when triangle button is held
 
     controller
         .triangle()
@@ -323,20 +323,14 @@ public class RobotContainer {
         .button(2)
         .whileTrue(Commands.runEnd(() -> algae.reverseAlgae(0.5), () -> algae.stop(), algae));
 
-    // Go to closest reef position
-    // jimmy
-    //     .button(14)
-    //     .whileTrue(
-    //         (Commands.runEnd(
-    //             () -> drive.goToReefPos(drive.findBestPose()), () -> drive.stop(), drive)));
+    // // Go to closest reef position
+    jimmy
+        .button(14)
+        .whileTrue((Commands.runEnd(() -> drive.goToReefPos(), () -> drive.stop(), drive)));
     // Auto intake Coral
     jimmy.button(3).whileTrue(UtilCommands.intakeCoral(coral).alongWith(
         mled.runPattern(LEDPattern.solid(Color.kGreenYellow).blink(Seconds.of(0.45)))));
 
-    // Test pathfollowing
-    jimmy
-        .button(14)
-        .whileTrue(Commands.runEnd(() -> drive.goToReefPos(), () -> drive.stop(), drive));
   }
 
   /**

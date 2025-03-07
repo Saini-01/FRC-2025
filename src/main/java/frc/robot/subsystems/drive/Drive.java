@@ -21,6 +21,7 @@ import com.pathplanner.lib.config.PIDConstants;
 import com.pathplanner.lib.controllers.PPHolonomicDriveController;
 import com.pathplanner.lib.path.PathConstraints;
 import com.pathplanner.lib.pathfinding.Pathfinding;
+import com.pathplanner.lib.util.FlippingUtil;
 import com.pathplanner.lib.util.PathPlannerLogging;
 import edu.wpi.first.hal.FRCNetComm.tInstances;
 import edu.wpi.first.hal.FRCNetComm.tResourceType;
@@ -42,11 +43,13 @@ import edu.wpi.first.wpilibj.Alert.AlertType;
 import edu.wpi.first.wpilibj.DriverStation;
 import edu.wpi.first.wpilibj.DriverStation.Alliance;
 import edu.wpi.first.wpilibj2.command.Command;
+import edu.wpi.first.wpilibj2.command.DeferredCommand;
 import edu.wpi.first.wpilibj2.command.SubsystemBase;
 import edu.wpi.first.wpilibj2.command.sysid.SysIdRoutine;
 import frc.robot.Constants;
 import frc.robot.Constants.Mode;
 import frc.robot.util.LocalADStarAK;
+import java.util.Set;
 import java.util.concurrent.locks.Lock;
 import java.util.concurrent.locks.ReentrantLock;
 import java.util.function.Supplier;
@@ -345,7 +348,8 @@ public class Drive extends SubsystemBase {
   }
 
   public Command goToReefPos() {
-    return AutoBuilder.pathfindToPoseFlipped(getReefPose().get(), constraints);
+    return new DeferredCommand(
+        () -> AutoBuilder.pathfindToPose(getReefPose().get(), constraints), Set.of(this));
   }
 
   public Supplier<Pose2d> getReefPose() {
@@ -355,14 +359,26 @@ public class Drive extends SubsystemBase {
       double currentY = getPose().getY();
       double minDist = Double.MAX_VALUE;
       double currentDist;
-      for (Pose2d pos : reefPosListBlue) {
-        currentDist = Math.pow(currentX - pos.getX(), 2) + Math.pow(currentY - pos.getY(), 2);
-        if (currentDist < minDist) {
-          minDist = currentDist;
-          idealPose = pos;
+      if (DriverStation.getAlliance().orElse(Constants.backupAlliance) == Alliance.Red) {
+        for (int i = 0; i < reefPosListBlue.length; i++) {
+          Pose2d pos = FlippingUtil.flipFieldPose(reefPosListBlue[i]);
+          currentDist = Math.pow(currentX - pos.getX(), 2) + Math.pow(currentY - pos.getY(), 2);
+          if (currentDist < minDist) {
+            minDist = currentDist;
+            idealPose = pos;
+          }
         }
+        return idealPose;
+      } else {
+        for (Pose2d pos : reefPosListBlue) {
+          currentDist = Math.pow(currentX - pos.getX(), 2) + Math.pow(currentY - pos.getY(), 2);
+          if (currentDist < minDist) {
+            minDist = currentDist;
+            idealPose = pos;
+          }
+        }
+        return idealPose;
       }
-      return idealPose;
     };
   }
 
