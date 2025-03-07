@@ -13,6 +13,8 @@
 
 package frc.robot;
 
+import static edu.wpi.first.units.Units.Seconds;
+
 import com.pathplanner.lib.auto.AutoBuilder;
 import com.pathplanner.lib.auto.NamedCommands;
 import edu.wpi.first.math.geometry.Pose2d;
@@ -49,9 +51,6 @@ import frc.robot.subsystems.vision.Vision;
 import frc.robot.subsystems.vision.VisionConstants;
 import frc.robot.subsystems.vision.VisionIO;
 import frc.robot.subsystems.vision.VisionIOPhotonVision;
-
-import static edu.wpi.first.units.Units.Seconds;
-
 import org.littletonrobotics.junction.networktables.LoggedDashboardChooser;
 
 /**
@@ -257,8 +256,7 @@ public class RobotContainer {
         .button(20)
         .whileTrue(
             Commands.runEnd(() -> coral.setSpeed(-0.15), () -> coral.setSpeed(0), coral)
-                .alongWith(
-                    mled.runPattern(LEDPattern.solid(Color.kGreen))));
+                .alongWith(mled.runPattern(LEDPattern.solid(Color.kGreen))));
 
     // Outtake the coral
     jimmy
@@ -328,9 +326,12 @@ public class RobotContainer {
         .button(14)
         .whileTrue((Commands.runEnd(() -> drive.goToReefPos(), () -> drive.stop(), drive)));
     // Auto intake Coral
-    jimmy.button(3).whileTrue(UtilCommands.intakeCoral(coral).alongWith(
-        mled.runPattern(LEDPattern.solid(Color.kGreenYellow).blink(Seconds.of(0.45)))));
-
+    jimmy
+        .button(3)
+        .whileTrue(
+            UtilCommands.intakeCoral(coral)
+                .alongWith(
+                    mled.runPattern(LEDPattern.solid(Color.kGreenYellow).blink(Seconds.of(0.45)))));
   }
 
   /**
