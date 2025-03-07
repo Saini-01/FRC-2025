@@ -18,10 +18,9 @@ public class led extends SubsystemBase {
   public led() {
     m_led.setLength(m_ledBuffer.getLength());
     setDefaultCommand(
-      runPattern(
-        LEDPattern.gradient(GradientType.kContinuous, Color.kGreen, Color.kGold)
-        .breathe(Seconds.of(2))
-      ));
+        runPattern(
+            LEDPattern.gradient(GradientType.kContinuous, Color.kGreen, Color.kGold)
+                .breathe(Seconds.of(2))));
 
     m_led.start();
   }

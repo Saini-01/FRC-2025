@@ -18,7 +18,9 @@ import com.pathplanner.lib.auto.NamedCommands;
 import edu.wpi.first.math.geometry.Pose2d;
 import edu.wpi.first.math.geometry.Rotation2d;
 import edu.wpi.first.wpilibj.GenericHID;
+import edu.wpi.first.wpilibj.LEDPattern;
 import edu.wpi.first.wpilibj.XboxController;
+import edu.wpi.first.wpilibj.util.Color;
 import edu.wpi.first.wpilibj2.command.Command;
 import edu.wpi.first.wpilibj2.command.Commands;
 import edu.wpi.first.wpilibj2.command.InstantCommand;
@@ -47,6 +49,9 @@ import frc.robot.subsystems.vision.Vision;
 import frc.robot.subsystems.vision.VisionConstants;
 import frc.robot.subsystems.vision.VisionIO;
 import frc.robot.subsystems.vision.VisionIOPhotonVision;
+
+import static edu.wpi.first.units.Units.Seconds;
+
 import org.littletonrobotics.junction.networktables.LoggedDashboardChooser;
 
 /**
@@ -246,15 +251,21 @@ public class RobotContainer {
     //     .share()
     //     .whileTrue(Commands.runEnd(() -> algae.setPosition(16.9), () -> algae.stopPivot(),
     // algae));
+
     // Intake the coral
     jimmy
         .button(20)
-        .whileTrue(Commands.runEnd(() -> coral.setSpeed(-0.15), () -> coral.setSpeed(0), coral));
+        .whileTrue(
+            Commands.runEnd(() -> coral.setSpeed(-0.15), () -> coral.setSpeed(0), coral)
+                .alongWith(
+                    mled.runPattern(LEDPattern.solid(Color.kGreen))));
 
     // Outtake the coral
     jimmy
         .button(21)
-        .whileTrue(Commands.runEnd(() -> coral.setSpeed(0.15), () -> coral.setSpeed(0), coral));
+        .whileTrue(
+            Commands.runEnd(() -> coral.setSpeed(0.15), () -> coral.setSpeed(0), coral)
+                .alongWith(mled.runPattern(LEDPattern.solid(Color.kRed))));
 
     // Intake the coral with higher speed and score L1
     jimmy
@@ -319,7 +330,8 @@ public class RobotContainer {
     //         (Commands.runEnd(
     //             () -> drive.goToReefPos(drive.findBestPose()), () -> drive.stop(), drive)));
     // Auto intake Coral
-    jimmy.button(3).whileTrue(UtilCommands.intakeCoral(coral));
+    jimmy.button(3).whileTrue(UtilCommands.intakeCoral(coral).alongWith(
+        mled.runPattern(LEDPattern.solid(Color.kGreenYellow).blink(Seconds.of(0.45)))));
 
     // Test pathfollowing
     jimmy
