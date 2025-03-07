@@ -3,13 +3,13 @@
   "waypoints": [
     {
       "anchor": {
-        "x": 1.482,
-        "y": 0.846
+        "x": 1.5299999999999994,
+        "y": 0.7740384615384619
       },
       "prevControl": null,
       "nextControl": {
-        "x": 6.6774671052585735,
-        "y": 1.6580592105237884
+        "x": 6.725467105258573,
+        "y": 1.5860976720622504
       },
       "isLocked": false,
       "linkedName": "RCS"
@@ -36,7 +36,7 @@
     "maxVelocity": 2.5,
     "maxAcceleration": 1.0,
     "maxAngularVelocity": 540.0,
-    "maxAngularAcceleration": 720.0,
+    "maxAngularAcceleration": 360.0,
     "nominalVoltage": 12.0,
     "unlimited": false
   },

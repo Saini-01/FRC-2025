@@ -3,13 +3,13 @@
   "waypoints": [
     {
       "anchor": {
-        "x": 1.482,
-        "y": 0.846
+        "x": 1.5299999999999994,
+        "y": 0.7740384615384619
       },
       "prevControl": null,
       "nextControl": {
-        "x": 2.1736627048817665,
-        "y": 1.4297894708632604
+        "x": 2.2216627048817656,
+        "y": 1.3578279324017222
       },
       "isLocked": false,
       "linkedName": "RCS"
@@ -28,7 +28,12 @@
       "linkedName": "Reef CD"
     }
   ],
-  "rotationTargets": [],
+  "rotationTargets": [
+    {
+      "waypointRelativePos": 0.5,
+      "rotationDegrees": 45.0
+    }
+  ],
   "constraintZones": [],
   "pointTowardsZones": [],
   "eventMarkers": [],
@@ -36,7 +41,7 @@
     "maxVelocity": 2.5,
     "maxAcceleration": 1.0,
     "maxAngularVelocity": 540.0,
-    "maxAngularAcceleration": 720.0,
+    "maxAngularAcceleration": 360.0,
     "nominalVoltage": 12.0,
     "unlimited": false
   },

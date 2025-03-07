@@ -75,4 +75,8 @@ public class CoralIOSpark implements CoralIO {
   public void runTo(double reference) {
     coralPID.setReference(reference, ControlType.kPosition);
   }
+
+  public double getCounts() {
+    return inOut.getEncoder().getPosition();
+  }
 }

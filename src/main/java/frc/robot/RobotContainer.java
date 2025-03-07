@@ -130,6 +130,9 @@ public class RobotContainer {
         break;
     }
 
+    // Configure NamedCommands
+    configureNamedCommands();
+
     // Set up auto routines
     autoChooser = new LoggedDashboardChooser<>("Auto Choices", AutoBuilder.buildAutoChooser());
 
@@ -151,13 +154,10 @@ public class RobotContainer {
 
     // Configure the button bindings
     configureButtonBindings();
-
-    // Configure NamedCommands
-    configureNamedCommands();
   }
 
   public void configureNamedCommands() {
-    NamedCommands.registerCommand("intakeWithStop", UtilCommands.intakeCoral(coral));
+    NamedCommands.registerCommand("intakeWithStop", UtilCommands.intakeCoralAuto(coral));
     NamedCommands.registerCommand("scoreL2", UtilCommands.scoreL2(coral, elevator));
     NamedCommands.registerCommand("scoreL3", UtilCommands.scoreL3(coral, elevator));
     NamedCommands.registerCommand("scoreProcessor", UtilCommands.scoreProcessor(algae, elevator));
@@ -315,12 +315,16 @@ public class RobotContainer {
     // Go to closest reef position
     // jimmy
     //     .button(14)
-    //     .whileTrue(Commands.runEnd(() -> drive.goToReefPos(), () -> drive.stop(), drive));
+    //     .whileTrue(
+    //         (Commands.runEnd(
+    //             () -> drive.goToReefPos(drive.findBestPose()), () -> drive.stop(), drive)));
     // Auto intake Coral
     jimmy.button(3).whileTrue(UtilCommands.intakeCoral(coral));
 
     // Test pathfollowing
-    jimmy.button(14).whileTrue(drive.testReefPos());
+    jimmy
+        .button(14)
+        .whileTrue(Commands.runEnd(() -> drive.goToReefPos(), () -> drive.stop(), drive));
   }
 
   /**

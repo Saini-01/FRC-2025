@@ -36,4 +36,8 @@ public class Coral extends SubsystemBase {
   public boolean getLimitState() {
     return m_coral.getLimitState();
   }
+
+  public double getCounts() {
+    return m_coral.getCounts();
+  }
 }

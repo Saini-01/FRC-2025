@@ -49,6 +49,7 @@ import frc.robot.Constants.Mode;
 import frc.robot.util.LocalADStarAK;
 import java.util.concurrent.locks.Lock;
 import java.util.concurrent.locks.ReentrantLock;
+import java.util.function.Supplier;
 import org.littletonrobotics.junction.AutoLogOutput;
 import org.littletonrobotics.junction.Logger;
 
@@ -344,20 +345,25 @@ public class Drive extends SubsystemBase {
   }
 
   public Command goToReefPos() {
-    Pose2d pose = poseEstimator.getEstimatedPosition();
-    double currentX = pose.getX();
-    double currentY = pose.getY();
-    double minDist = Double.MAX_VALUE;
-    Pose2d minPos = null;
-    double currentDist;
-    for (Pose2d pos : reefPosListBlue) {
-      currentDist = Math.pow(currentX - pos.getX(), 2) + Math.pow(currentY - pos.getY(), 2);
-      if (currentDist < minDist) {
-        minDist = currentDist;
-        minPos = pos;
+    return AutoBuilder.pathfindToPoseFlipped(getReefPose().get(), constraints);
+  }
+
+  public Supplier<Pose2d> getReefPose() {
+    return () -> {
+      Pose2d idealPose = null;
+      double currentX = getPose().getX();
+      double currentY = getPose().getY();
+      double minDist = Double.MAX_VALUE;
+      double currentDist;
+      for (Pose2d pos : reefPosListBlue) {
+        currentDist = Math.pow(currentX - pos.getX(), 2) + Math.pow(currentY - pos.getY(), 2);
+        if (currentDist < minDist) {
+          minDist = currentDist;
+          idealPose = pos;
+        }
       }
-    }
-    return AutoBuilder.pathfindToPoseFlipped(minPos, constraints);
+      return idealPose;
+    };
   }
 
   public Command testReefPos() {

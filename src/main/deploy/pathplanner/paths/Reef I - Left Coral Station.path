@@ -3,13 +3,13 @@
   "waypoints": [
     {
       "anchor": {
-        "x": 5.297847222222222,
-        "y": 5.089889684606481
+        "x": 5.2350852272727275,
+        "y": 5.136832386363635
       },
       "prevControl": null,
       "nextControl": {
-        "x": 4.663316120132662,
-        "y": 5.682764238970717
+        "x": 4.600554125183168,
+        "y": 5.729706940727871
       },
       "isLocked": false,
       "linkedName": "Reef I"
@@ -36,7 +36,7 @@
     "maxVelocity": 2.5,
     "maxAcceleration": 1.0,
     "maxAngularVelocity": 540.0,
-    "maxAngularAcceleration": 720.0,
+    "maxAngularAcceleration": 360.0,
     "nominalVoltage": 12.0,
     "unlimited": false
   },

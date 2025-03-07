@@ -27,7 +27,7 @@ public final class Constants {
   public static final Mode simMode = Mode.SIM;
   public static final Mode currentMode = RobotBase.isReal() ? Mode.REAL : simMode;
   // Set backup alliance in case .get() fails
-  public static final Alliance backupAlliance = Alliance.Blue;
+  public static final Alliance backupAlliance = Alliance.Red;
 
   public static enum Mode {
     /** Running on a real robot. */

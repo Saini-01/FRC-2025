@@ -30,6 +30,10 @@ public interface CoralIO {
     return false;
   }
 
+  public default double getCounts() {
+    return 0.0;
+  }
+
   public default void limitCoral() {}
 
   public default void runTo(double reference) {}

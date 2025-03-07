@@ -18,22 +18,56 @@ public class UtilCommands {
         .andThen(Commands.runEnd(() -> coral.intakeCoral(), () -> coral.stop(), coral));
   }
 
+  public static Command intakeCoralAuto(Coral coral) {
+    return Commands.runEnd(() -> coral.setSpeed(-0.15), () -> coral.stop(), coral)
+        .raceWith(new LimitSwitchCommand(coral))
+        .andThen(Commands.runOnce(() -> coral.resetEncoder()))
+        .andThen(new CoralCommand(coral));
+  }
+
   public static Command scoreL4(Coral coral, Elevator elevator) {
-    return new InstantCommand(() -> elevator.setPosition(Constants.Elevator.L4), elevator);
+    return Commands.run(() -> elevator.setPosition(Constants.Elevator.L4), elevator)
+        .raceWith(
+            new WaitCommand(3)
+                .andThen(
+                    Commands.runEnd(
+                            () -> coral.setSpeed(-0.15),
+                            () -> {
+                              coral.stop();
+                              elevator.setPosition(Constants.Elevator.intake);
+                            },
+                            coral)
+                        .raceWith(new WaitCommand(1.5))));
   }
 
   public static Command scoreL3(Coral coral, Elevator elevator) {
-    return new SequentialCommandGroup(
-        new InstantCommand(() -> elevator.setPosition(Constants.Elevator.L3), elevator)
-            .andThen(new WaitCommand(3.0))
-            .andThen(() -> coral.setSpeed(-0.15)));
+    return Commands.run(() -> elevator.setPosition(Constants.Elevator.L3), elevator)
+        .raceWith(
+            new WaitCommand(3)
+                .andThen(
+                    Commands.runEnd(
+                            () -> coral.setSpeed(-0.15),
+                            () -> {
+                              coral.stop();
+                              elevator.setPosition(Constants.Elevator.intake);
+                            },
+                            coral)
+                        .raceWith(new WaitCommand(1.5))));
   }
 
   public static Command scoreL2(Coral coral, Elevator elevator) {
-    return new SequentialCommandGroup(
-        new InstantCommand(() -> elevator.setPosition(Constants.Elevator.L2), elevator)
-            .andThen(new WaitCommand(3.0))
-            .andThen(() -> coral.setSpeed(-0.15)));
+    return Commands.run(() -> elevator.setPosition(Constants.Elevator.L2), elevator)
+        .raceWith(
+            new WaitCommand(3)
+                .andThen(
+                    Commands.runEnd(
+                            () -> coral.setSpeed(-0.15),
+                            () -> {
+                              coral.stop();
+                              elevator.setPosition(Constants.Elevator.intake);
+                            },
+                            coral)
+                        .raceWith(new WaitCommand(1.5))));
   }
 
   public static Command scoreProcessor(Algae algae, Elevator elevator) {
