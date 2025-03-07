@@ -74,7 +74,7 @@ public class Drive extends SubsystemBase {
   };
 
   private final PathConstraints constraints =
-      new PathConstraints(2.5, 1, Units.degreesToRadians(540), Units.degreesToRadians(720));
+      new PathConstraints(1.2, 0.5, Units.degreesToRadians(540), Units.degreesToRadians(360));
 
   static final Lock odometryLock = new ReentrantLock();
   private final GyroIO gyroIO;
@@ -348,6 +348,7 @@ public class Drive extends SubsystemBase {
   }
 
   public Command goToReefPos() {
+    System.out.println("running");
     return new DeferredCommand(
         () -> AutoBuilder.pathfindToPose(getReefPose().get(), constraints), Set.of(this));
   }
