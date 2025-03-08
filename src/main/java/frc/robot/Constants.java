@@ -51,7 +51,7 @@ public final class Constants {
     public static final int limitSwitchBottom = 0;
     public static final int limitSwitchTop = 0;
     public static final double processor = 11.0;
-    public static final double L2 = 19.5;
+    public static final double L2 = 20.5;
     public static final double L3 = 44.0;
     public static final double L4 = 76.9;
     public static final double algae2 = 55.0;
