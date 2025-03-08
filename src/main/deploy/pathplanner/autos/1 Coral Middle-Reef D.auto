@@ -5,16 +5,9 @@
     "data": {
       "commands": [
         {
-          "type": "parallel",
+          "type": "path",
           "data": {
-            "commands": [
-              {
-                "type": "path",
-                "data": {
-                  "pathName": "Middle - Reef D"
-                }
-              }
-            ]
+            "pathName": "Middle - Reef D"
           }
         },
         {
@@ -27,12 +20,6 @@
           "type": "path",
           "data": {
             "pathName": "Reef D - Right Coral Station"
-          }
-        },
-        {
-          "type": "wait",
-          "data": {
-            "waitTime": 3.0
           }
         },
         {

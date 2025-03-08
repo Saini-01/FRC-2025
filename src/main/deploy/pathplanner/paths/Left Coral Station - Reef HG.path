@@ -9,7 +9,7 @@
       "prevControl": null,
       "nextControl": {
         "x": 1.9569759348839646,
-        "y": 7.005175498920311
+        "y": 7.005175498920312
       },
       "isLocked": false,
       "linkedName": "LCS"
@@ -49,8 +49,8 @@
   "pointTowardsZones": [],
   "eventMarkers": [],
   "globalConstraints": {
-    "maxVelocity": 2.5,
-    "maxAcceleration": 1.0,
+    "maxVelocity": 3.5,
+    "maxAcceleration": 1.5,
     "maxAngularVelocity": 540.0,
     "maxAngularAcceleration": 360.0,
     "nominalVoltage": 12.0,

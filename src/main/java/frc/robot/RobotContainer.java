@@ -86,10 +86,17 @@ public class RobotContainer {
         drive =
             new Drive(
                 new GyroIONavX(),
+                // new GyroIO() {},
                 new ModuleIOSpark(0),
                 new ModuleIOSpark(1),
                 new ModuleIOSpark(2),
-                new ModuleIOSpark(3));
+                new ModuleIOSpark(3)
+                // new ModuleIOSim(),
+                // new ModuleIOSim(),
+                // new ModuleIOSim(),
+                // new ModuleIOSim()
+                );
+
         vision =
             new Vision(
                 drive::addVisionMeasurement,
