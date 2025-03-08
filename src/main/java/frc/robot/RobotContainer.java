@@ -173,6 +173,8 @@ public class RobotContainer {
     NamedCommands.registerCommand("scoreL3", UtilCommands.scoreL3(coral, elevator));
     NamedCommands.registerCommand("scoreProcessor", UtilCommands.scoreProcessor(algae, elevator));
     NamedCommands.registerCommand("scoreL4", UtilCommands.scoreL4(coral, elevator));
+    NamedCommands.registerCommand(
+        "movetoL4", Commands.run(() -> elevator.setPosition(Constants.Elevator.L4)));
   }
 
   /**
