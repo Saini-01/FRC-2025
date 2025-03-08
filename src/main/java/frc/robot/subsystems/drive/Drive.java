@@ -348,7 +348,6 @@ public class Drive extends SubsystemBase {
   }
 
   public Command goToReefPos() {
-    System.out.println("running");
     return new DeferredCommand(
         () -> AutoBuilder.pathfindToPose(getReefPose().get(), constraints), Set.of(this));
   }
