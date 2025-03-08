@@ -48,14 +48,14 @@
   "eventMarkers": [
     {
       "name": "movetoL4",
-      "waypointRelativePos": 0.8549280177187225,
+      "waypointRelativePos": 0.8172757475083031,
       "endWaypointRelativePos": null,
       "command": null
     }
   ],
   "globalConstraints": {
-    "maxVelocity": 4.5,
-    "maxAcceleration": 3.0,
+    "maxVelocity": 5.5,
+    "maxAcceleration": 3.5,
     "maxAngularVelocity": 540.0,
     "maxAngularAcceleration": 360.0,
     "nominalVoltage": 12.0,
