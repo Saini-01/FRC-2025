@@ -48,8 +48,6 @@ public final class Constants {
     public static final double ks = 2.0;
     public static final double kg = 0.712;
     public static final double kv = 0.95;
-    public static final int limitSwitchBottom = 0;
-    public static final int limitSwitchTop = 0;
     public static final double processor = 11.0;
     public static final double L2 = 20.5;
     public static final double L3 = 44.0;
