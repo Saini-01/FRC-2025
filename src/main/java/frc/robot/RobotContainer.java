@@ -65,6 +65,7 @@ public class RobotContainer {
   private final Elevator elevator;
   private final Algae algae;
   private final Coral coral;
+  @SuppressWarnings("unused")
   private final Vision vision;
   private final led mled;
   // Controller
