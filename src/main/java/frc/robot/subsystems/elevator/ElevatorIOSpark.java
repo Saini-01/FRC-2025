@@ -10,6 +10,7 @@ import com.revrobotics.spark.SparkBase.ResetMode;
 import com.revrobotics.spark.SparkClosedLoopController;
 import com.revrobotics.spark.SparkLowLevel.MotorType;
 import com.revrobotics.spark.SparkMax;
+import com.revrobotics.spark.config.ClosedLoopConfig.FeedbackSensor;
 import com.revrobotics.spark.config.SparkBaseConfig.IdleMode;
 import com.revrobotics.spark.config.SparkMaxConfig;
 import edu.wpi.first.math.controller.ElevatorFeedforward;
@@ -28,8 +29,6 @@ public class ElevatorIOSpark implements ElevatorIO {
   private double setpoint;
   private double feedforward;
   private Timer timer;
-  // private final DigitalInput limitSwitchBottom;
-  // private final DigitalInput limitSwitchTop;
 
   public ElevatorIOSpark() {
     // Replace with encoder value of elevator's "zero" position
@@ -46,7 +45,7 @@ public class ElevatorIOSpark implements ElevatorIO {
     elevatorMotorLeftConfig.closedLoop.iZone(6);
     elevatorMotorLeftConfig.closedLoopRampRate(2.0);
     elevatorMotorLeftConfig.smartCurrentLimit(40);
-    // elevatorMotorLeftConfig.closedLoop.feedbackSensor(FeedbackSensor.kPrimaryEncoder);
+    elevatorMotorLeftConfig.closedLoop.feedbackSensor(FeedbackSensor.kPrimaryEncoder);
 
     // Safely apply config to motor controller
     tryUntilOk(
@@ -83,10 +82,6 @@ public class ElevatorIOSpark implements ElevatorIO {
     timer.reset();
 
     updateMotionProfile();
-
-    // Initialize limit switches
-    // limitSwitchBottom = new DigitalInput(Constants.limitSwitchBottom);
-    // limitSwitchTop = new DigitalInput(Constants.limitSwitchTop);
   }
 
   public void goUp() {
@@ -123,21 +118,6 @@ public class ElevatorIOSpark implements ElevatorIO {
   }
 
   private void goTo() {
-    // var currentVal = elevatorMotorLeft.getEncoder().getPosition();
-    // if ((currentVal < setpoint)) {
-    //   // if ((currentVal < setpoint) && limitSwitchTop.get()) {
-    //   // trying to go up but already hit top limit switch, do nothing
-    //   elevatorMotorLeft.stopMotor();
-    //   elevatorMotorRight.stopMotor();
-    // } else if ((currentVal > setpoint)) {
-    //   // } else if ((currentVal > setpoint) && limitSwitchBottom.get()) {
-    //   // trying to go down but already hit lower limit switch, do nothing
-    //   elevatorMotorLeft.stopMotor();
-    //   elevatorMotorRight.stopMotor();
-    // } else {
-    // Go to setpoint using PID
-    // elevatorMotorLeftController.setReference(setpoint, ControlType.kPosition);
-    // }
     double elapsedTime = timer.get();
     if (profile.isFinished(elapsedTime)) {
       targetState = new TrapezoidProfile.State(setpoint, 0.0);
@@ -171,7 +151,6 @@ public class ElevatorIOSpark implements ElevatorIO {
     inputs.velocity = elevatorMotorLeft.getEncoder().getVelocity();
   }
 
-  @Override
   public void resetEncoder() {
     elevatorMotorLeft.getEncoder().setPosition(0);
     elevatorMotorRight.getEncoder().setPosition(0);
