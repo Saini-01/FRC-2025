@@ -324,7 +324,7 @@ public class RobotContainer {
     // Intake Algae
     jimmy
         .button(1)
-        .whileTrue(Commands.runEnd(() -> algae.runAlgae(0.2), () -> algae.stop(), algae));
+        .whileTrue(Commands.runEnd(() -> algae.runAlgae(0.5), () -> algae.stop(), algae));
     // Outtake Algae
     jimmy
         .button(2)

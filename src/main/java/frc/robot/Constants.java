@@ -44,7 +44,7 @@ public final class Constants {
     public static final int elevatorLeft = 40;
     public static final int elevatorRight = 41;
     public static final double elevatorMaxVelocity = 1.5;
-    public static final double elevatorMaxAcceleration = 0.095;
+    public static final double elevatorMaxAcceleration = 0.11875;
     public static final double ks = 2.0;
     public static final double kg = 0.712;
     public static final double kv = 0.95;
@@ -52,7 +52,7 @@ public final class Constants {
     public static final int limitSwitchTop = 0;
     public static final double processor = 11.0;
     public static final double L2 = 20.5;
-    public static final double L3 = 44.0;
+    public static final double L3 = 43.25;
     public static final double L4 = 76.9;
     public static final double algae2 = 55.0;
     public static final double algae1 = 35.0;
