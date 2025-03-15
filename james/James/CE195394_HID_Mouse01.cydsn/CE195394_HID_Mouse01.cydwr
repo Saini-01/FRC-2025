@@ -1,0 +1,493 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<DesignWideResources xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://cypress.com/xsd/cydwr">
+  <Group key="Clock2">
+    <Group key="DesigneWideClks" />
+    <Group key="LocalClks" />
+    <Group key="SourceClks" />
+    <Group key="SystemClks">
+      <Group key="1F7CF08C-1B36-4851-9441-035049A4211B">
+        <Data key="check_tolerance" value="True" />
+        <Data key="desired_freq" value="0" />
+        <Data key="desired_unit" value="15" />
+        <Data key="divider" value="0" />
+        <Data key="domain" value="DIGITAL" />
+        <Data key="enabled" value="False" />
+        <Data key="minus_tolerance" value="0" />
+        <Data key="name" value="Digital_Signal" />
+        <Data key="netlist_name" value="Digital Signal" />
+        <Data key="placement" value="GLOBAL" />
+        <Data key="plus_tolerance" value="0" />
+        <Data key="src_clk_id" value="" />
+        <Data key="src_clk_name" value="" />
+        <Data key="start_on_reset" value="False" />
+        <Data key="sync_with_bus_clk" value="True" />
+        <Data key="user_set_domain" value="False" />
+      </Group>
+      <Group key="39D5E4C2-EBFC-44ab-AE3D-19F9BBFD674D">
+        <Data key="check_tolerance" value="True" />
+        <Data key="desired_freq" value="48" />
+        <Data key="desired_unit" value="6" />
+        <Data key="divider" value="0" />
+        <Data key="domain" value="DIGITAL" />
+        <Data key="enabled" value="True" />
+        <Data key="minus_tolerance" value="0" />
+        <Data key="name" value="PLL_OUT" />
+        <Data key="netlist_name" value="PLL_OUT" />
+        <Data key="placement" value="GLOBAL" />
+        <Data key="plus_tolerance" value="0" />
+        <Data key="src_clk_id" value="CEF43CFB-0213-49b9-B980-2FFAB81C5B47" />
+        <Data key="src_clk_name" value="IMO" />
+        <Data key="start_on_reset" value="True" />
+        <Data key="sync_with_bus_clk" value="True" />
+        <Data key="user_set_domain" value="False" />
+      </Group>
+      <Group key="46B167E3-1786-4598-8688-AACCF18668D4">
+        <Data key="check_tolerance" value="True" />
+        <Data key="desired_freq" value="33" />
+        <Data key="desired_unit" value="6" />
+        <Data key="divider" value="0" />
+        <Data key="domain" value="DIGITAL" />
+        <Data key="enabled" value="False" />
+        <Data key="minus_tolerance" value="0" />
+        <Data key="name" value="XTAL" />
+        <Data key="netlist_name" value="XTAL" />
+        <Data key="placement" value="GLOBAL" />
+        <Data key="plus_tolerance" value="0" />
+        <Data key="src_clk_id" value="" />
+        <Data key="src_clk_name" value="" />
+        <Data key="start_on_reset" value="False" />
+        <Data key="sync_with_bus_clk" value="True" />
+        <Data key="user_set_domain" value="False" />
+        <Data key="xtal_enable_fault_recovery" value="False" />
+        <Data key="xtal_minus_Crystal_acuracy_name" value="0" />
+        <Data key="xtal_plus_crystal_acuracy_name" value="0" />
+      </Group>
+      <Group key="75C2148C-3656-4d8a-846D-0CAE99AB6FF7">
+        <Data key="check_tolerance" value="True" />
+        <Data key="clk_key_bus_usedivider" value="True" />
+        <Data key="desired_freq" value="0" />
+        <Data key="desired_unit" value="15" />
+        <Data key="divider" value="1" />
+        <Data key="domain" value="DIGITAL" />
+        <Data key="enabled" value="True" />
+        <Data key="minus_tolerance" value="0" />
+        <Data key="name" value="BUS_CLK" />
+        <Data key="netlist_name" value="BUS_CLK" />
+        <Data key="placement" value="GLOBAL" />
+        <Data key="plus_tolerance" value="0" />
+        <Data key="src_clk_id" value="61737EF6-3B74-48f9-8B91-F7473A442AE7" />
+        <Data key="src_clk_name" value="MASTER_CLK" />
+        <Data key="start_on_reset" value="True" />
+        <Data key="sync_with_bus_clk" value="True" />
+        <Data key="user_set_domain" value="False" />
+      </Group>
+      <Group key="61737EF6-3B74-48f9-8B91-F7473A442AE7">
+        <Data key="check_tolerance" value="True" />
+        <Data key="desired_freq" value="0" />
+        <Data key="desired_unit" value="15" />
+        <Data key="divider" value="1" />
+        <Data key="domain" value="DIGITAL" />
+        <Data key="enabled" value="True" />
+        <Data key="master_divider_used" value="True" />
+        <Data key="minus_tolerance" value="0" />
+        <Data key="name" value="MASTER_CLK" />
+        <Data key="netlist_name" value="MASTER_CLK" />
+        <Data key="placement" value="GLOBAL" />
+        <Data key="plus_tolerance" value="0" />
+        <Data key="src_clk_id" value="39D5E4C2-EBFC-44ab-AE3D-19F9BBFD674D" />
+        <Data key="src_clk_name" value="PLL_OUT" />
+        <Data key="start_on_reset" value="True" />
+        <Data key="sync_with_bus_clk" value="True" />
+        <Data key="user_set_domain" value="False" />
+      </Group>
+      <Group key="96816ED8-BCFA-4aad-B6AF-0E41C02E8C31">
+        <Data key="check_tolerance" value="True" />
+        <Data key="clk_key_usb_imox2" value="True" />
+        <Data key="clk_key_usb_usedivider" value="False" />
+        <Data key="desired_freq" value="48" />
+        <Data key="desired_unit" value="6" />
+        <Data key="divider" value="1" />
+        <Data key="domain" value="DIGITAL" />
+        <Data key="enabled" value="True" />
+        <Data key="minus_tolerance" value="0" />
+        <Data key="name" value="USB_CLK" />
+        <Data key="netlist_name" value="USB_CLK" />
+        <Data key="placement" value="GLOBAL" />
+        <Data key="plus_tolerance" value="0" />
+        <Data key="src_clk_id" value="CEF43CFB-0213-49b9-B980-2FFAB81C5B47" />
+        <Data key="src_clk_name" value="IMO" />
+        <Data key="start_on_reset" value="False" />
+        <Data key="sync_with_bus_clk" value="True" />
+        <Data key="user_set_domain" value="False" />
+      </Group>
+      <Group key="315365C3-2E3E-4f04-84A2-BB564A173261">
+        <Data key="check_tolerance" value="True" />
+        <Data key="desired_freq" value="0" />
+        <Data key="desired_unit" value="15" />
+        <Data key="divider" value="0" />
+        <Data key="domain" value="DIGITAL" />
+        <Data key="enabled" value="True" />
+        <Data key="ilo_oscillator" value="ILO_100kHz" />
+        <Data key="minus_tolerance" value="0" />
+        <Data key="name" value="ILO" />
+        <Data key="netlist_name" value="ILO" />
+        <Data key="placement" value="GLOBAL" />
+        <Data key="plus_tolerance" value="0" />
+        <Data key="src_clk_id" value="" />
+        <Data key="src_clk_name" value="" />
+        <Data key="start_on_reset" value="True" />
+        <Data key="sync_with_bus_clk" value="True" />
+        <Data key="user_set_domain" value="False" />
+      </Group>
+      <Group key="CEF43CFB-0213-49b9-B980-2FFAB81C5B47">
+        <Data key="check_tolerance" value="True" />
+        <Data key="desired_freq" value="24" />
+        <Data key="desired_unit" value="6" />
+        <Data key="divider" value="0" />
+        <Data key="domain" value="DIGITAL" />
+        <Data key="enabled" value="True" />
+        <Data key="imo_doubler" value="False" />
+        <Data key="imo_oscillator" value="IMO_24MHZ" />
+        <Data key="minus_tolerance" value="0" />
+        <Data key="name" value="IMO" />
+        <Data key="netlist_name" value="IMO" />
+        <Data key="placement" value="GLOBAL" />
+        <Data key="plus_tolerance" value="0" />
+        <Data key="src_clk_id" value="" />
+        <Data key="src_clk_name" value="" />
+        <Data key="start_on_reset" value="True" />
+        <Data key="sync_with_bus_clk" value="True" />
+        <Data key="user_set_domain" value="False" />
+      </Group>
+      <Group key="EC9D9168-D68F-4573-AC21-F93D3BF005CD">
+        <Data key="check_tolerance" value="True" />
+        <Data key="desired_freq" value="32.768" />
+        <Data key="desired_unit" value="3" />
+        <Data key="divider" value="0" />
+        <Data key="domain" value="DIGITAL" />
+        <Data key="enabled" value="False" />
+        <Data key="minus_tolerance" value="0" />
+        <Data key="name" value="XTAL_32KHZ" />
+        <Data key="netlist_name" value="XTAL 32kHz" />
+        <Data key="placement" value="GLOBAL" />
+        <Data key="plus_tolerance" value="0" />
+        <Data key="src_clk_id" value="" />
+        <Data key="src_clk_name" value="" />
+        <Data key="start_on_reset" value="False" />
+        <Data key="sync_with_bus_clk" value="True" />
+        <Data key="user_set_domain" value="False" />
+        <Data key="xtal_minus_Crystal_acuracy_name" value="0" />
+        <Data key="xtal_plus_crystal_acuracy_name" value="0" />
+      </Group>
+    </Group>
+  </Group>
+  <Group key="Component">
+    <Group key="v1">
+      <Data key="cy_boot" value="cy_boot_v5_82" />
+      <Data key="Em_EEPROM_Dynamic" value="Em_EEPROM_Dynamic_v2_20" />
+      <Data key="LIN_Dynamic" value="LIN_Dynamic_v6_0" />
+    </Group>
+  </Group>
+  <Group key="DWRInstGuidMapping">
+    <Group key="Pin">
+      <Data key="0b3f513e-2d8b-4155-a101-f0475ffc28a7" value="Pin_31" />
+      <Data key="0b74ecba-2dfd-4525-9458-1bc20e0dabec" value="Pin_23" />
+      <Data key="0db1b4dd-bed1-4627-94f9-3ff8888f8b53" value="Pin_13" />
+      <Data key="1eb98814-6600-4a2c-91ea-4313a882762e/16a808f6-2e13-45b9-bce0-b001c8655113" value="ADC_SAR_2_Bypass" />
+      <Data key="2e614c9a-4b34-4ecc-adbb-6277c2f19a11" value="Pin_11" />
+      <Data key="2ee490c6-7458-446d-94d2-2b22b4a4727e" value="Pin_32" />
+      <Data key="4d0c4001-1437-4468-88bf-9d0dc8d3aeb4" value="Pin_26" />
+      <Data key="4f0d2f4a-79e6-4bcf-8ff5-f3d03a46e3ae" value="Pin_25" />
+      <Data key="6e563db4-346e-4ae5-9f4b-e9ba52430e81" value="Pin_6" />
+      <Data key="7bc81e65-1a36-40a9-9c5d-02a2d68d1e85" value="Pin_16" />
+      <Data key="8ca1d93c-a2f8-47bc-a2c7-58bdf963b954" value="Pin_10" />
+      <Data key="8d318d8b-cf7b-4b6b-b02c-ab1c5c49d0ba" value="Pin_1" />
+      <Data key="9a756214-43ee-43b8-823c-bdc2dfac4c48" value="Pin_28" />
+      <Data key="9c741906-1f5a-40b4-b8f9-fb41901a9355" value="Pin_19" />
+      <Data key="9ecf7221-2f4b-40aa-8ea1-a0e06fcd4de3" value="Pin_21" />
+      <Data key="30febe7f-bd3a-4ab9-a9b7-13aea51eb84a" value="Pin_5" />
+      <Data key="37a6018a-6372-43d0-9be8-7b1692b0da90" value="Pin_7" />
+      <Data key="80ddfb22-f961-41b0-bf48-1b8360625ca3" value="Pin_9" />
+      <Data key="115a0928-48e6-499b-ad80-38bee173398e" value="Pin_23" />
+      <Data key="337ce543-c811-491e-a637-19eb3e66e60b" value="Pin_4" />
+      <Data key="552faf00-97dc-47bf-ad14-15574b2c6e9b" value="Button_1" />
+      <Data key="4619b184-286c-422b-b361-ce5010f26c1a" value="Pin_20" />
+      <Data key="05421da7-1404-41b8-8e5b-928d7a969672" value="Pin_8" />
+      <Data key="7385a6d8-5ecd-4df9-9245-7245542ab636/8b77a6c4-10a0-4390-971c-672353e2a49c" value="USBFS_1_Dm" />
+      <Data key="7385a6d8-5ecd-4df9-9245-7245542ab636/618a72fc-5ddd-4df5-958f-a3d55102db42" value="USBFS_1_Dp" />
+      <Data key="49470ae5-357a-4971-a5f4-e0d847d2f43e/16a808f6-2e13-45b9-bce0-b001c8655113" value="ADC_SAR_1_Bypass" />
+      <Data key="96573b61-cb9c-48f0-8169-8132f7d93f88" value="Pin_17" />
+      <Data key="77715107-f8d5-47e5-a629-0fb83101ac6b" value="Pin_3" />
+      <Data key="a6f90923-a287-44bd-993c-4394f6c8c802" value="Pin_22" />
+      <Data key="a84c2782-142c-4cd0-84b2-c72ce597bae5" value="Pin_2" />
+      <Data key="a220d4ab-1276-4152-bb3b-f7b1e89cbb6b" value="Pin_12" />
+      <Data key="b7c153ad-8c4c-477f-8527-0f80e9589747" value="Pin_24" />
+      <Data key="b8b8c1db-e256-4850-b367-5d1d90332e8a" value="Pin_27" />
+      <Data key="b8601e5f-3d08-498e-a498-9bb26aee752a" value="Pin_29" />
+      <Data key="b329357b-4e5c-4255-abb5-8c00de072109" value="Pin_14" />
+      <Data key="ebbea97f-9cce-4d3e-bb45-28dfaa8f5f6c" value="Pin_30" />
+      <Data key="f4b4d16e-79c5-4620-8da3-7f69fe3ecf0b" value="Pin_15" />
+      <Data key="f8d91b03-02f1-4455-b332-54d48a0cfa94" value="Pin_18" />
+      <Data key="f09b8a66-c322-4c2d-996a-5d78ba656b80" value="shootSpeaker" />
+      <Data key="f95a2ac9-185c-4a10-81fe-17bae5834b92/ed092b9b-d398-4703-be89-cebf998501f6" value="LCD_Char_1_LCDPort" />
+    </Group>
+  </Group>
+  <Group key="Pin2">
+    <Group key="0b3f513e-2d8b-4155-a101-f0475ffc28a7">
+      <Group key="0">
+        <Data key="Port Format" value="3,1" />
+      </Group>
+    </Group>
+    <Group key="0b74ecba-2dfd-4525-9458-1bc20e0dabec">
+      <Group key="0">
+        <Data key="Port Format" value="1,2" />
+      </Group>
+    </Group>
+    <Group key="0db1b4dd-bed1-4627-94f9-3ff8888f8b53">
+      <Group key="0">
+        <Data key="Port Format" value="2,6" />
+      </Group>
+    </Group>
+    <Group key="2e614c9a-4b34-4ecc-adbb-6277c2f19a11">
+      <Group key="0">
+        <Data key="Port Format" value="3,7" />
+      </Group>
+    </Group>
+    <Group key="2ee490c6-7458-446d-94d2-2b22b4a4727e">
+      <Group key="0">
+        <Data key="Port Format" value="15,2" />
+      </Group>
+    </Group>
+    <Group key="4d0c4001-1437-4468-88bf-9d0dc8d3aeb4">
+      <Group key="0">
+        <Data key="Port Format" value="1,5" />
+      </Group>
+    </Group>
+    <Group key="4f0d2f4a-79e6-4bcf-8ff5-f3d03a46e3ae">
+      <Group key="0">
+        <Data key="Port Format" value="1,4" />
+      </Group>
+    </Group>
+    <Group key="6e563db4-346e-4ae5-9f4b-e9ba52430e81">
+      <Group key="0">
+        <Data key="Port Format" value="3,2" />
+      </Group>
+    </Group>
+    <Group key="7bc81e65-1a36-40a9-9c5d-02a2d68d1e85">
+      <Group key="0">
+        <Data key="Port Format" value="2,3" />
+      </Group>
+    </Group>
+    <Group key="8ca1d93c-a2f8-47bc-a2c7-58bdf963b954">
+      <Group key="0">
+        <Data key="Port Format" value="3,6" />
+      </Group>
+    </Group>
+    <Group key="8d318d8b-cf7b-4b6b-b02c-ab1c5c49d0ba">
+      <Group key="0">
+        <Data key="Port Format" value="0,3" />
+      </Group>
+    </Group>
+    <Group key="9a756214-43ee-43b8-823c-bdc2dfac4c48">
+      <Group key="0">
+        <Data key="Port Format" value="15,0" />
+      </Group>
+    </Group>
+    <Group key="9c741906-1f5a-40b4-b8f9-fb41901a9355">
+      <Group key="0">
+        <Data key="Port Format" value="2,0" />
+      </Group>
+    </Group>
+    <Group key="9ecf7221-2f4b-40aa-8ea1-a0e06fcd4de3">
+      <Group key="0">
+        <Data key="Port Format" value="0,4" />
+      </Group>
+    </Group>
+    <Group key="30febe7f-bd3a-4ab9-a9b7-13aea51eb84a">
+      <Group key="0">
+        <Data key="Port Format" value="0,1" />
+      </Group>
+    </Group>
+    <Group key="37a6018a-6372-43d0-9be8-7b1692b0da90">
+      <Group key="0">
+        <Data key="Port Format" value="3,3" />
+      </Group>
+    </Group>
+    <Group key="80ddfb22-f961-41b0-bf48-1b8360625ca3">
+      <Group key="0">
+        <Data key="Port Format" value="3,5" />
+      </Group>
+    </Group>
+    <Group key="115a0928-48e6-499b-ad80-38bee173398e">
+      <Group key="0">
+        <Data key="Port Format" value="0,7" />
+      </Group>
+    </Group>
+    <Group key="337ce543-c811-491e-a637-19eb3e66e60b">
+      <Group key="0">
+        <Data key="Port Format" value="0,0" />
+      </Group>
+    </Group>
+    <Group key="4619b184-286c-422b-b361-ce5010f26c1a">
+      <Group key="0">
+        <Data key="Port Format" value="0,7" />
+      </Group>
+    </Group>
+    <Group key="05421da7-1404-41b8-8e5b-928d7a969672">
+      <Group key="0">
+        <Data key="Port Format" value="3,4" />
+      </Group>
+    </Group>
+    <Group key="7385a6d8-5ecd-4df9-9245-7245542ab636/8b77a6c4-10a0-4390-971c-672353e2a49c">
+      <Group key="0">
+        <Data key="Port Format" value="15,7" />
+      </Group>
+    </Group>
+    <Group key="7385a6d8-5ecd-4df9-9245-7245542ab636/43f229e4-33ed-4b6c-9f8f-6d60713ebee5">
+      <Group key="0">
+        <Data key="Port Format" value="15,7" />
+      </Group>
+    </Group>
+    <Group key="7385a6d8-5ecd-4df9-9245-7245542ab636/427d7144-a1e8-4bca-a79f-71f65bb81965">
+      <Group key="0">
+        <Data key="Port Format" value="15,6" />
+      </Group>
+    </Group>
+    <Group key="7385a6d8-5ecd-4df9-9245-7245542ab636/618a72fc-5ddd-4df5-958f-a3d55102db42">
+      <Group key="0">
+        <Data key="Port Format" value="15,6" />
+      </Group>
+    </Group>
+    <Group key="96573b61-cb9c-48f0-8169-8132f7d93f88">
+      <Group key="0">
+        <Data key="Port Format" value="2,2" />
+      </Group>
+    </Group>
+    <Group key="77715107-f8d5-47e5-a629-0fb83101ac6b">
+      <Group key="0">
+        <Data key="Port Format" value="0,6" />
+      </Group>
+    </Group>
+    <Group key="a6f90923-a287-44bd-993c-4394f6c8c802">
+      <Group key="0">
+        <Data key="Port Format" value="0,5" />
+      </Group>
+    </Group>
+    <Group key="a84c2782-142c-4cd0-84b2-c72ce597bae5">
+      <Group key="0">
+        <Data key="Port Format" value="0,2" />
+      </Group>
+    </Group>
+    <Group key="a220d4ab-1276-4152-bb3b-f7b1e89cbb6b">
+      <Group key="0">
+        <Data key="Port Format" value="2,7" />
+      </Group>
+    </Group>
+    <Group key="b7c153ad-8c4c-477f-8527-0f80e9589747">
+      <Group key="0">
+        <Data key="Port Format" value="1,7" />
+      </Group>
+    </Group>
+    <Group key="b8b8c1db-e256-4850-b367-5d1d90332e8a">
+      <Group key="0">
+        <Data key="Port Format" value="1,6" />
+      </Group>
+    </Group>
+    <Group key="b8601e5f-3d08-498e-a498-9bb26aee752a">
+      <Group key="0">
+        <Data key="Port Format" value="15,1" />
+      </Group>
+    </Group>
+    <Group key="b329357b-4e5c-4255-abb5-8c00de072109">
+      <Group key="0">
+        <Data key="Port Format" value="2,5" />
+      </Group>
+    </Group>
+    <Group key="ebbea97f-9cce-4d3e-bb45-28dfaa8f5f6c">
+      <Group key="0">
+        <Data key="Port Format" value="3,0" />
+      </Group>
+    </Group>
+    <Group key="f4b4d16e-79c5-4620-8da3-7f69fe3ecf0b">
+      <Group key="0">
+        <Data key="Port Format" value="2,4" />
+      </Group>
+    </Group>
+    <Group key="f8d91b03-02f1-4455-b332-54d48a0cfa94">
+      <Group key="0">
+        <Data key="Port Format" value="2,1" />
+      </Group>
+    </Group>
+    <Group key="f09b8a66-c322-4c2d-996a-5d78ba656b80">
+      <Group key="0">
+        <Data key="Port Format" value="12,2" />
+      </Group>
+    </Group>
+    <Group key="f95a2ac9-185c-4a10-81fe-17bae5834b92/ed092b9b-d398-4703-be89-cebf998501f6">
+      <Group key="0">
+        <Data key="Port Format" value="2,0" />
+      </Group>
+      <Group key="1">
+        <Data key="Port Format" value="2,1" />
+      </Group>
+      <Group key="2">
+        <Data key="Port Format" value="2,2" />
+      </Group>
+      <Group key="3">
+        <Data key="Port Format" value="2,3" />
+      </Group>
+      <Group key="4">
+        <Data key="Port Format" value="2,4" />
+      </Group>
+      <Group key="5">
+        <Data key="Port Format" value="2,5" />
+      </Group>
+      <Group key="6">
+        <Data key="Port Format" value="2,6" />
+      </Group>
+    </Group>
+    <Group key="UnAssigned Pins">
+      <Group key="1eb98814-6600-4a2c-91ea-4313a882762e/16a808f6-2e13-45b9-bce0-b001c8655113">
+        <Data key="0" value="133513799961163319" />
+      </Group>
+      <Group key="552faf00-97dc-47bf-ad14-15574b2c6e9b">
+        <Data key="0" value="133513809488310964" />
+      </Group>
+      <Group key="49470ae5-357a-4971-a5f4-e0d847d2f43e/16a808f6-2e13-45b9-bce0-b001c8655113">
+        <Data key="0" value="133513806729339223" />
+      </Group>
+    </Group>
+  </Group>
+  <Group key="System3">
+    <Data key="CYDEV_BOOTLOADER_IO_COMP" value="" />
+    <Data key="CYDEV_BOOTLOADER_WAIT_COMMAND" value="True" />
+    <Data key="CYDEV_BOOTLOADER_WAIT_TIME" value="10" />
+    <Data key="CYDEV_CONFIG_FASTBOOT_ENABLED" value="True" />
+    <Data key="CYDEV_CONFIG_UNUSED_IO" value="AllowButWarn" />
+    <Data key="CYDEV_CONFIGURATION_CLEAR_SRAM" value="True" />
+    <Data key="CYDEV_CONFIGURATION_ECC" value="False" />
+    <Data key="CYDEV_CONFIGURATION_IMOENABLED" value="False" />
+    <Data key="CYDEV_CONFIGURATION_MODE" value="COMPRESSED" />
+    <Data key="CYDEV_Data_CACHE_ENABLED" value="True" />
+    <Data key="CYDEV_DEBUGGING_DPS" value="SWD_SWV" />
+    <Data key="CYDEV_DEBUGGING_REQXRES" value="True" />
+    <Data key="CYDEV_DEBUGGING_XRES" value="False" />
+    <Data key="CYDEV_ECC_ENABLE" value="False" />
+    <Data key="CYDEV_HEAP_SIZE" value="0x80" />
+    <Data key="CYDEV_INSTRUCT_CACHE_ENABLED" value="False" />
+    <Data key="CYDEV_PROTECTION_ENABLE" value="False" />
+    <Data key="CYDEV_STACK_SIZE" value="0x0800" />
+    <Data key="CYDEV_SWV_ENABLED" value="False" />
+    <Data key="CYDEV_TEMPERATURE" value="-40C - 85/125C" />
+    <Data key="CYDEV_TRACE_ENABLED" value="False" />
+    <Data key="CYDEV_USE_BUNDLED_CMSIS" value="True" />
+    <Data key="CYDEV_VARIABLE_VDDA" value="False" />
+    <Data key="CYDEV_VDDA" value="5.5" />
+    <Data key="CYDEV_VDDD" value="5.5" />
+    <Data key="CYDEV_VDDIO0" value="5.5" />
+    <Data key="CYDEV_VDDIO1" value="5.5" />
+    <Data key="CYDEV_VDDIO2" value="5.5" />
+    <Data key="CYDEV_VDDIO3" value="5.5" />
+    <Data key="CYDEV_WO_NVL_ENABLED" value="False" />
+  </Group>
+</DesignWideResources>

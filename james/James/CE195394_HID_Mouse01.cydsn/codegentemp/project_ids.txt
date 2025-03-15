@@ -1,0 +1,7 @@
+C:\Users\Warhawks\Documents\PSoC Creator\4.2\Downloads ( 4.2).cylib\Downloads ( 4.2).cyprj|568c4b69-460e-4a7e-93c6-816729df2fad
+C:\Program Files (x86)\Cypress\PSoC Creator\4.2\PSoC Creator\psoc\content\default\CyAnnotationLibrary\CyAnnotationLibrary.cylib\CyAnnotationLibrary.cyprj|6abe5c81-d20f-450f-b36d-ae8bfc04fb84
+C:\Program Files (x86)\Cypress\PSoC Creator\4.2\PSoC Creator\psoc\content\cycomponentlibraryupdates\CyComponentLibraryUpdates.cylib\CyComponentLibraryUpdates.cyprj|5aecd571-b72d-42fd-b906-18c503b03d83
+C:\Program Files (x86)\Cypress\PSoC Creator\4.2\PSoC Creator\psoc\content\cycomponentlibrary\CyComponentLibrary.cylib\CyComponentLibrary.cyprj|34f7d3f5-fe31-461e-ab30-45799b5f5922
+C:\Program Files (x86)\Cypress\PSoC Creator\4.2\PSoC Creator\psoc\content\cyprimitives\CyPrimitives.cylib\CyPrimitives.cyprj|51331170-70c4-46bc-ac0b-ef6af9a05ba5
+C:\Program Files (x86)\Cypress\PSoC Creator\4.2\PSoC Creator\psoc\content\default\CyReferenceLibrary\CyReferenceLibrary.cylib\CyReferenceLibrary.cyprj|f9195e73-6174-479e-a660-77240aa6835b
+C:\Users\Warhawks\2025-season\james\James\CE195394_HID_Mouse01.cydsn\CE195394_HID_Mouse01.cyprj|cfa06a09-7546-43e8-9a42-74fba8472e5d

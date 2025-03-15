@@ -1,0 +1,1462 @@
+ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccwpc1wU.s 			page 1
+
+
+   1              		.syntax unified
+   2              		.cpu cortex-m3
+   3              		.fpu softvfp
+   4              		.eabi_attribute 20, 1
+   5              		.eabi_attribute 21, 1
+   6              		.eabi_attribute 23, 3
+   7              		.eabi_attribute 24, 1
+   8              		.eabi_attribute 25, 1
+   9              		.eabi_attribute 26, 1
+  10              		.eabi_attribute 30, 6
+  11              		.eabi_attribute 34, 1
+  12              		.eabi_attribute 18, 4
+  13              		.thumb
+  14              		.syntax unified
+  15              		.file	"main.c"
+  16              		.text
+  17              	.Ltext0:
+  18              		.cfi_sections	.debug_frame
+  19              		.bss
+  20              		.align	2
+  21              	Mouse_Data:
+  22 0000 00000000 		.space	5
+  22      00
+  23              		.global	__aeabi_i2d
+  24              		.global	__aeabi_ddiv
+  25              		.global	__aeabi_dmul
+  26              		.global	__aeabi_d2iz
+  27              		.section	.text.main,"ax",%progbits
+  28              		.align	2
+  29              		.global	main
+  30              		.thumb
+  31              		.thumb_func
+  32              		.type	main, %function
+  33              	main:
+  34              	.LFB63:
+  35              		.file 1 "main.c"
+   1:main.c        **** /******************************************************************************
+   2:main.c        **** * File Name: main.c
+   3:main.c        **** *
+   4:main.c        **** * Version: 1.10
+   5:main.c        **** *
+   6:main.c        **** * Description: This is the source code for the HID Mouse code example.
+   7:main.c        **** *
+   8:main.c        **** * Related Document: CE195394_HID_Mouse.pdf
+   9:main.c        **** *
+  10:main.c        **** * Hardware Dependency: See CE195394_HID_Mouse.pdf
+  11:main.c        **** *
+  12:main.c        **** *******************************************************************************
+  13:main.c        **** * Copyright (2018), Cypress Semiconductor Corporation. All rights reserved.
+  14:main.c        **** *******************************************************************************
+  15:main.c        **** * This software, including source code, documentation and related materials
+  16:main.c        **** * (“Software”), is owned by Cypress Semiconductor Corporation or one of its
+  17:main.c        **** * subsidiaries (“Cypress”) and is protected by and subject to worldwide patent
+  18:main.c        **** * protection (United States and foreign), United States copyright laws and
+  19:main.c        **** * international treaty provisions. Therefore, you may use this Software only
+  20:main.c        **** * as provided in the license agreement accompanying the software package from
+  21:main.c        **** * which you obtained this Software (“EULA”).
+ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccwpc1wU.s 			page 2
+
+
+  22:main.c        **** *
+  23:main.c        **** * If no EULA applies, Cypress hereby grants you a personal, nonexclusive,
+  24:main.c        **** * non-transferable license to copy, modify, and compile the Software source
+  25:main.c        **** * code solely for use in connection with Cypress’s integrated circuit products.
+  26:main.c        **** * Any reproduction, modification, translation, compilation, or representation
+  27:main.c        **** * of this Software except as specified above is prohibited without the express
+  28:main.c        **** * written permission of Cypress.
+  29:main.c        **** *
+  30:main.c        **** * Disclaimer: THIS SOFTWARE IS PROVIDED AS-IS, WITH NO WARRANTY OF ANY KIND, 
+  31:main.c        **** * EXPRESS OR IMPLIED, INCLUDING, BUT NOT LIMITED TO, NONINFRINGEMENT, IMPLIED 
+  32:main.c        **** * WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE. Cypress 
+  33:main.c        **** * reserves the right to make changes to the Software without notice. Cypress 
+  34:main.c        **** * does not assume any liability arising out of the application or use of the 
+  35:main.c        **** * Software or any product or circuit described in the Software. Cypress does 
+  36:main.c        **** * not authorize its products for use in any products where a malfunction or 
+  37:main.c        **** * failure of the Cypress product may reasonably be expected to result in 
+  38:main.c        **** * significant property damage, injury or death (“High Risk Product”). By 
+  39:main.c        **** * including Cypress’s product in a High Risk Product, the manufacturer of such 
+  40:main.c        **** * system or application assumes all risk of such use and in doing so agrees to 
+  41:main.c        **** * indemnify Cypress against all liability.
+  42:main.c        **** *******************************************************************************/
+  43:main.c        **** 
+  44:main.c        **** 
+  45:main.c        **** #include <project.h>
+  46:main.c        **** 
+  47:main.c        **** static int8 Mouse_Data[5] = {0,0, 0,0,0}; /* [[0,1] = axis n, [2] buttons 1-8, [3] buttons 9-16, [4
+  48:main.c        **** 
+  49:main.c        **** 
+  50:main.c        **** /*******************************************************************************
+  51:main.c        **** * Function Name: main
+  52:main.c        **** ********************************************************************************
+  53:main.c        **** *
+  54:main.c        **** * Summary:
+  55:main.c        **** *  main() performs following functions:
+  56:main.c        **** *  1: Enumerates the PSoC as a HID Mouse.
+  57:main.c        **** *  2: Updates Mouse movement data.
+  58:main.c        **** *  3: Updates Mouse left click with status of P2[2]
+  59:main.c        **** *  4: Waits for ACK from host and then loads new data into EP1.
+  60:main.c        **** *
+  61:main.c        **** * Parameters:
+  62:main.c        **** *  None.
+  63:main.c        **** *
+  64:main.c        **** * Return:
+  65:main.c        **** *  None.
+  66:main.c        **** *
+  67:main.c        **** *******************************************************************************/
+  68:main.c        **** 
+  69:main.c        **** int main()
+  70:main.c        **** {
+  36              		.loc 1 70 0
+  37              		.cfi_startproc
+  38              		@ args = 0, pretend = 0, frame = 8
+  39              		@ frame_needed = 1, uses_anonymous_args = 0
+  40 0000 90B5     		push	{r4, r7, lr}
+  41              		.cfi_def_cfa_offset 12
+  42              		.cfi_offset 4, -12
+  43              		.cfi_offset 7, -8
+ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccwpc1wU.s 			page 3
+
+
+  44              		.cfi_offset 14, -4
+  45 0002 83B0     		sub	sp, sp, #12
+  46              		.cfi_def_cfa_offset 24
+  47 0004 00AF     		add	r7, sp, #0
+  48              		.cfi_def_cfa_register 7
+  71:main.c        **** 	CYGlobalIntEnable;                        		/* Enable Global Interrupts */
+  49              		.loc 1 71 0
+  50              		.syntax unified
+  51              	@ 71 "main.c" 1
+  52 0006 62B6     		CPSIE   i
+  53              	@ 0 "" 2
+  72:main.c        **** 	USBFS_1_Start(0, USBFS_1_DWR_VDDD_OPERATION);   /* Start USBFS Operation/device 0 and with 5V oper
+  54              		.loc 1 72 0
+  55              		.thumb
+  56              		.syntax unified
+  57 0008 0221     		movs	r1, #2
+  58 000a 0020     		movs	r0, #0
+  59 000c FFF7FEFF 		bl	USBFS_1_Start
+  73:main.c        **** 	while(!USBFS_1_bGetConfiguration());      		/* Wait for Device to enumerate */
+  60              		.loc 1 73 0
+  61 0010 00BF     		nop
+  62              	.L2:
+  63              		.loc 1 73 0 is_stmt 0 discriminator 1
+  64 0012 FFF7FEFF 		bl	USBFS_1_GetConfiguration
+  65 0016 0346     		mov	r3, r0
+  66 0018 002B     		cmp	r3, #0
+  67 001a FAD0     		beq	.L2
+  74:main.c        ****     USBFS_1_LoadInEP(1, (uint8 *)Mouse_Data, 5); 	/* Loads an inital value into EP1 and sends it ou
+  68              		.loc 1 74 0 is_stmt 1
+  69 001c 0522     		movs	r2, #5
+  70 001e B849     		ldr	r1, .L53
+  71 0020 0120     		movs	r0, #1
+  72 0022 FFF7FEFF 		bl	USBFS_1_LoadInEP
+  75:main.c        **** 	ADC_SAR_1_Start();
+  73              		.loc 1 75 0
+  74 0026 FFF7FEFF 		bl	ADC_SAR_1_Start
+  76:main.c        ****     AMux_1_Start();
+  75              		.loc 1 76 0
+  76 002a FFF7FEFF 		bl	AMux_1_Start
+  77:main.c        ****     ADC_SAR_1_StartConvert();
+  77              		.loc 1 77 0
+  78 002e FFF7FEFF 		bl	ADC_SAR_1_StartConvert
+  79              	.L52:
+  80              	.LBB2:
+  78:main.c        ****     /* 00000000 */
+  79:main.c        **** 	for(;;)
+  80:main.c        ****     {
+  81:main.c        ****         CyDelay(20);
+  81              		.loc 1 81 0
+  82 0032 1420     		movs	r0, #20
+  83 0034 FFF7FEFF 		bl	CyDelay
+  82:main.c        ****         while(!USBFS_1_bGetEPAckState(1));  			/* Wait for ACK before loading data */
+  84              		.loc 1 82 0
+  85 0038 00BF     		nop
+  86              	.L3:
+  87              		.loc 1 82 0 is_stmt 0 discriminator 1
+  88 003a 0120     		movs	r0, #1
+ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccwpc1wU.s 			page 4
+
+
+  89 003c FFF7FEFF 		bl	USBFS_1_GetEPAckState
+  90 0040 0346     		mov	r3, r0
+  91 0042 002B     		cmp	r3, #0
+  92 0044 F9D0     		beq	.L3
+  83:main.c        **** 		USBFS_1_LoadInEP(1, (uint8 *)Mouse_Data, 5); 	/* Load latest mouse data into EP1 and send to PC *
+  93              		.loc 1 83 0 is_stmt 1
+  94 0046 0522     		movs	r2, #5
+  95 0048 AD49     		ldr	r1, .L53
+  96 004a 0120     		movs	r0, #1
+  97 004c FFF7FEFF 		bl	USBFS_1_LoadInEP
+  84:main.c        ****         
+  85:main.c        ****         if(Pin_1_Read() == 0){
+  98              		.loc 1 85 0
+  99 0050 FFF7FEFF 		bl	Pin_1_Read
+ 100 0054 0346     		mov	r3, r0
+ 101 0056 002B     		cmp	r3, #0
+ 102 0058 08D1     		bne	.L4
+  86:main.c        ****             Mouse_Data[2] |= 0x01;
+ 103              		.loc 1 86 0
+ 104 005a A94B     		ldr	r3, .L53
+ 105 005c 93F90230 		ldrsb	r3, [r3, #2]
+ 106 0060 43F00103 		orr	r3, r3, #1
+ 107 0064 5AB2     		sxtb	r2, r3
+ 108 0066 A64B     		ldr	r3, .L53
+ 109 0068 9A70     		strb	r2, [r3, #2]
+ 110 006a 07E0     		b	.L5
+ 111              	.L4:
+  87:main.c        ****             
+  88:main.c        ****          }else{
+  89:main.c        ****             Mouse_Data[2] &= ~0x01;
+ 112              		.loc 1 89 0
+ 113 006c A44B     		ldr	r3, .L53
+ 114 006e 93F90230 		ldrsb	r3, [r3, #2]
+ 115 0072 23F00103 		bic	r3, r3, #1
+ 116 0076 5AB2     		sxtb	r2, r3
+ 117 0078 A14B     		ldr	r3, .L53
+ 118 007a 9A70     		strb	r2, [r3, #2]
+ 119              	.L5:
+  90:main.c        ****         }
+  91:main.c        ****         if(Pin_2_Read() ==0) {
+ 120              		.loc 1 91 0
+ 121 007c FFF7FEFF 		bl	Pin_2_Read
+ 122 0080 0346     		mov	r3, r0
+ 123 0082 002B     		cmp	r3, #0
+ 124 0084 08D1     		bne	.L6
+  92:main.c        ****             Mouse_Data[2] |= 0x02;
+ 125              		.loc 1 92 0
+ 126 0086 9E4B     		ldr	r3, .L53
+ 127 0088 93F90230 		ldrsb	r3, [r3, #2]
+ 128 008c 43F00203 		orr	r3, r3, #2
+ 129 0090 5AB2     		sxtb	r2, r3
+ 130 0092 9B4B     		ldr	r3, .L53
+ 131 0094 9A70     		strb	r2, [r3, #2]
+ 132 0096 07E0     		b	.L7
+ 133              	.L6:
+  93:main.c        ****         }else{
+  94:main.c        ****             Mouse_Data[2] &= ~0x02;
+ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccwpc1wU.s 			page 5
+
+
+ 134              		.loc 1 94 0
+ 135 0098 994B     		ldr	r3, .L53
+ 136 009a 93F90230 		ldrsb	r3, [r3, #2]
+ 137 009e 23F00203 		bic	r3, r3, #2
+ 138 00a2 5AB2     		sxtb	r2, r3
+ 139 00a4 964B     		ldr	r3, .L53
+ 140 00a6 9A70     		strb	r2, [r3, #2]
+ 141              	.L7:
+  95:main.c        ****         }
+  96:main.c        ****         if(shootSpeaker_Read() ==0) {
+ 142              		.loc 1 96 0
+ 143 00a8 FFF7FEFF 		bl	shootSpeaker_Read
+ 144 00ac 0346     		mov	r3, r0
+ 145 00ae 002B     		cmp	r3, #0
+ 146 00b0 08D1     		bne	.L8
+  97:main.c        ****             Mouse_Data[2] |= 0x04;
+ 147              		.loc 1 97 0
+ 148 00b2 934B     		ldr	r3, .L53
+ 149 00b4 93F90230 		ldrsb	r3, [r3, #2]
+ 150 00b8 43F00403 		orr	r3, r3, #4
+ 151 00bc 5AB2     		sxtb	r2, r3
+ 152 00be 904B     		ldr	r3, .L53
+ 153 00c0 9A70     		strb	r2, [r3, #2]
+ 154 00c2 07E0     		b	.L9
+ 155              	.L8:
+  98:main.c        ****         }else{
+  99:main.c        ****             Mouse_Data[2] &= ~0x04;
+ 156              		.loc 1 99 0
+ 157 00c4 8E4B     		ldr	r3, .L53
+ 158 00c6 93F90230 		ldrsb	r3, [r3, #2]
+ 159 00ca 23F00403 		bic	r3, r3, #4
+ 160 00ce 5AB2     		sxtb	r2, r3
+ 161 00d0 8B4B     		ldr	r3, .L53
+ 162 00d2 9A70     		strb	r2, [r3, #2]
+ 163              	.L9:
+ 100:main.c        ****         }
+ 101:main.c        ****         
+ 102:main.c        ****         if(Pin_4_Read() ==0) {
+ 164              		.loc 1 102 0
+ 165 00d4 FFF7FEFF 		bl	Pin_4_Read
+ 166 00d8 0346     		mov	r3, r0
+ 167 00da 002B     		cmp	r3, #0
+ 168 00dc 08D1     		bne	.L10
+ 103:main.c        ****             Mouse_Data[2] |= 0x08;
+ 169              		.loc 1 103 0
+ 170 00de 884B     		ldr	r3, .L53
+ 171 00e0 93F90230 		ldrsb	r3, [r3, #2]
+ 172 00e4 43F00803 		orr	r3, r3, #8
+ 173 00e8 5AB2     		sxtb	r2, r3
+ 174 00ea 854B     		ldr	r3, .L53
+ 175 00ec 9A70     		strb	r2, [r3, #2]
+ 176 00ee 07E0     		b	.L11
+ 177              	.L10:
+ 104:main.c        ****         }else{
+ 105:main.c        ****             Mouse_Data[2] &= ~0x08;
+ 178              		.loc 1 105 0
+ 179 00f0 834B     		ldr	r3, .L53
+ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccwpc1wU.s 			page 6
+
+
+ 180 00f2 93F90230 		ldrsb	r3, [r3, #2]
+ 181 00f6 23F00803 		bic	r3, r3, #8
+ 182 00fa 5AB2     		sxtb	r2, r3
+ 183 00fc 804B     		ldr	r3, .L53
+ 184 00fe 9A70     		strb	r2, [r3, #2]
+ 185              	.L11:
+ 106:main.c        ****         }
+ 107:main.c        ****         
+ 108:main.c        ****         if(Pin_5_Read() ==0) {
+ 186              		.loc 1 108 0
+ 187 0100 FFF7FEFF 		bl	Pin_5_Read
+ 188 0104 0346     		mov	r3, r0
+ 189 0106 002B     		cmp	r3, #0
+ 190 0108 08D1     		bne	.L12
+ 109:main.c        ****             Mouse_Data[2] |= 0x10;
+ 191              		.loc 1 109 0
+ 192 010a 7D4B     		ldr	r3, .L53
+ 193 010c 93F90230 		ldrsb	r3, [r3, #2]
+ 194 0110 43F01003 		orr	r3, r3, #16
+ 195 0114 5AB2     		sxtb	r2, r3
+ 196 0116 7A4B     		ldr	r3, .L53
+ 197 0118 9A70     		strb	r2, [r3, #2]
+ 198 011a 07E0     		b	.L13
+ 199              	.L12:
+ 110:main.c        ****         }else{
+ 111:main.c        ****             Mouse_Data[2] &= ~0x10;
+ 200              		.loc 1 111 0
+ 201 011c 784B     		ldr	r3, .L53
+ 202 011e 93F90230 		ldrsb	r3, [r3, #2]
+ 203 0122 23F01003 		bic	r3, r3, #16
+ 204 0126 5AB2     		sxtb	r2, r3
+ 205 0128 754B     		ldr	r3, .L53
+ 206 012a 9A70     		strb	r2, [r3, #2]
+ 207              	.L13:
+ 112:main.c        ****         }
+ 113:main.c        ****         if(Pin_6_Read() ==0) {
+ 208              		.loc 1 113 0
+ 209 012c FFF7FEFF 		bl	Pin_6_Read
+ 210 0130 0346     		mov	r3, r0
+ 211 0132 002B     		cmp	r3, #0
+ 212 0134 08D1     		bne	.L14
+ 114:main.c        ****             Mouse_Data[2] |= 0x20;
+ 213              		.loc 1 114 0
+ 214 0136 724B     		ldr	r3, .L53
+ 215 0138 93F90230 		ldrsb	r3, [r3, #2]
+ 216 013c 43F02003 		orr	r3, r3, #32
+ 217 0140 5AB2     		sxtb	r2, r3
+ 218 0142 6F4B     		ldr	r3, .L53
+ 219 0144 9A70     		strb	r2, [r3, #2]
+ 220 0146 07E0     		b	.L15
+ 221              	.L14:
+ 115:main.c        ****         }else{
+ 116:main.c        ****             Mouse_Data[2] &= ~0x20;
+ 222              		.loc 1 116 0
+ 223 0148 6D4B     		ldr	r3, .L53
+ 224 014a 93F90230 		ldrsb	r3, [r3, #2]
+ 225 014e 23F02003 		bic	r3, r3, #32
+ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccwpc1wU.s 			page 7
+
+
+ 226 0152 5AB2     		sxtb	r2, r3
+ 227 0154 6A4B     		ldr	r3, .L53
+ 228 0156 9A70     		strb	r2, [r3, #2]
+ 229              	.L15:
+ 117:main.c        ****         }
+ 118:main.c        ****         if(Pin_7_Read() ==0) {
+ 230              		.loc 1 118 0
+ 231 0158 FFF7FEFF 		bl	Pin_7_Read
+ 232 015c 0346     		mov	r3, r0
+ 233 015e 002B     		cmp	r3, #0
+ 234 0160 08D1     		bne	.L16
+ 119:main.c        ****             Mouse_Data[2] |= 0x40;
+ 235              		.loc 1 119 0
+ 236 0162 674B     		ldr	r3, .L53
+ 237 0164 93F90230 		ldrsb	r3, [r3, #2]
+ 238 0168 43F04003 		orr	r3, r3, #64
+ 239 016c 5AB2     		sxtb	r2, r3
+ 240 016e 644B     		ldr	r3, .L53
+ 241 0170 9A70     		strb	r2, [r3, #2]
+ 242 0172 07E0     		b	.L17
+ 243              	.L16:
+ 120:main.c        ****         }else{
+ 121:main.c        ****             Mouse_Data[2] &= ~0x40;
+ 244              		.loc 1 121 0
+ 245 0174 624B     		ldr	r3, .L53
+ 246 0176 93F90230 		ldrsb	r3, [r3, #2]
+ 247 017a 23F04003 		bic	r3, r3, #64
+ 248 017e 5AB2     		sxtb	r2, r3
+ 249 0180 5F4B     		ldr	r3, .L53
+ 250 0182 9A70     		strb	r2, [r3, #2]
+ 251              	.L17:
+ 122:main.c        ****         }
+ 123:main.c        ****         if(Pin_8_Read() ==0) {
+ 252              		.loc 1 123 0
+ 253 0184 FFF7FEFF 		bl	Pin_8_Read
+ 254 0188 0346     		mov	r3, r0
+ 255 018a 002B     		cmp	r3, #0
+ 256 018c 08D1     		bne	.L18
+ 124:main.c        ****             Mouse_Data[2] |= 0x80;
+ 257              		.loc 1 124 0
+ 258 018e 5C4B     		ldr	r3, .L53
+ 259 0190 93F90230 		ldrsb	r3, [r3, #2]
+ 260 0194 63F07F03 		orn	r3, r3, #127
+ 261 0198 5AB2     		sxtb	r2, r3
+ 262 019a 594B     		ldr	r3, .L53
+ 263 019c 9A70     		strb	r2, [r3, #2]
+ 264 019e 07E0     		b	.L19
+ 265              	.L18:
+ 125:main.c        ****         }else{
+ 126:main.c        ****             Mouse_Data[2] &= ~0x80;
+ 266              		.loc 1 126 0
+ 267 01a0 574B     		ldr	r3, .L53
+ 268 01a2 93F90230 		ldrsb	r3, [r3, #2]
+ 269 01a6 03F07F03 		and	r3, r3, #127
+ 270 01aa 5AB2     		sxtb	r2, r3
+ 271 01ac 544B     		ldr	r3, .L53
+ 272 01ae 9A70     		strb	r2, [r3, #2]
+ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccwpc1wU.s 			page 8
+
+
+ 273              	.L19:
+ 127:main.c        ****         }
+ 128:main.c        ****         if(Pin_9_Read() ==0) {
+ 274              		.loc 1 128 0
+ 275 01b0 FFF7FEFF 		bl	Pin_9_Read
+ 276 01b4 0346     		mov	r3, r0
+ 277 01b6 002B     		cmp	r3, #0
+ 278 01b8 08D1     		bne	.L20
+ 129:main.c        ****             Mouse_Data[3] |= 0x01;
+ 279              		.loc 1 129 0
+ 280 01ba 514B     		ldr	r3, .L53
+ 281 01bc 93F90330 		ldrsb	r3, [r3, #3]
+ 282 01c0 43F00103 		orr	r3, r3, #1
+ 283 01c4 5AB2     		sxtb	r2, r3
+ 284 01c6 4E4B     		ldr	r3, .L53
+ 285 01c8 DA70     		strb	r2, [r3, #3]
+ 286 01ca 07E0     		b	.L21
+ 287              	.L20:
+ 130:main.c        ****         }else{
+ 131:main.c        ****             Mouse_Data[3] &= ~0x01;
+ 288              		.loc 1 131 0
+ 289 01cc 4C4B     		ldr	r3, .L53
+ 290 01ce 93F90330 		ldrsb	r3, [r3, #3]
+ 291 01d2 23F00103 		bic	r3, r3, #1
+ 292 01d6 5AB2     		sxtb	r2, r3
+ 293 01d8 494B     		ldr	r3, .L53
+ 294 01da DA70     		strb	r2, [r3, #3]
+ 295              	.L21:
+ 132:main.c        ****         }
+ 133:main.c        ****         if(Pin_10_Read() ==0) {
+ 296              		.loc 1 133 0
+ 297 01dc FFF7FEFF 		bl	Pin_10_Read
+ 298 01e0 0346     		mov	r3, r0
+ 299 01e2 002B     		cmp	r3, #0
+ 300 01e4 08D1     		bne	.L22
+ 134:main.c        ****             Mouse_Data[3] |= 0x02;
+ 301              		.loc 1 134 0
+ 302 01e6 464B     		ldr	r3, .L53
+ 303 01e8 93F90330 		ldrsb	r3, [r3, #3]
+ 304 01ec 43F00203 		orr	r3, r3, #2
+ 305 01f0 5AB2     		sxtb	r2, r3
+ 306 01f2 434B     		ldr	r3, .L53
+ 307 01f4 DA70     		strb	r2, [r3, #3]
+ 308 01f6 07E0     		b	.L23
+ 309              	.L22:
+ 135:main.c        ****         }else{
+ 136:main.c        ****             Mouse_Data[3] &= ~0x02;
+ 310              		.loc 1 136 0
+ 311 01f8 414B     		ldr	r3, .L53
+ 312 01fa 93F90330 		ldrsb	r3, [r3, #3]
+ 313 01fe 23F00203 		bic	r3, r3, #2
+ 314 0202 5AB2     		sxtb	r2, r3
+ 315 0204 3E4B     		ldr	r3, .L53
+ 316 0206 DA70     		strb	r2, [r3, #3]
+ 317              	.L23:
+ 137:main.c        ****         }
+ 138:main.c        ****         if(Pin_11_Read() ==0) {
+ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccwpc1wU.s 			page 9
+
+
+ 318              		.loc 1 138 0
+ 319 0208 FFF7FEFF 		bl	Pin_11_Read
+ 320 020c 0346     		mov	r3, r0
+ 321 020e 002B     		cmp	r3, #0
+ 322 0210 08D1     		bne	.L24
+ 139:main.c        ****             Mouse_Data[3] |= 0x04;
+ 323              		.loc 1 139 0
+ 324 0212 3B4B     		ldr	r3, .L53
+ 325 0214 93F90330 		ldrsb	r3, [r3, #3]
+ 326 0218 43F00403 		orr	r3, r3, #4
+ 327 021c 5AB2     		sxtb	r2, r3
+ 328 021e 384B     		ldr	r3, .L53
+ 329 0220 DA70     		strb	r2, [r3, #3]
+ 330 0222 07E0     		b	.L25
+ 331              	.L24:
+ 140:main.c        ****         }else{
+ 141:main.c        ****             Mouse_Data[3] &= ~0x04;
+ 332              		.loc 1 141 0
+ 333 0224 364B     		ldr	r3, .L53
+ 334 0226 93F90330 		ldrsb	r3, [r3, #3]
+ 335 022a 23F00403 		bic	r3, r3, #4
+ 336 022e 5AB2     		sxtb	r2, r3
+ 337 0230 334B     		ldr	r3, .L53
+ 338 0232 DA70     		strb	r2, [r3, #3]
+ 339              	.L25:
+ 142:main.c        ****         }
+ 143:main.c        ****         if(Pin_12_Read() ==0) {
+ 340              		.loc 1 143 0
+ 341 0234 FFF7FEFF 		bl	Pin_12_Read
+ 342 0238 0346     		mov	r3, r0
+ 343 023a 002B     		cmp	r3, #0
+ 344 023c 08D1     		bne	.L26
+ 144:main.c        ****             Mouse_Data[3] |= 0x08;
+ 345              		.loc 1 144 0
+ 346 023e 304B     		ldr	r3, .L53
+ 347 0240 93F90330 		ldrsb	r3, [r3, #3]
+ 348 0244 43F00803 		orr	r3, r3, #8
+ 349 0248 5AB2     		sxtb	r2, r3
+ 350 024a 2D4B     		ldr	r3, .L53
+ 351 024c DA70     		strb	r2, [r3, #3]
+ 352 024e 07E0     		b	.L27
+ 353              	.L26:
+ 145:main.c        ****         }else{
+ 146:main.c        ****             Mouse_Data[3] &= ~0x08;
+ 354              		.loc 1 146 0
+ 355 0250 2B4B     		ldr	r3, .L53
+ 356 0252 93F90330 		ldrsb	r3, [r3, #3]
+ 357 0256 23F00803 		bic	r3, r3, #8
+ 358 025a 5AB2     		sxtb	r2, r3
+ 359 025c 284B     		ldr	r3, .L53
+ 360 025e DA70     		strb	r2, [r3, #3]
+ 361              	.L27:
+ 147:main.c        ****         }
+ 148:main.c        ****         if(Pin_13_Read() ==0) {
+ 362              		.loc 1 148 0
+ 363 0260 FFF7FEFF 		bl	Pin_13_Read
+ 364 0264 0346     		mov	r3, r0
+ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccwpc1wU.s 			page 10
+
+
+ 365 0266 002B     		cmp	r3, #0
+ 366 0268 08D1     		bne	.L28
+ 149:main.c        ****             Mouse_Data[3] |= 0x10;
+ 367              		.loc 1 149 0
+ 368 026a 254B     		ldr	r3, .L53
+ 369 026c 93F90330 		ldrsb	r3, [r3, #3]
+ 370 0270 43F01003 		orr	r3, r3, #16
+ 371 0274 5AB2     		sxtb	r2, r3
+ 372 0276 224B     		ldr	r3, .L53
+ 373 0278 DA70     		strb	r2, [r3, #3]
+ 374 027a 07E0     		b	.L29
+ 375              	.L28:
+ 150:main.c        ****         }else{
+ 151:main.c        ****             Mouse_Data[3] &= ~0x10;
+ 376              		.loc 1 151 0
+ 377 027c 204B     		ldr	r3, .L53
+ 378 027e 93F90330 		ldrsb	r3, [r3, #3]
+ 379 0282 23F01003 		bic	r3, r3, #16
+ 380 0286 5AB2     		sxtb	r2, r3
+ 381 0288 1D4B     		ldr	r3, .L53
+ 382 028a DA70     		strb	r2, [r3, #3]
+ 383              	.L29:
+ 152:main.c        ****         }
+ 153:main.c        ****         if(Pin_14_Read() ==0) {
+ 384              		.loc 1 153 0
+ 385 028c FFF7FEFF 		bl	Pin_14_Read
+ 386 0290 0346     		mov	r3, r0
+ 387 0292 002B     		cmp	r3, #0
+ 388 0294 08D1     		bne	.L30
+ 154:main.c        ****             Mouse_Data[3] |= 0x20;
+ 389              		.loc 1 154 0
+ 390 0296 1A4B     		ldr	r3, .L53
+ 391 0298 93F90330 		ldrsb	r3, [r3, #3]
+ 392 029c 43F02003 		orr	r3, r3, #32
+ 393 02a0 5AB2     		sxtb	r2, r3
+ 394 02a2 174B     		ldr	r3, .L53
+ 395 02a4 DA70     		strb	r2, [r3, #3]
+ 396 02a6 07E0     		b	.L31
+ 397              	.L30:
+ 155:main.c        ****         }else{
+ 156:main.c        ****             Mouse_Data[3] &= ~0x20;
+ 398              		.loc 1 156 0
+ 399 02a8 154B     		ldr	r3, .L53
+ 400 02aa 93F90330 		ldrsb	r3, [r3, #3]
+ 401 02ae 23F02003 		bic	r3, r3, #32
+ 402 02b2 5AB2     		sxtb	r2, r3
+ 403 02b4 124B     		ldr	r3, .L53
+ 404 02b6 DA70     		strb	r2, [r3, #3]
+ 405              	.L31:
+ 157:main.c        ****         }
+ 158:main.c        ****         if(Pin_15_Read() ==0) {
+ 406              		.loc 1 158 0
+ 407 02b8 FFF7FEFF 		bl	Pin_15_Read
+ 408 02bc 0346     		mov	r3, r0
+ 409 02be 002B     		cmp	r3, #0
+ 410 02c0 08D1     		bne	.L32
+ 159:main.c        ****             Mouse_Data[3] |= 0x40;
+ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccwpc1wU.s 			page 11
+
+
+ 411              		.loc 1 159 0
+ 412 02c2 0F4B     		ldr	r3, .L53
+ 413 02c4 93F90330 		ldrsb	r3, [r3, #3]
+ 414 02c8 43F04003 		orr	r3, r3, #64
+ 415 02cc 5AB2     		sxtb	r2, r3
+ 416 02ce 0C4B     		ldr	r3, .L53
+ 417 02d0 DA70     		strb	r2, [r3, #3]
+ 418 02d2 07E0     		b	.L33
+ 419              	.L32:
+ 160:main.c        ****         }else{
+ 161:main.c        ****             Mouse_Data[3] &= ~0x40;
+ 420              		.loc 1 161 0
+ 421 02d4 0A4B     		ldr	r3, .L53
+ 422 02d6 93F90330 		ldrsb	r3, [r3, #3]
+ 423 02da 23F04003 		bic	r3, r3, #64
+ 424 02de 5AB2     		sxtb	r2, r3
+ 425 02e0 074B     		ldr	r3, .L53
+ 426 02e2 DA70     		strb	r2, [r3, #3]
+ 427              	.L33:
+ 162:main.c        ****         }
+ 163:main.c        ****         if(Pin_16_Read() ==0) {
+ 428              		.loc 1 163 0
+ 429 02e4 FFF7FEFF 		bl	Pin_16_Read
+ 430 02e8 0346     		mov	r3, r0
+ 431 02ea 002B     		cmp	r3, #0
+ 432 02ec 0AD1     		bne	.L34
+ 164:main.c        ****             Mouse_Data[3] |= 0x80;
+ 433              		.loc 1 164 0
+ 434 02ee 044B     		ldr	r3, .L53
+ 435 02f0 93F90330 		ldrsb	r3, [r3, #3]
+ 436 02f4 63F07F03 		orn	r3, r3, #127
+ 437 02f8 5AB2     		sxtb	r2, r3
+ 438 02fa 014B     		ldr	r3, .L53
+ 439 02fc DA70     		strb	r2, [r3, #3]
+ 440 02fe 09E0     		b	.L35
+ 441              	.L54:
+ 442              		.align	2
+ 443              	.L53:
+ 444 0300 00000000 		.word	Mouse_Data
+ 445              	.L34:
+ 165:main.c        ****         }else{
+ 166:main.c        ****             Mouse_Data[3] &= ~0x80;
+ 446              		.loc 1 166 0
+ 447 0304 7C4B     		ldr	r3, .L55+8
+ 448 0306 93F90330 		ldrsb	r3, [r3, #3]
+ 449 030a 03F07F03 		and	r3, r3, #127
+ 450 030e 5AB2     		sxtb	r2, r3
+ 451 0310 794B     		ldr	r3, .L55+8
+ 452 0312 DA70     		strb	r2, [r3, #3]
+ 453              	.L35:
+ 167:main.c        ****         }
+ 168:main.c        ****         if(Pin_17_Read() ==0) {
+ 454              		.loc 1 168 0
+ 455 0314 FFF7FEFF 		bl	Pin_17_Read
+ 456 0318 0346     		mov	r3, r0
+ 457 031a 002B     		cmp	r3, #0
+ 458 031c 08D1     		bne	.L36
+ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccwpc1wU.s 			page 12
+
+
+ 169:main.c        ****             Mouse_Data[4] |= 0x02;
+ 459              		.loc 1 169 0
+ 460 031e 764B     		ldr	r3, .L55+8
+ 461 0320 93F90430 		ldrsb	r3, [r3, #4]
+ 462 0324 43F00203 		orr	r3, r3, #2
+ 463 0328 5AB2     		sxtb	r2, r3
+ 464 032a 734B     		ldr	r3, .L55+8
+ 465 032c 1A71     		strb	r2, [r3, #4]
+ 466 032e 07E0     		b	.L37
+ 467              	.L36:
+ 170:main.c        ****         }else{
+ 171:main.c        ****             Mouse_Data[4] &= ~0x02;
+ 468              		.loc 1 171 0
+ 469 0330 714B     		ldr	r3, .L55+8
+ 470 0332 93F90430 		ldrsb	r3, [r3, #4]
+ 471 0336 23F00203 		bic	r3, r3, #2
+ 472 033a 5AB2     		sxtb	r2, r3
+ 473 033c 6E4B     		ldr	r3, .L55+8
+ 474 033e 1A71     		strb	r2, [r3, #4]
+ 475              	.L37:
+ 172:main.c        ****         }
+ 173:main.c        ****         if(Pin_18_Read() ==0) {
+ 476              		.loc 1 173 0
+ 477 0340 FFF7FEFF 		bl	Pin_18_Read
+ 478 0344 0346     		mov	r3, r0
+ 479 0346 002B     		cmp	r3, #0
+ 480 0348 08D1     		bne	.L38
+ 174:main.c        ****             Mouse_Data[4] |= 0x02;
+ 481              		.loc 1 174 0
+ 482 034a 6B4B     		ldr	r3, .L55+8
+ 483 034c 93F90430 		ldrsb	r3, [r3, #4]
+ 484 0350 43F00203 		orr	r3, r3, #2
+ 485 0354 5AB2     		sxtb	r2, r3
+ 486 0356 684B     		ldr	r3, .L55+8
+ 487 0358 1A71     		strb	r2, [r3, #4]
+ 488 035a 07E0     		b	.L39
+ 489              	.L38:
+ 175:main.c        ****         }else{
+ 176:main.c        ****             Mouse_Data[4] &= ~0x02;
+ 490              		.loc 1 176 0
+ 491 035c 664B     		ldr	r3, .L55+8
+ 492 035e 93F90430 		ldrsb	r3, [r3, #4]
+ 493 0362 23F00203 		bic	r3, r3, #2
+ 494 0366 5AB2     		sxtb	r2, r3
+ 495 0368 634B     		ldr	r3, .L55+8
+ 496 036a 1A71     		strb	r2, [r3, #4]
+ 497              	.L39:
+ 177:main.c        ****         }
+ 178:main.c        ****         if(Pin_19_Read() ==0) {
+ 498              		.loc 1 178 0
+ 499 036c FFF7FEFF 		bl	Pin_19_Read
+ 500 0370 0346     		mov	r3, r0
+ 501 0372 002B     		cmp	r3, #0
+ 502 0374 08D1     		bne	.L40
+ 179:main.c        ****             Mouse_Data[4] |= 0x04;
+ 503              		.loc 1 179 0
+ 504 0376 604B     		ldr	r3, .L55+8
+ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccwpc1wU.s 			page 13
+
+
+ 505 0378 93F90430 		ldrsb	r3, [r3, #4]
+ 506 037c 43F00403 		orr	r3, r3, #4
+ 507 0380 5AB2     		sxtb	r2, r3
+ 508 0382 5D4B     		ldr	r3, .L55+8
+ 509 0384 1A71     		strb	r2, [r3, #4]
+ 510 0386 07E0     		b	.L41
+ 511              	.L40:
+ 180:main.c        ****         }else{
+ 181:main.c        ****             Mouse_Data[4] &= ~0x04;
+ 512              		.loc 1 181 0
+ 513 0388 5B4B     		ldr	r3, .L55+8
+ 514 038a 93F90430 		ldrsb	r3, [r3, #4]
+ 515 038e 23F00403 		bic	r3, r3, #4
+ 516 0392 5AB2     		sxtb	r2, r3
+ 517 0394 584B     		ldr	r3, .L55+8
+ 518 0396 1A71     		strb	r2, [r3, #4]
+ 519              	.L41:
+ 182:main.c        ****         }
+ 183:main.c        ****         if(Pin_20_Read() ==0) {
+ 520              		.loc 1 183 0
+ 521 0398 FFF7FEFF 		bl	Pin_20_Read
+ 522 039c 0346     		mov	r3, r0
+ 523 039e 002B     		cmp	r3, #0
+ 524 03a0 08D1     		bne	.L42
+ 184:main.c        ****             Mouse_Data[4] |= 0x08;
+ 525              		.loc 1 184 0
+ 526 03a2 554B     		ldr	r3, .L55+8
+ 527 03a4 93F90430 		ldrsb	r3, [r3, #4]
+ 528 03a8 43F00803 		orr	r3, r3, #8
+ 529 03ac 5AB2     		sxtb	r2, r3
+ 530 03ae 524B     		ldr	r3, .L55+8
+ 531 03b0 1A71     		strb	r2, [r3, #4]
+ 532 03b2 07E0     		b	.L43
+ 533              	.L42:
+ 185:main.c        ****         }else{
+ 186:main.c        ****             Mouse_Data[4] &= ~0x08;
+ 534              		.loc 1 186 0
+ 535 03b4 504B     		ldr	r3, .L55+8
+ 536 03b6 93F90430 		ldrsb	r3, [r3, #4]
+ 537 03ba 23F00803 		bic	r3, r3, #8
+ 538 03be 5AB2     		sxtb	r2, r3
+ 539 03c0 4D4B     		ldr	r3, .L55+8
+ 540 03c2 1A71     		strb	r2, [r3, #4]
+ 541              	.L43:
+ 187:main.c        ****         }
+ 188:main.c        ****         if(Pin_21_Read() ==0) {
+ 542              		.loc 1 188 0
+ 543 03c4 FFF7FEFF 		bl	Pin_21_Read
+ 544 03c8 0346     		mov	r3, r0
+ 545 03ca 002B     		cmp	r3, #0
+ 546 03cc 08D1     		bne	.L44
+ 189:main.c        ****             Mouse_Data[4] |= 0x10;
+ 547              		.loc 1 189 0
+ 548 03ce 4A4B     		ldr	r3, .L55+8
+ 549 03d0 93F90430 		ldrsb	r3, [r3, #4]
+ 550 03d4 43F01003 		orr	r3, r3, #16
+ 551 03d8 5AB2     		sxtb	r2, r3
+ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccwpc1wU.s 			page 14
+
+
+ 552 03da 474B     		ldr	r3, .L55+8
+ 553 03dc 1A71     		strb	r2, [r3, #4]
+ 554 03de 07E0     		b	.L45
+ 555              	.L44:
+ 190:main.c        ****         }else{
+ 191:main.c        ****             Mouse_Data[4] &= ~0x10;
+ 556              		.loc 1 191 0
+ 557 03e0 454B     		ldr	r3, .L55+8
+ 558 03e2 93F90430 		ldrsb	r3, [r3, #4]
+ 559 03e6 23F01003 		bic	r3, r3, #16
+ 560 03ea 5AB2     		sxtb	r2, r3
+ 561 03ec 424B     		ldr	r3, .L55+8
+ 562 03ee 1A71     		strb	r2, [r3, #4]
+ 563              	.L45:
+ 192:main.c        ****         }
+ 193:main.c        ****         if(Pin_22_Read() ==0) {
+ 564              		.loc 1 193 0
+ 565 03f0 FFF7FEFF 		bl	Pin_22_Read
+ 566 03f4 0346     		mov	r3, r0
+ 567 03f6 002B     		cmp	r3, #0
+ 568 03f8 08D1     		bne	.L46
+ 194:main.c        ****             Mouse_Data[4] |= 0x20;
+ 569              		.loc 1 194 0
+ 570 03fa 3F4B     		ldr	r3, .L55+8
+ 571 03fc 93F90430 		ldrsb	r3, [r3, #4]
+ 572 0400 43F02003 		orr	r3, r3, #32
+ 573 0404 5AB2     		sxtb	r2, r3
+ 574 0406 3C4B     		ldr	r3, .L55+8
+ 575 0408 1A71     		strb	r2, [r3, #4]
+ 576 040a 07E0     		b	.L47
+ 577              	.L46:
+ 195:main.c        ****         }else{
+ 196:main.c        ****             Mouse_Data[4] &= ~0x20;
+ 578              		.loc 1 196 0
+ 579 040c 3A4B     		ldr	r3, .L55+8
+ 580 040e 93F90430 		ldrsb	r3, [r3, #4]
+ 581 0412 23F02003 		bic	r3, r3, #32
+ 582 0416 5AB2     		sxtb	r2, r3
+ 583 0418 374B     		ldr	r3, .L55+8
+ 584 041a 1A71     		strb	r2, [r3, #4]
+ 585              	.L47:
+ 197:main.c        ****         }
+ 198:main.c        ****         if(Pin_24_Read() ==0) {
+ 586              		.loc 1 198 0
+ 587 041c FFF7FEFF 		bl	Pin_24_Read
+ 588 0420 0346     		mov	r3, r0
+ 589 0422 002B     		cmp	r3, #0
+ 590 0424 08D1     		bne	.L48
+ 199:main.c        ****             Mouse_Data[4] |= 0x40;
+ 591              		.loc 1 199 0
+ 592 0426 344B     		ldr	r3, .L55+8
+ 593 0428 93F90430 		ldrsb	r3, [r3, #4]
+ 594 042c 43F04003 		orr	r3, r3, #64
+ 595 0430 5AB2     		sxtb	r2, r3
+ 596 0432 314B     		ldr	r3, .L55+8
+ 597 0434 1A71     		strb	r2, [r3, #4]
+ 598 0436 07E0     		b	.L49
+ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccwpc1wU.s 			page 15
+
+
+ 599              	.L48:
+ 200:main.c        ****         }else{
+ 201:main.c        ****             Mouse_Data[4] &= ~0x40;
+ 600              		.loc 1 201 0
+ 601 0438 2F4B     		ldr	r3, .L55+8
+ 602 043a 93F90430 		ldrsb	r3, [r3, #4]
+ 603 043e 23F04003 		bic	r3, r3, #64
+ 604 0442 5AB2     		sxtb	r2, r3
+ 605 0444 2C4B     		ldr	r3, .L55+8
+ 606 0446 1A71     		strb	r2, [r3, #4]
+ 607              	.L49:
+ 202:main.c        ****         }
+ 203:main.c        ****         AMux_1_Select(0);
+ 608              		.loc 1 203 0
+ 609 0448 0020     		movs	r0, #0
+ 610 044a FFF7FEFF 		bl	AMux_1_Select
+ 204:main.c        ****         int a = ADC_SAR_1_GetResult8()-127;
+ 611              		.loc 1 204 0
+ 612 044e FFF7FEFF 		bl	ADC_SAR_1_GetResult8
+ 613 0452 0346     		mov	r3, r0
+ 614 0454 7F3B     		subs	r3, r3, #127
+ 615 0456 7B60     		str	r3, [r7, #4]
+ 205:main.c        ****         AMux_1_Select(1);
+ 616              		.loc 1 205 0
+ 617 0458 0120     		movs	r0, #1
+ 618 045a FFF7FEFF 		bl	AMux_1_Select
+ 206:main.c        ****         int b = ADC_SAR_1_GetResult8()-127;
+ 619              		.loc 1 206 0
+ 620 045e FFF7FEFF 		bl	ADC_SAR_1_GetResult8
+ 621 0462 0346     		mov	r3, r0
+ 622 0464 7F3B     		subs	r3, r3, #127
+ 623 0466 3B60     		str	r3, [r7]
+ 207:main.c        ****         if(a<0){
+ 624              		.loc 1 207 0
+ 625 0468 7B68     		ldr	r3, [r7, #4]
+ 626 046a 002B     		cmp	r3, #0
+ 627 046c 18DA     		bge	.L50
+ 208:main.c        ****             a=(a/128.0)*127;
+ 628              		.loc 1 208 0
+ 629 046e 7868     		ldr	r0, [r7, #4]
+ 630 0470 FFF7FEFF 		bl	__aeabi_i2d
+ 631 0474 4FF00002 		mov	r2, #0
+ 632 0478 204B     		ldr	r3, .L55+12
+ 633 047a FFF7FEFF 		bl	__aeabi_ddiv
+ 634 047e 0346     		mov	r3, r0
+ 635 0480 0C46     		mov	r4, r1
+ 636 0482 1846     		mov	r0, r3
+ 637 0484 2146     		mov	r1, r4
+ 638 0486 1AA3     		adr	r3, .L55
+ 639 0488 D3E90023 		ldrd	r2, [r3]
+ 640 048c FFF7FEFF 		bl	__aeabi_dmul
+ 641 0490 0346     		mov	r3, r0
+ 642 0492 0C46     		mov	r4, r1
+ 643 0494 1846     		mov	r0, r3
+ 644 0496 2146     		mov	r1, r4
+ 645 0498 FFF7FEFF 		bl	__aeabi_d2iz
+ 646 049c 0346     		mov	r3, r0
+ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccwpc1wU.s 			page 16
+
+
+ 647 049e 7B60     		str	r3, [r7, #4]
+ 648              	.L50:
+ 209:main.c        ****         }
+ 210:main.c        ****         if(b<0){
+ 649              		.loc 1 210 0
+ 650 04a0 3B68     		ldr	r3, [r7]
+ 651 04a2 002B     		cmp	r3, #0
+ 652 04a4 18DA     		bge	.L51
+ 211:main.c        ****             b=((b/114.0)*127);
+ 653              		.loc 1 211 0
+ 654 04a6 3868     		ldr	r0, [r7]
+ 655 04a8 FFF7FEFF 		bl	__aeabi_i2d
+ 656 04ac 4FF00002 		mov	r2, #0
+ 657 04b0 134B     		ldr	r3, .L55+16
+ 658 04b2 FFF7FEFF 		bl	__aeabi_ddiv
+ 659 04b6 0346     		mov	r3, r0
+ 660 04b8 0C46     		mov	r4, r1
+ 661 04ba 1846     		mov	r0, r3
+ 662 04bc 2146     		mov	r1, r4
+ 663 04be 0CA3     		adr	r3, .L55
+ 664 04c0 D3E90023 		ldrd	r2, [r3]
+ 665 04c4 FFF7FEFF 		bl	__aeabi_dmul
+ 666 04c8 0346     		mov	r3, r0
+ 667 04ca 0C46     		mov	r4, r1
+ 668 04cc 1846     		mov	r0, r3
+ 669 04ce 2146     		mov	r1, r4
+ 670 04d0 FFF7FEFF 		bl	__aeabi_d2iz
+ 671 04d4 0346     		mov	r3, r0
+ 672 04d6 3B60     		str	r3, [r7]
+ 673              	.L51:
+ 212:main.c        ****         }
+ 213:main.c        ****         Mouse_Data[0] = b;
+ 674              		.loc 1 213 0
+ 675 04d8 3B68     		ldr	r3, [r7]
+ 676 04da 5AB2     		sxtb	r2, r3
+ 677 04dc 064B     		ldr	r3, .L55+8
+ 678 04de 1A70     		strb	r2, [r3]
+ 214:main.c        ****         Mouse_Data[1] = a; 
+ 679              		.loc 1 214 0
+ 680 04e0 7B68     		ldr	r3, [r7, #4]
+ 681 04e2 5AB2     		sxtb	r2, r3
+ 682 04e4 044B     		ldr	r3, .L55+8
+ 683 04e6 5A70     		strb	r2, [r3, #1]
+ 684              	.LBE2:
+ 215:main.c        **** 	}
+ 685              		.loc 1 215 0
+ 686 04e8 A3E5     		b	.L52
+ 687              	.L56:
+ 688 04ea 00BFAFF3 		.align	3
+ 688      0080
+ 689              	.L55:
+ 690 04f0 00000000 		.word	0
+ 691 04f4 00C05F40 		.word	1080016896
+ 692 04f8 00000000 		.word	Mouse_Data
+ 693 04fc 00006040 		.word	1080033280
+ 694 0500 00805C40 		.word	1079803904
+ 695              		.cfi_endproc
+ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccwpc1wU.s 			page 17
+
+
+ 696              	.LFE63:
+ 697              		.size	main, .-main
+ 698              		.text
+ 699              	.Letext0:
+ 700              		.file 2 "c:\\program files (x86)\\cypress\\psoc creator\\4.2\\psoc creator\\import\\gnu\\arm\\5.4.
+ 701              		.file 3 "c:\\program files (x86)\\cypress\\psoc creator\\4.2\\psoc creator\\import\\gnu\\arm\\5.4.
+ 702              		.file 4 "Generated_Source\\PSoC5/cytypes.h"
+ 703              		.file 5 "Generated_Source\\PSoC5/core_cm3.h"
+ 704              		.section	.debug_info,"",%progbits
+ 705              	.Ldebug_info0:
+ 706 0000 27010000 		.4byte	0x127
+ 707 0004 0400     		.2byte	0x4
+ 708 0006 00000000 		.4byte	.Ldebug_abbrev0
+ 709 000a 04       		.byte	0x4
+ 710 000b 01       		.uleb128 0x1
+ 711 000c C7000000 		.4byte	.LASF19
+ 712 0010 0C       		.byte	0xc
+ 713 0011 2E000000 		.4byte	.LASF20
+ 714 0015 35000000 		.4byte	.LASF21
+ 715 0019 00000000 		.4byte	.Ldebug_ranges0+0
+ 716 001d 00000000 		.4byte	0
+ 717 0021 00000000 		.4byte	.Ldebug_line0
+ 718 0025 02       		.uleb128 0x2
+ 719 0026 01       		.byte	0x1
+ 720 0027 06       		.byte	0x6
+ 721 0028 90010000 		.4byte	.LASF0
+ 722 002c 02       		.uleb128 0x2
+ 723 002d 01       		.byte	0x1
+ 724 002e 08       		.byte	0x8
+ 725 002f 60010000 		.4byte	.LASF1
+ 726 0033 02       		.uleb128 0x2
+ 727 0034 02       		.byte	0x2
+ 728 0035 05       		.byte	0x5
+ 729 0036 B8010000 		.4byte	.LASF2
+ 730 003a 02       		.uleb128 0x2
+ 731 003b 02       		.byte	0x2
+ 732 003c 07       		.byte	0x7
+ 733 003d 0E000000 		.4byte	.LASF3
+ 734 0041 03       		.uleb128 0x3
+ 735 0042 A8010000 		.4byte	.LASF9
+ 736 0046 02       		.byte	0x2
+ 737 0047 3F       		.byte	0x3f
+ 738 0048 4C000000 		.4byte	0x4c
+ 739 004c 02       		.uleb128 0x2
+ 740 004d 04       		.byte	0x4
+ 741 004e 05       		.byte	0x5
+ 742 004f 73010000 		.4byte	.LASF4
+ 743 0053 02       		.uleb128 0x2
+ 744 0054 04       		.byte	0x4
+ 745 0055 07       		.byte	0x7
+ 746 0056 9E000000 		.4byte	.LASF5
+ 747 005a 02       		.uleb128 0x2
+ 748 005b 08       		.byte	0x8
+ 749 005c 05       		.byte	0x5
+ 750 005d 00000000 		.4byte	.LASF6
+ 751 0061 02       		.uleb128 0x2
+ 752 0062 08       		.byte	0x8
+ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccwpc1wU.s 			page 18
+
+
+ 753 0063 07       		.byte	0x7
+ 754 0064 B0000000 		.4byte	.LASF7
+ 755 0068 04       		.uleb128 0x4
+ 756 0069 04       		.byte	0x4
+ 757 006a 05       		.byte	0x5
+ 758 006b 696E7400 		.ascii	"int\000"
+ 759 006f 02       		.uleb128 0x2
+ 760 0070 04       		.byte	0x4
+ 761 0071 07       		.byte	0x7
+ 762 0072 21000000 		.4byte	.LASF8
+ 763 0076 03       		.uleb128 0x3
+ 764 0077 C2010000 		.4byte	.LASF10
+ 765 007b 03       		.byte	0x3
+ 766 007c 2C       		.byte	0x2c
+ 767 007d 41000000 		.4byte	0x41
+ 768 0081 05       		.uleb128 0x5
+ 769 0082 98000000 		.4byte	.LASF11
+ 770 0086 04       		.byte	0x4
+ 771 0087 E401     		.2byte	0x1e4
+ 772 0089 2C000000 		.4byte	0x2c
+ 773 008d 05       		.uleb128 0x5
+ 774 008e 93000000 		.4byte	.LASF12
+ 775 0092 04       		.byte	0x4
+ 776 0093 E701     		.2byte	0x1e7
+ 777 0095 25000000 		.4byte	0x25
+ 778 0099 02       		.uleb128 0x2
+ 779 009a 04       		.byte	0x4
+ 780 009b 04       		.byte	0x4
+ 781 009c B2010000 		.4byte	.LASF13
+ 782 00a0 02       		.uleb128 0x2
+ 783 00a1 08       		.byte	0x8
+ 784 00a2 04       		.byte	0x4
+ 785 00a3 7C010000 		.4byte	.LASF14
+ 786 00a7 02       		.uleb128 0x2
+ 787 00a8 01       		.byte	0x1
+ 788 00a9 08       		.byte	0x8
+ 789 00aa 6E010000 		.4byte	.LASF15
+ 790 00ae 02       		.uleb128 0x2
+ 791 00af 08       		.byte	0x8
+ 792 00b0 04       		.byte	0x4
+ 793 00b1 9C010000 		.4byte	.LASF16
+ 794 00b5 02       		.uleb128 0x2
+ 795 00b6 04       		.byte	0x4
+ 796 00b7 07       		.byte	0x7
+ 797 00b8 CA010000 		.4byte	.LASF17
+ 798 00bc 06       		.uleb128 0x6
+ 799 00bd 8E000000 		.4byte	.LASF22
+ 800 00c1 01       		.byte	0x1
+ 801 00c2 45       		.byte	0x45
+ 802 00c3 68000000 		.4byte	0x68
+ 803 00c7 00000000 		.4byte	.LFB63
+ 804 00cb 04050000 		.4byte	.LFE63-.LFB63
+ 805 00cf 01       		.uleb128 0x1
+ 806 00d0 9C       		.byte	0x9c
+ 807 00d1 F8000000 		.4byte	0xf8
+ 808 00d5 07       		.uleb128 0x7
+ 809 00d6 32000000 		.4byte	.LBB2
+ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccwpc1wU.s 			page 19
+
+
+ 810 00da B6040000 		.4byte	.LBE2-.LBB2
+ 811 00de 08       		.uleb128 0x8
+ 812 00df 6100     		.ascii	"a\000"
+ 813 00e1 01       		.byte	0x1
+ 814 00e2 CC       		.byte	0xcc
+ 815 00e3 68000000 		.4byte	0x68
+ 816 00e7 02       		.uleb128 0x2
+ 817 00e8 91       		.byte	0x91
+ 818 00e9 6C       		.sleb128 -20
+ 819 00ea 08       		.uleb128 0x8
+ 820 00eb 6200     		.ascii	"b\000"
+ 821 00ed 01       		.byte	0x1
+ 822 00ee CE       		.byte	0xce
+ 823 00ef 68000000 		.4byte	0x68
+ 824 00f3 02       		.uleb128 0x2
+ 825 00f4 91       		.byte	0x91
+ 826 00f5 68       		.sleb128 -24
+ 827 00f6 00       		.byte	0
+ 828 00f7 00       		.byte	0
+ 829 00f8 09       		.uleb128 0x9
+ 830 00f9 8D000000 		.4byte	0x8d
+ 831 00fd 08010000 		.4byte	0x108
+ 832 0101 0A       		.uleb128 0xa
+ 833 0102 B5000000 		.4byte	0xb5
+ 834 0106 04       		.byte	0x4
+ 835 0107 00       		.byte	0
+ 836 0108 0B       		.uleb128 0xb
+ 837 0109 55010000 		.4byte	.LASF18
+ 838 010d 01       		.byte	0x1
+ 839 010e 2F       		.byte	0x2f
+ 840 010f F8000000 		.4byte	0xf8
+ 841 0113 05       		.uleb128 0x5
+ 842 0114 03       		.byte	0x3
+ 843 0115 00000000 		.4byte	Mouse_Data
+ 844 0119 0C       		.uleb128 0xc
+ 845 011a 83010000 		.4byte	.LASF23
+ 846 011e 05       		.byte	0x5
+ 847 011f 1207     		.2byte	0x712
+ 848 0121 25010000 		.4byte	0x125
+ 849 0125 0D       		.uleb128 0xd
+ 850 0126 76000000 		.4byte	0x76
+ 851 012a 00       		.byte	0
+ 852              		.section	.debug_abbrev,"",%progbits
+ 853              	.Ldebug_abbrev0:
+ 854 0000 01       		.uleb128 0x1
+ 855 0001 11       		.uleb128 0x11
+ 856 0002 01       		.byte	0x1
+ 857 0003 25       		.uleb128 0x25
+ 858 0004 0E       		.uleb128 0xe
+ 859 0005 13       		.uleb128 0x13
+ 860 0006 0B       		.uleb128 0xb
+ 861 0007 03       		.uleb128 0x3
+ 862 0008 0E       		.uleb128 0xe
+ 863 0009 1B       		.uleb128 0x1b
+ 864 000a 0E       		.uleb128 0xe
+ 865 000b 55       		.uleb128 0x55
+ 866 000c 17       		.uleb128 0x17
+ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccwpc1wU.s 			page 20
+
+
+ 867 000d 11       		.uleb128 0x11
+ 868 000e 01       		.uleb128 0x1
+ 869 000f 10       		.uleb128 0x10
+ 870 0010 17       		.uleb128 0x17
+ 871 0011 00       		.byte	0
+ 872 0012 00       		.byte	0
+ 873 0013 02       		.uleb128 0x2
+ 874 0014 24       		.uleb128 0x24
+ 875 0015 00       		.byte	0
+ 876 0016 0B       		.uleb128 0xb
+ 877 0017 0B       		.uleb128 0xb
+ 878 0018 3E       		.uleb128 0x3e
+ 879 0019 0B       		.uleb128 0xb
+ 880 001a 03       		.uleb128 0x3
+ 881 001b 0E       		.uleb128 0xe
+ 882 001c 00       		.byte	0
+ 883 001d 00       		.byte	0
+ 884 001e 03       		.uleb128 0x3
+ 885 001f 16       		.uleb128 0x16
+ 886 0020 00       		.byte	0
+ 887 0021 03       		.uleb128 0x3
+ 888 0022 0E       		.uleb128 0xe
+ 889 0023 3A       		.uleb128 0x3a
+ 890 0024 0B       		.uleb128 0xb
+ 891 0025 3B       		.uleb128 0x3b
+ 892 0026 0B       		.uleb128 0xb
+ 893 0027 49       		.uleb128 0x49
+ 894 0028 13       		.uleb128 0x13
+ 895 0029 00       		.byte	0
+ 896 002a 00       		.byte	0
+ 897 002b 04       		.uleb128 0x4
+ 898 002c 24       		.uleb128 0x24
+ 899 002d 00       		.byte	0
+ 900 002e 0B       		.uleb128 0xb
+ 901 002f 0B       		.uleb128 0xb
+ 902 0030 3E       		.uleb128 0x3e
+ 903 0031 0B       		.uleb128 0xb
+ 904 0032 03       		.uleb128 0x3
+ 905 0033 08       		.uleb128 0x8
+ 906 0034 00       		.byte	0
+ 907 0035 00       		.byte	0
+ 908 0036 05       		.uleb128 0x5
+ 909 0037 16       		.uleb128 0x16
+ 910 0038 00       		.byte	0
+ 911 0039 03       		.uleb128 0x3
+ 912 003a 0E       		.uleb128 0xe
+ 913 003b 3A       		.uleb128 0x3a
+ 914 003c 0B       		.uleb128 0xb
+ 915 003d 3B       		.uleb128 0x3b
+ 916 003e 05       		.uleb128 0x5
+ 917 003f 49       		.uleb128 0x49
+ 918 0040 13       		.uleb128 0x13
+ 919 0041 00       		.byte	0
+ 920 0042 00       		.byte	0
+ 921 0043 06       		.uleb128 0x6
+ 922 0044 2E       		.uleb128 0x2e
+ 923 0045 01       		.byte	0x1
+ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccwpc1wU.s 			page 21
+
+
+ 924 0046 3F       		.uleb128 0x3f
+ 925 0047 19       		.uleb128 0x19
+ 926 0048 03       		.uleb128 0x3
+ 927 0049 0E       		.uleb128 0xe
+ 928 004a 3A       		.uleb128 0x3a
+ 929 004b 0B       		.uleb128 0xb
+ 930 004c 3B       		.uleb128 0x3b
+ 931 004d 0B       		.uleb128 0xb
+ 932 004e 49       		.uleb128 0x49
+ 933 004f 13       		.uleb128 0x13
+ 934 0050 11       		.uleb128 0x11
+ 935 0051 01       		.uleb128 0x1
+ 936 0052 12       		.uleb128 0x12
+ 937 0053 06       		.uleb128 0x6
+ 938 0054 40       		.uleb128 0x40
+ 939 0055 18       		.uleb128 0x18
+ 940 0056 9642     		.uleb128 0x2116
+ 941 0058 19       		.uleb128 0x19
+ 942 0059 01       		.uleb128 0x1
+ 943 005a 13       		.uleb128 0x13
+ 944 005b 00       		.byte	0
+ 945 005c 00       		.byte	0
+ 946 005d 07       		.uleb128 0x7
+ 947 005e 0B       		.uleb128 0xb
+ 948 005f 01       		.byte	0x1
+ 949 0060 11       		.uleb128 0x11
+ 950 0061 01       		.uleb128 0x1
+ 951 0062 12       		.uleb128 0x12
+ 952 0063 06       		.uleb128 0x6
+ 953 0064 00       		.byte	0
+ 954 0065 00       		.byte	0
+ 955 0066 08       		.uleb128 0x8
+ 956 0067 34       		.uleb128 0x34
+ 957 0068 00       		.byte	0
+ 958 0069 03       		.uleb128 0x3
+ 959 006a 08       		.uleb128 0x8
+ 960 006b 3A       		.uleb128 0x3a
+ 961 006c 0B       		.uleb128 0xb
+ 962 006d 3B       		.uleb128 0x3b
+ 963 006e 0B       		.uleb128 0xb
+ 964 006f 49       		.uleb128 0x49
+ 965 0070 13       		.uleb128 0x13
+ 966 0071 02       		.uleb128 0x2
+ 967 0072 18       		.uleb128 0x18
+ 968 0073 00       		.byte	0
+ 969 0074 00       		.byte	0
+ 970 0075 09       		.uleb128 0x9
+ 971 0076 01       		.uleb128 0x1
+ 972 0077 01       		.byte	0x1
+ 973 0078 49       		.uleb128 0x49
+ 974 0079 13       		.uleb128 0x13
+ 975 007a 01       		.uleb128 0x1
+ 976 007b 13       		.uleb128 0x13
+ 977 007c 00       		.byte	0
+ 978 007d 00       		.byte	0
+ 979 007e 0A       		.uleb128 0xa
+ 980 007f 21       		.uleb128 0x21
+ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccwpc1wU.s 			page 22
+
+
+ 981 0080 00       		.byte	0
+ 982 0081 49       		.uleb128 0x49
+ 983 0082 13       		.uleb128 0x13
+ 984 0083 2F       		.uleb128 0x2f
+ 985 0084 0B       		.uleb128 0xb
+ 986 0085 00       		.byte	0
+ 987 0086 00       		.byte	0
+ 988 0087 0B       		.uleb128 0xb
+ 989 0088 34       		.uleb128 0x34
+ 990 0089 00       		.byte	0
+ 991 008a 03       		.uleb128 0x3
+ 992 008b 0E       		.uleb128 0xe
+ 993 008c 3A       		.uleb128 0x3a
+ 994 008d 0B       		.uleb128 0xb
+ 995 008e 3B       		.uleb128 0x3b
+ 996 008f 0B       		.uleb128 0xb
+ 997 0090 49       		.uleb128 0x49
+ 998 0091 13       		.uleb128 0x13
+ 999 0092 02       		.uleb128 0x2
+ 1000 0093 18       		.uleb128 0x18
+ 1001 0094 00       		.byte	0
+ 1002 0095 00       		.byte	0
+ 1003 0096 0C       		.uleb128 0xc
+ 1004 0097 34       		.uleb128 0x34
+ 1005 0098 00       		.byte	0
+ 1006 0099 03       		.uleb128 0x3
+ 1007 009a 0E       		.uleb128 0xe
+ 1008 009b 3A       		.uleb128 0x3a
+ 1009 009c 0B       		.uleb128 0xb
+ 1010 009d 3B       		.uleb128 0x3b
+ 1011 009e 05       		.uleb128 0x5
+ 1012 009f 49       		.uleb128 0x49
+ 1013 00a0 13       		.uleb128 0x13
+ 1014 00a1 3F       		.uleb128 0x3f
+ 1015 00a2 19       		.uleb128 0x19
+ 1016 00a3 3C       		.uleb128 0x3c
+ 1017 00a4 19       		.uleb128 0x19
+ 1018 00a5 00       		.byte	0
+ 1019 00a6 00       		.byte	0
+ 1020 00a7 0D       		.uleb128 0xd
+ 1021 00a8 35       		.uleb128 0x35
+ 1022 00a9 00       		.byte	0
+ 1023 00aa 49       		.uleb128 0x49
+ 1024 00ab 13       		.uleb128 0x13
+ 1025 00ac 00       		.byte	0
+ 1026 00ad 00       		.byte	0
+ 1027 00ae 00       		.byte	0
+ 1028              		.section	.debug_aranges,"",%progbits
+ 1029 0000 1C000000 		.4byte	0x1c
+ 1030 0004 0200     		.2byte	0x2
+ 1031 0006 00000000 		.4byte	.Ldebug_info0
+ 1032 000a 04       		.byte	0x4
+ 1033 000b 00       		.byte	0
+ 1034 000c 0000     		.2byte	0
+ 1035 000e 0000     		.2byte	0
+ 1036 0010 00000000 		.4byte	.LFB63
+ 1037 0014 04050000 		.4byte	.LFE63-.LFB63
+ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccwpc1wU.s 			page 23
+
+
+ 1038 0018 00000000 		.4byte	0
+ 1039 001c 00000000 		.4byte	0
+ 1040              		.section	.debug_ranges,"",%progbits
+ 1041              	.Ldebug_ranges0:
+ 1042 0000 00000000 		.4byte	.LFB63
+ 1043 0004 04050000 		.4byte	.LFE63
+ 1044 0008 00000000 		.4byte	0
+ 1045 000c 00000000 		.4byte	0
+ 1046              		.section	.debug_line,"",%progbits
+ 1047              	.Ldebug_line0:
+ 1048 0000 CC010000 		.section	.debug_str,"MS",%progbits,1
+ 1048      02004C01 
+ 1048      00000201 
+ 1048      FB0E0D00 
+ 1048      01010101 
+ 1049              	.LASF6:
+ 1050 0000 6C6F6E67 		.ascii	"long long int\000"
+ 1050      206C6F6E 
+ 1050      6720696E 
+ 1050      7400
+ 1051              	.LASF3:
+ 1052 000e 73686F72 		.ascii	"short unsigned int\000"
+ 1052      7420756E 
+ 1052      7369676E 
+ 1052      65642069 
+ 1052      6E7400
+ 1053              	.LASF8:
+ 1054 0021 756E7369 		.ascii	"unsigned int\000"
+ 1054      676E6564 
+ 1054      20696E74 
+ 1054      00
+ 1055              	.LASF20:
+ 1056 002e 6D61696E 		.ascii	"main.c\000"
+ 1056      2E6300
+ 1057              	.LASF21:
+ 1058 0035 433A5C55 		.ascii	"C:\\Users\\Warhawks\\Documents\\PSoC Creator\\CE195"
+ 1058      73657273 
+ 1058      5C576172 
+ 1058      6861776B 
+ 1058      735C446F 
+ 1059 0063 3339345F 		.ascii	"394_HID_Mouse01\\CE195394_HID_Mouse01.cydsn\000"
+ 1059      4849445F 
+ 1059      4D6F7573 
+ 1059      6530315C 
+ 1059      43453139 
+ 1060              	.LASF22:
+ 1061 008e 6D61696E 		.ascii	"main\000"
+ 1061      00
+ 1062              	.LASF12:
+ 1063 0093 696E7438 		.ascii	"int8\000"
+ 1063      00
+ 1064              	.LASF11:
+ 1065 0098 75696E74 		.ascii	"uint8\000"
+ 1065      3800
+ 1066              	.LASF5:
+ 1067 009e 6C6F6E67 		.ascii	"long unsigned int\000"
+ 1067      20756E73 
+ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccwpc1wU.s 			page 24
+
+
+ 1067      69676E65 
+ 1067      6420696E 
+ 1067      7400
+ 1068              	.LASF7:
+ 1069 00b0 6C6F6E67 		.ascii	"long long unsigned int\000"
+ 1069      206C6F6E 
+ 1069      6720756E 
+ 1069      7369676E 
+ 1069      65642069 
+ 1070              	.LASF19:
+ 1071 00c7 474E5520 		.ascii	"GNU C11 5.4.1 20160609 (release) [ARM/embedded-5-br"
+ 1071      43313120 
+ 1071      352E342E 
+ 1071      31203230 
+ 1071      31363036 
+ 1072 00fa 616E6368 		.ascii	"anch revision 237715] -mcpu=cortex-m3 -mthumb -g -O"
+ 1072      20726576 
+ 1072      6973696F 
+ 1072      6E203233 
+ 1072      37373135 
+ 1073 012d 30202D66 		.ascii	"0 -ffunction-sections -ffat-lto-objects\000"
+ 1073      66756E63 
+ 1073      74696F6E 
+ 1073      2D736563 
+ 1073      74696F6E 
+ 1074              	.LASF18:
+ 1075 0155 4D6F7573 		.ascii	"Mouse_Data\000"
+ 1075      655F4461 
+ 1075      746100
+ 1076              	.LASF1:
+ 1077 0160 756E7369 		.ascii	"unsigned char\000"
+ 1077      676E6564 
+ 1077      20636861 
+ 1077      7200
+ 1078              	.LASF15:
+ 1079 016e 63686172 		.ascii	"char\000"
+ 1079      00
+ 1080              	.LASF4:
+ 1081 0173 6C6F6E67 		.ascii	"long int\000"
+ 1081      20696E74 
+ 1081      00
+ 1082              	.LASF14:
+ 1083 017c 646F7562 		.ascii	"double\000"
+ 1083      6C6500
+ 1084              	.LASF23:
+ 1085 0183 49544D5F 		.ascii	"ITM_RxBuffer\000"
+ 1085      52784275 
+ 1085      66666572 
+ 1085      00
+ 1086              	.LASF0:
+ 1087 0190 7369676E 		.ascii	"signed char\000"
+ 1087      65642063 
+ 1087      68617200 
+ 1088              	.LASF16:
+ 1089 019c 6C6F6E67 		.ascii	"long double\000"
+ 1089      20646F75 
+ 1089      626C6500 
+ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccwpc1wU.s 			page 25
+
+
+ 1090              	.LASF9:
+ 1091 01a8 5F5F696E 		.ascii	"__int32_t\000"
+ 1091      7433325F 
+ 1091      7400
+ 1092              	.LASF13:
+ 1093 01b2 666C6F61 		.ascii	"float\000"
+ 1093      7400
+ 1094              	.LASF2:
+ 1095 01b8 73686F72 		.ascii	"short int\000"
+ 1095      7420696E 
+ 1095      7400
+ 1096              	.LASF10:
+ 1097 01c2 696E7433 		.ascii	"int32_t\000"
+ 1097      325F7400 
+ 1098              	.LASF17:
+ 1099 01ca 73697A65 		.ascii	"sizetype\000"
+ 1099      74797065 
+ 1099      00
+ 1100              		.ident	"GCC: (GNU Tools for ARM Embedded Processors) 5.4.1 20160609 (release) [ARM/embedded-5-bran

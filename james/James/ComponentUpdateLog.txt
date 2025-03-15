@@ -1,0 +1,8 @@
+Last Modified Date & Time: 03/15/2025 11:54:10
+
+CE195394_HID_Mouse01: CE195394_HID_Mouse01.cydwr
+	cy_boot [v5.70] to [v5.82]
+	Em_EEPROM_Dynamic [v2.0] to [v2.20]
+	LIN_Dynamic [v4.0] to [v6.0]
+
+
