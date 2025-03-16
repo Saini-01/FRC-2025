@@ -8,8 +8,8 @@
       },
       "prevControl": null,
       "nextControl": {
-        "x": 5.793494318181818,
-        "y": 6.243678977272728
+        "x": 4.62920214561499,
+        "y": 5.736122904421133
       },
       "isLocked": false,
       "linkedName": "Reef I"
@@ -20,8 +20,8 @@
         "y": 7.155
       },
       "prevControl": {
-        "x": 1.9943181818181819,
-        "y": 6.512911931818182
+        "x": 2.790402788654331,
+        "y": 6.486117059925736
       },
       "nextControl": null,
       "isLocked": false,
@@ -33,8 +33,8 @@
   "pointTowardsZones": [],
   "eventMarkers": [],
   "globalConstraints": {
-    "maxVelocity": 4.5,
-    "maxAcceleration": 2.0,
+    "maxVelocity": 2.5,
+    "maxAcceleration": 1.0,
     "maxAngularVelocity": 540.0,
     "maxAngularAcceleration": 360.0,
     "nominalVoltage": 12.0,

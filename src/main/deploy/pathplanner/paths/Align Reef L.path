@@ -3,29 +3,29 @@
   "waypoints": [
     {
       "anchor": {
-        "x": 2.0,
-        "y": 7.0
+        "x": 3.3507277397260276,
+        "y": 6.060980308219177
       },
       "prevControl": null,
       "nextControl": {
-        "x": 3.0,
-        "y": 7.0
+        "x": 3.608141447368421,
+        "y": 5.160361842105263
       },
       "isLocked": false,
-      "linkedName": null
+      "linkedName": "Reef KL Autobuilder"
     },
     {
       "anchor": {
-        "x": 3.789,
-        "y": 3.182
+        "x": 3.627758307868952,
+        "y": 5.099128593325603
       },
       "prevControl": {
-        "x": 4.327466028651112,
-        "y": 4.119329476771008
+        "x": 3.3387335526315787,
+        "y": 5.766529605263157
       },
       "nextControl": null,
       "isLocked": false,
-      "linkedName": null
+      "linkedName": "Reef L"
     }
   ],
   "rotationTargets": [],
@@ -33,8 +33,8 @@
   "pointTowardsZones": [],
   "eventMarkers": [],
   "globalConstraints": {
-    "maxVelocity": 4.5,
-    "maxAcceleration": 2.0,
+    "maxVelocity": 2.5,
+    "maxAcceleration": 1.0,
     "maxAngularVelocity": 540.0,
     "maxAngularAcceleration": 360.0,
     "nominalVoltage": 12.0,
@@ -42,13 +42,13 @@
   },
   "goalEndState": {
     "velocity": 0,
-    "rotation": 59.19855402386326
+    "rotation": -59.99999999999999
   },
   "reversed": false,
   "folder": null,
   "idealStartingState": {
     "velocity": 0,
-    "rotation": 0.0
+    "rotation": -59.62087398863171
   },
   "useDefaultConstraints": true
 }
