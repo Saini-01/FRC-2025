@@ -71,7 +71,13 @@ public final class Constants {
     public static final Pose2d J = new Pose2d(4.987, 5.304, new Rotation2d(-2 * Math.PI / 3)); // J
     public static final Pose2d K = new Pose2d(3.902, 5.264, new Rotation2d(-Math.PI / 3)); // K
     public static final Pose2d L = new Pose2d(3.628, 5.099, new Rotation2d(-Math.PI / 3)); // L
-    public static final Pose2d KL = new Pose2d(3.351, 6.061, new Rotation2d(-Math.PI / 3));
+
+    public static final Pose2d AB = new Pose2d(2.603, 4.015, new Rotation2d(0));
+    public static final Pose2d CD = new Pose2d(3.625, 2.394, new Rotation2d(Math.PI / 3));
+    public static final Pose2d EF = new Pose2d(5.390, 2.353, new Rotation2d(2 * Math.PI / 3));
+    public static final Pose2d GH = new Pose2d(6.267, 4.000, new Rotation2d(Math.PI / 3));
+    public static final Pose2d IJ = new Pose2d(5.359, 5.676, new Rotation2d(2 * Math.PI / 3));
+    public static final Pose2d KL = new Pose2d(3.604, 5.707, new Rotation2d(2 * Math.PI / 3));
 
     public static final Pose2d LCS =
         new Pose2d(1.482, 7.155, new Rotation2d(-3 * Math.PI / 10)); // LCS

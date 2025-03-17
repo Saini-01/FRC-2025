@@ -17,15 +17,16 @@ import static edu.wpi.first.units.Units.Seconds;
 
 import com.pathplanner.lib.auto.AutoBuilder;
 import com.pathplanner.lib.auto.NamedCommands;
+import com.pathplanner.lib.path.PathPlannerPath;
 import edu.wpi.first.math.geometry.Pose2d;
 import edu.wpi.first.math.geometry.Rotation2d;
+import edu.wpi.first.wpilibj.DriverStation;
 import edu.wpi.first.wpilibj.GenericHID;
 import edu.wpi.first.wpilibj.LEDPattern;
 import edu.wpi.first.wpilibj.XboxController;
 import edu.wpi.first.wpilibj.util.Color;
 import edu.wpi.first.wpilibj2.command.Command;
 import edu.wpi.first.wpilibj2.command.Commands;
-import edu.wpi.first.wpilibj2.command.InstantCommand;
 import edu.wpi.first.wpilibj2.command.button.CommandGenericHID;
 import edu.wpi.first.wpilibj2.command.button.CommandPS5Controller;
 import edu.wpi.first.wpilibj2.command.sysid.SysIdRoutine;
@@ -39,7 +40,7 @@ import frc.robot.subsystems.drive.ModuleIOSim;
 import frc.robot.subsystems.drive.ModuleIOSpark;
 import frc.robot.subsystems.elevator.Elevator;
 import frc.robot.subsystems.elevator.ElevatorIO;
-import frc.robot.subsystems.elevator.ElevatorIOSpark;
+import frc.robot.subsystems.elevator.ElevatorIOTalon;
 import frc.robot.subsystems.intakes.algae.Algae;
 import frc.robot.subsystems.intakes.algae.AlgaeIO;
 import frc.robot.subsystems.intakes.algae.AlgaeIOSpark;
@@ -83,7 +84,7 @@ public class RobotContainer {
     switch (Constants.currentMode) {
       case REAL:
         mled = new led();
-        elevator = new Elevator(new ElevatorIOSpark());
+        elevator = new Elevator(new ElevatorIOTalon());
         algae = new Algae(new AlgaeIOSpark());
         coral = new Coral(new CoralIOSpark());
         // Real robot, instantiate hardware IO implementations
@@ -196,8 +197,8 @@ public class RobotContainer {
             () -> -controller.getLeftX(),
             () -> -controller.getRightX()));
 
-    elevator.setDefaultCommand(
-        new InstantCommand(() -> elevator.setPosition(Constants.Elevator.intake), elevator));
+    // elevator.setDefaultCommand(
+    //     new InstantCommand(() -> elevator.setPosition(Constants.Elevator.intake), elevator));
 
     // algae.setDefaultCommand(new InstantCommand(() -> algae.setPosition(36.6), algae));
     // // // Lock to 0° when triangle button is held
@@ -345,18 +346,78 @@ public class RobotContainer {
                 .alongWith(
                     mled.runPattern(LEDPattern.solid(Color.kGreenYellow).blink(Seconds.of(0.45)))));
 
-    james.button(0).whileTrue(drive.goToPosAlliance(Constants.Poses.A));
-    james.button(1).whileTrue(drive.goToPosAlliance(Constants.Poses.B));
-    james.button(2).whileTrue(drive.goToPosAlliance(Constants.Poses.C));
-    james.button(3).whileTrue(drive.goToPosAlliance(Constants.Poses.D));
-    james.button(4).whileTrue(drive.goToPosAlliance(Constants.Poses.E));
-    james.button(5).whileTrue(drive.goToPosAlliance(Constants.Poses.F));
-    james.button(6).whileTrue(drive.goToPosAlliance(Constants.Poses.G));
-    james.button(7).whileTrue(drive.goToPosAlliance(Constants.Poses.H));
-    james.button(8).whileTrue(drive.goToPosAlliance(Constants.Poses.I));
-    james.button(9).whileTrue(drive.goToPosAlliance(Constants.Poses.J));
-    james.button(10).whileTrue(drive.goToPosAlliance(Constants.Poses.K));
-    james.button(11).whileTrue(drive.goToPosAlliance(Constants.Poses.L));
+    james
+        .button(0)
+        .whileTrue(
+            drive
+                .goToPosAlliance(Constants.Poses.AB)
+                .andThen(Commands.run(() -> getPath("AutoBuilder AB - Reef A.path"))));
+    james
+        .button(1)
+        .whileTrue(
+            drive
+                .goToPosAlliance(Constants.Poses.AB)
+                .andThen(Commands.run(() -> getPath("AutoBuilder AB - Reef B.path"))));
+    james
+        .button(2)
+        .whileTrue(
+            drive
+                .goToPosAlliance(Constants.Poses.CD)
+                .andThen(Commands.run(() -> getPath("AutoBuilder CD - Reef C.path"))));
+    james
+        .button(3)
+        .whileTrue(
+            drive
+                .goToPosAlliance(Constants.Poses.CD)
+                .andThen(Commands.run(() -> getPath("AutoBuilder CD - Reef D.path"))));
+    james
+        .button(4)
+        .whileTrue(
+            drive
+                .goToPosAlliance(Constants.Poses.EF)
+                .andThen(Commands.run(() -> getPath("AutoBuilder EF - Reef E.path"))));
+    james
+        .button(5)
+        .whileTrue(
+            drive
+                .goToPosAlliance(Constants.Poses.EF)
+                .andThen(Commands.run(() -> getPath("AutoBuilder EF - Reef F.path"))));
+    james
+        .button(6)
+        .whileTrue(
+            drive
+                .goToPosAlliance(Constants.Poses.GH)
+                .andThen(Commands.run(() -> getPath("AutoBuilder GH - Reef G.path"))));
+    james
+        .button(7)
+        .whileTrue(
+            drive
+                .goToPosAlliance(Constants.Poses.GH)
+                .andThen(Commands.run(() -> getPath("AutoBuilder GH - Reef H.path"))));
+    james
+        .button(8)
+        .whileTrue(
+            drive
+                .goToPosAlliance(Constants.Poses.IJ)
+                .andThen(Commands.run(() -> getPath("AutoBuilder IJ - Reef I.path"))));
+    james
+        .button(9)
+        .whileTrue(
+            drive
+                .goToPosAlliance(Constants.Poses.IJ)
+                .andThen(Commands.run(() -> getPath("AutoBuilder IJ - Reef J.path"))));
+    james
+        .button(10)
+        .whileTrue(
+            drive
+                .goToPosAlliance(Constants.Poses.KL)
+                .andThen(Commands.run(() -> getPath("AutoBuilder KL- Reef K.path"))));
+    james
+        .button(11)
+        .whileTrue(
+            drive
+                .goToPosAlliance(Constants.Poses.KL)
+                .andThen(Commands.run(() -> getPath("AutoBuilder KL- Reef L.path"))));
 
     james.button(12).whileTrue(drive.goToPosAlliance(Constants.Poses.LCS));
     james.button(13).whileTrue(drive.goToPosAlliance(Constants.Poses.RCS));
@@ -452,6 +513,19 @@ public class RobotContainer {
       return new Command() {};
     } else {
       return autoChooser.get();
+    }
+  }
+
+  public Command getPath(String fileName) {
+    try {
+      // Load the path you want to follow using its name in the GUI
+      PathPlannerPath path = PathPlannerPath.fromPathFile(fileName);
+
+      // Create a path following command using AutoBuilder. This will also trigger event markers.
+      return AutoBuilder.followPath(path);
+    } catch (Exception e) {
+      DriverStation.reportError("Big oops: " + e.getMessage(), e.getStackTrace());
+      return Commands.none();
     }
   }
 }
