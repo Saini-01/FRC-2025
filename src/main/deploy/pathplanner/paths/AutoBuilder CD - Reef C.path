@@ -3,29 +3,29 @@
   "waypoints": [
     {
       "anchor": {
-        "x": 2.0,
-        "y": 7.0
+        "x": 3.6196875,
+        "y": 2.54421875
       },
       "prevControl": null,
       "nextControl": {
-        "x": 3.0,
-        "y": 7.0
+        "x": 3.699460227272727,
+        "y": 2.8134517045454537
       },
       "isLocked": false,
-      "linkedName": null
+      "linkedName": "Reef CD"
     },
     {
       "anchor": {
-        "x": 3.789,
-        "y": 3.182
+        "x": 3.7180736295732277,
+        "y": 2.8865629573882607
       },
       "prevControl": {
-        "x": 4.327466028651112,
-        "y": 4.119329476771008
+        "x": 3.6379191537861435,
+        "y": 2.649760803657984
       },
       "nextControl": null,
       "isLocked": false,
-      "linkedName": null
+      "linkedName": "Reef C"
     }
   ],
   "rotationTargets": [],
@@ -42,13 +42,13 @@
   },
   "goalEndState": {
     "velocity": 0,
-    "rotation": 59.19855402386326
+    "rotation": 59.99999999999999
   },
   "reversed": false,
   "folder": null,
   "idealStartingState": {
     "velocity": 0,
-    "rotation": 0.0
+    "rotation": 59.99999999999999
   },
   "useDefaultConstraints": true
 }
