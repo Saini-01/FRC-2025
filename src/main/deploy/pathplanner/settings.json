@@ -13,8 +13,8 @@
   "autoFolders": [
     "Submissive"
   ],
-  "defaultMaxVel": 4.5,
-  "defaultMaxAccel": 2.0,
+  "defaultMaxVel": 2.5,
+  "defaultMaxAccel": 1.0,
   "defaultMaxAngVel": 540.0,
   "defaultMaxAngAccel": 360.0,
   "defaultNominalVoltage": 12.0,

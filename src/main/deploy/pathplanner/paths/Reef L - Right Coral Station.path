@@ -3,13 +3,13 @@
   "waypoints": [
     {
       "anchor": {
-        "x": 3.552820512820513,
-        "y": 4.984807692307692
+        "x": 3.627758307868952,
+        "y": 5.099128593325603
       },
       "prevControl": null,
       "nextControl": {
-        "x": 1.6171889338731444,
-        "y": 4.641248481781377
+        "x": 1.6921267289215838,
+        "y": 4.755569382799288
       },
       "isLocked": false,
       "linkedName": "Reef L"
@@ -33,8 +33,8 @@
   "pointTowardsZones": [],
   "eventMarkers": [],
   "globalConstraints": {
-    "maxVelocity": 4.5,
-    "maxAcceleration": 2.0,
+    "maxVelocity": 2.5,
+    "maxAcceleration": 1.0,
     "maxAngularVelocity": 540.0,
     "maxAngularAcceleration": 360.0,
     "nominalVoltage": 12.0,

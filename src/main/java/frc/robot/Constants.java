@@ -49,6 +49,7 @@ public final class Constants {
     public static final double kg = 0.712;
     public static final double kv = 0.95;
     public static final double processor = 11.0;
+    public static final double L1 = 5.0; // TODO: tune L1 value
     public static final double L2 = 20.5;
     public static final double L3 = 43.25;
     public static final double L4 = 76.9;
@@ -70,6 +71,14 @@ public final class Constants {
     public static final Pose2d J = new Pose2d(4.987, 5.304, new Rotation2d(-2 * Math.PI / 3)); // J
     public static final Pose2d K = new Pose2d(3.902, 5.264, new Rotation2d(-Math.PI / 3)); // K
     public static final Pose2d L = new Pose2d(3.628, 5.099, new Rotation2d(-Math.PI / 3)); // L
+    public static final Pose2d KL = new Pose2d(3.351, 6.061, new Rotation2d(-Math.PI / 3));
+
+    public static final Pose2d LCS =
+        new Pose2d(1.482, 7.155, new Rotation2d(-3 * Math.PI / 10)); // LCS
+    public static final Pose2d RCS =
+        new Pose2d(1.530, 0.744, new Rotation2d(3 * Math.PI / 10)); // RCS
+    public static final Pose2d processor =
+        new Pose2d(3.628, 5.099, new Rotation2d(-Math.PI / 3)); // Procesor
   }
 
   public static final int inOut = 44;

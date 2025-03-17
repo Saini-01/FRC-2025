@@ -4,20 +4,23 @@ import com.ctre.phoenix6.configs.TalonFXConfiguration;
 import com.ctre.phoenix6.controls.Follower;
 import com.ctre.phoenix6.controls.MotionMagicVoltage;
 import com.ctre.phoenix6.hardware.TalonFX;
+import com.ctre.phoenix6.signals.NeutralModeValue;
 import frc.robot.Constants;
 
 public class ElevatorIOTalon implements ElevatorIO {
 
   private final TalonFX elevatorMotorLeft;
+  private final TalonFX elevatorMotorRight;
 
-  @SuppressWarnings("unused")
-  private final Follower elevatorMotorRight;
+  final MotionMagicVoltage m_request;
 
   public ElevatorIOTalon() {
     elevatorMotorLeft = new TalonFX(Constants.Elevator.elevatorLeft);
-    elevatorMotorRight = new Follower(Constants.Elevator.elevatorLeft, true);
+    elevatorMotorRight = new TalonFX(Constants.Elevator.elevatorRight);
 
     var elevatorMotorLeftConfig = new TalonFXConfiguration();
+
+    elevatorMotorLeftConfig.MotorOutput.NeutralMode = NeutralModeValue.Brake;
 
     var slot0Configs = elevatorMotorLeftConfig.Slot0;
     // Tune constants
@@ -35,6 +38,14 @@ public class ElevatorIOTalon implements ElevatorIO {
     motionMagicConfigs.MotionMagicJerk = 1600; // Target jerk of 1600 rps/s/s (0.1 seconds)
 
     elevatorMotorLeft.getConfigurator().apply(elevatorMotorLeftConfig);
+
+    var elevatorMotorRightConfig = new TalonFXConfiguration();
+    elevatorMotorRightConfig.MotorOutput.NeutralMode = NeutralModeValue.Brake;
+
+    elevatorMotorRight.getConfigurator().apply(elevatorMotorRightConfig);
+    elevatorMotorRight.setControl(new Follower(elevatorMotorLeft.getDeviceID(), true));
+
+    m_request = new MotionMagicVoltage(0.0);
   }
 
   public void goUp() {
@@ -46,8 +57,7 @@ public class ElevatorIOTalon implements ElevatorIO {
   }
 
   public void setTargetPosition(double mSetpoint) {
-    final MotionMagicVoltage m_request = new MotionMagicVoltage(mSetpoint);
-    elevatorMotorLeft.setControl(m_request);
+    elevatorMotorLeft.setControl(m_request.withPosition(mSetpoint));
   }
 
   public void applyVoltage(double volts) {

@@ -346,11 +346,6 @@ public class Drive extends SubsystemBase {
     return maxSpeedMetersPerSec / driveBaseRadius;
   }
 
-  public Command goToReefPos() {
-    return new DeferredCommand(
-        () -> AutoBuilder.pathfindToPose(getReefPose(), constraints), Set.of(this));
-  }
-
   public Pose2d getReefPose() {
 
     Pose2d idealPose = null;
@@ -382,5 +377,12 @@ public class Drive extends SubsystemBase {
 
   public Command testReefPos() {
     return AutoBuilder.pathfindToPoseFlipped(Constants.Poses.C, constraints);
+  }
+
+  public Command goToPosAlliance(Pose2d pose) {
+
+    return new DeferredCommand(
+            () -> AutoBuilder.pathfindToPoseFlipped(pose, constraints), Set.of(this))
+        .andThen();
   }
 }

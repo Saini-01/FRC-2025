@@ -8,27 +8,11 @@
       },
       "prevControl": null,
       "nextControl": {
-        "x": 6.262159090909092,
-        "y": 8.307798295454546
+        "x": 3.4231242766203698,
+        "y": 7.128710575810185
       },
       "isLocked": false,
       "linkedName": "Middle Start Point"
-    },
-    {
-      "anchor": {
-        "x": 3.789204545454545,
-        "y": 6.742258522727273
-      },
-      "prevControl": {
-        "x": 5.21748531010796,
-        "y": 7.29249783370031
-      },
-      "nextControl": {
-        "x": 2.572670454545454,
-        "y": 6.27359375
-      },
-      "isLocked": false,
-      "linkedName": null
     },
     {
       "anchor": {
@@ -36,8 +20,8 @@
         "y": 4.119604323129455
       },
       "prevControl": {
-        "x": 1.9344886363636364,
-        "y": 4.1995028409090915
+        "x": 3.1066554825307167,
+        "y": 5.894070107272973
       },
       "nextControl": null,
       "isLocked": false,
@@ -49,8 +33,8 @@
   "pointTowardsZones": [],
   "eventMarkers": [],
   "globalConstraints": {
-    "maxVelocity": 4.5,
-    "maxAcceleration": 2.0,
+    "maxVelocity": 2.5,
+    "maxAcceleration": 1.0,
     "maxAngularVelocity": 540.0,
     "maxAngularAcceleration": 360.0,
     "nominalVoltage": 12.0,
