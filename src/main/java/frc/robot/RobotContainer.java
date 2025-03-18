@@ -293,7 +293,11 @@ public class RobotContainer {
     // Score L2
     jimmy
         .button(22)
-        .whileTrue(UtilCommands.runToSetpoint(elevator, coral, Constants.Elevator.L2));
+        .whileTrue(UtilCommands.runToSetpoint(elevator, coral, Constants.Elevator.L2)
+        .alongWith(
+            mled.runPattern(
+                LEDPattern.progressMaskLayer(() -> elevator.getPosition() / Constants.Elevator.L2))))
+        ;
     // Commands.runEnd(
     //     () -> elevator.setPosition(Constants.Elevator.L2),
     //     () -> elevator.stop(),
@@ -302,7 +306,10 @@ public class RobotContainer {
     // Score L3
     jimmy
         .button(13)
-        .whileTrue(UtilCommands.runToSetpoint(elevator, coral, Constants.Elevator.L3));
+        .whileTrue(UtilCommands.runToSetpoint(elevator, coral, Constants.Elevator.L3)
+        .alongWith(
+            mled.runPattern(
+                LEDPattern.progressMaskLayer(() -> elevator.getPosition() / Constants.Elevator.L3))));
     // Commands.runEnd(
     //     () -> elevator.setPosition(Constants.Elevator.L3),
     //     () -> elevator.stop(),
