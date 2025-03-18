@@ -335,8 +335,7 @@ public class RobotContainer {
         .button(2)
         .whileTrue(Commands.runEnd(() -> algae.reverseAlgae(0.5), () -> algae.stop(), algae));
 
-    // // Go to closest reef position
-
+    // Go to closest reef position
     // controller.button(11).whileTrue(drive.goToReefPos());
     // Auto intake Coral
     jimmy
