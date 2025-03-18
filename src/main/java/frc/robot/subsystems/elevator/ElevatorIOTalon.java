@@ -52,10 +52,12 @@ public class ElevatorIOTalon implements ElevatorIO {
 
   public void goUp() {
     elevatorMotorLeft.set(0.2);
+    elevatorMotorRight.set(-0.2);
   }
 
   public void goDown() {
     elevatorMotorLeft.set(-0.2);
+    elevatorMotorRight.set(0.2);
   }
 
   public void setTargetPosition(double mSetpoint) {
@@ -68,6 +70,7 @@ public class ElevatorIOTalon implements ElevatorIO {
 
   public void stop() {
     elevatorMotorLeft.stopMotor();
+    elevatorMotorRight.stopMotor();
   }
 
   public double getPosition() {
