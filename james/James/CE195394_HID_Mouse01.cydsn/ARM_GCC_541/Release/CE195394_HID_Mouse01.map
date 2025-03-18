@@ -1303,39 +1303,40 @@ END GROUP
  *(.shbss)
  *(.bss .bss.* .gnu.linkonce.b.*)
  .bss           0x1fff8140       0x1c c:/program files (x86)/cypress/psoc creator/4.2/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/crtbegin.o
- .bss           0x1fff815c        0x5 .\ARM_GCC_541\Release\main.o
- .bss           0x1fff8161        0x1 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1.o)
-                0x1fff8161                USBFS_1_initVar
- .bss           0x1fff8162        0x2 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_std.o)
+ .bss           0x1fff815c        0x6 .\ARM_GCC_541\Release\main.o
+ .bss           0x1fff8162        0x1 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1.o)
+                0x1fff8162                USBFS_1_initVar
+ .bss           0x1fff8163        0x2 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_std.o)
  *(COMMON)
- COMMON         0x1fff8164       0x91 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_drv.o)
-                0x1fff8164                USBFS_1_lastPacketSize
-                0x1fff8166                USBFS_1_transferByteCount
-                0x1fff8168                USBFS_1_interfaceSetting
-                0x1fff816c                USBFS_1_interfaceClass
-                0x1fff8170                USBFS_1_device
-                0x1fff8171                USBFS_1_deviceAddress
-                0x1fff8172                USBFS_1_ep0Count
-                0x1fff8173                USBFS_1_ep0Mode
-                0x1fff8174                USBFS_1_currentTD
-                0x1fff8180                USBFS_1_configuration
-                0x1fff8181                USBFS_1_interfaceSettingLast
-                0x1fff8182                USBFS_1_interfaceNumber
-                0x1fff8183                USBFS_1_configurationChanged
-                0x1fff8184                USBFS_1_transferState
-                0x1fff8186                USBFS_1_EP
-                0x1fff81f2                USBFS_1_ep0Toggle
-                0x1fff81f3                USBFS_1_interfaceStatus
-                0x1fff81f4                USBFS_1_deviceStatus
- COMMON         0x1fff81f5        0x3 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_hid.o)
-                0x1fff81f5                USBFS_1_hidIdleTimer
-                0x1fff81f6                USBFS_1_hidIdleRate
-                0x1fff81f7                USBFS_1_hidProtocol
- COMMON         0x1fff81f8        0xa .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_descr.o)
-                0x1fff81f8                USBFS_1_DEVICE0_CONFIGURATION0_INTERFACE0_ALTERNATE0_HID_IN_RPT_SCB
-                0x1fff81fc                USBFS_1_DEVICE0_CONFIGURATION0_INTERFACE0_ALTERNATE0_HID_IN_BUF
+ *fill*         0x1fff8165        0x3 
+ COMMON         0x1fff8168       0x91 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_drv.o)
+                0x1fff8168                USBFS_1_lastPacketSize
+                0x1fff816a                USBFS_1_transferByteCount
+                0x1fff816c                USBFS_1_interfaceSetting
+                0x1fff8170                USBFS_1_interfaceClass
+                0x1fff8174                USBFS_1_device
+                0x1fff8175                USBFS_1_deviceAddress
+                0x1fff8176                USBFS_1_ep0Count
+                0x1fff8177                USBFS_1_ep0Mode
+                0x1fff8178                USBFS_1_currentTD
+                0x1fff8184                USBFS_1_configuration
+                0x1fff8185                USBFS_1_interfaceSettingLast
+                0x1fff8186                USBFS_1_interfaceNumber
+                0x1fff8187                USBFS_1_configurationChanged
+                0x1fff8188                USBFS_1_transferState
+                0x1fff818a                USBFS_1_EP
+                0x1fff81f6                USBFS_1_ep0Toggle
+                0x1fff81f7                USBFS_1_interfaceStatus
+                0x1fff81f8                USBFS_1_deviceStatus
+ COMMON         0x1fff81f9        0x3 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_hid.o)
+                0x1fff81f9                USBFS_1_hidIdleTimer
+                0x1fff81fa                USBFS_1_hidIdleRate
+                0x1fff81fb                USBFS_1_hidProtocol
+ COMMON         0x1fff81fc        0xa .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_descr.o)
+                0x1fff81fc                USBFS_1_DEVICE0_CONFIGURATION0_INTERFACE0_ALTERNATE0_HID_IN_RPT_SCB
+                0x1fff8200                USBFS_1_DEVICE0_CONFIGURATION0_INTERFACE0_ALTERNATE0_HID_IN_BUF
                 0x1fff8208                . = ALIGN (0x8)
- *fill*         0x1fff8202        0x6 
+ *fill*         0x1fff8206        0x2 
  *(.ram.b)
                 0x1fff8208                _end = .
                 0x1fff8208                __end = .

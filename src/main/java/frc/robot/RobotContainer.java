@@ -74,7 +74,7 @@ public class RobotContainer {
   // Controller
   private final CommandPS5Controller controller = new CommandPS5Controller(0);
   private final CommandGenericHID jimmy = new CommandGenericHID(1);
-  private final CommandGenericHID james = new CommandGenericHID(2);
+  //   private final CommandGenericHID james = new CommandGenericHID(2);
 
   // Dashboard inputs
   private final LoggedDashboardChooser<Command> autoChooser;
@@ -197,9 +197,6 @@ public class RobotContainer {
             () -> -controller.getLeftX(),
             () -> -controller.getRightX()));
 
-    // elevator.setDefaultCommand(
-    //     new InstantCommand(() -> elevator.setPosition(Constants.Elevator.intake), elevator));
-
     // algae.setDefaultCommand(new InstantCommand(() -> algae.setPosition(36.6), algae));
     // // // Lock to 0° when triangle button is held
 
@@ -236,14 +233,23 @@ public class RobotContainer {
     controller
         .povDown()
         .whileTrue(Commands.runEnd(() -> elevator.goDown(), () -> elevator.stop(), elevator));
+
+    jimmy
+        .button(14)
+        .whileTrue(
+            Commands.runOnce(() -> elevator.setPosition(Constants.Elevator.intake), elevator));
     // Score L4
     jimmy
         .button(16)
         .whileTrue(
-            Commands.runEnd(
-                () -> elevator.setPosition(Constants.Elevator.L4),
-                () -> elevator.stop(),
-                elevator));
+            Commands.runOnce(() -> elevator.setPosition(Constants.Elevator.L4), elevator)
+                // Commands.runEnd(
+                //         () -> elevator.setPosition(Constants.Elevator.L4),
+                //         () -> elevator.stop(),
+                //         elevator)
+                .alongWith(
+                    mled.runPattern(
+                        LEDPattern.progressMaskLayer(() -> elevator.getPosition() / 76.9))));
     // Manually pivot algae down
     controller
         .L1()
@@ -287,20 +293,20 @@ public class RobotContainer {
     // Score L2
     jimmy
         .button(22)
-        .whileTrue(
-            Commands.runEnd(
-                () -> elevator.setPosition(Constants.Elevator.L2),
-                () -> elevator.stop(),
-                elevator));
+        .whileTrue(Commands.runOnce(() -> elevator.setPosition(Constants.Elevator.L2), elevator));
+    // Commands.runEnd(
+    //     () -> elevator.setPosition(Constants.Elevator.L2),
+    //     () -> elevator.stop(),
+    //     elevator));
 
     // Score L3
     jimmy
         .button(13)
-        .whileTrue(
-            Commands.runEnd(
-                () -> elevator.setPosition(Constants.Elevator.L3),
-                () -> elevator.stop(),
-                elevator));
+        .whileTrue(Commands.runOnce(() -> elevator.setPosition(Constants.Elevator.L3), elevator));
+    // Commands.runEnd(
+    //     () -> elevator.setPosition(Constants.Elevator.L3),
+    //     () -> elevator.stop(),
+    //     elevator));
 
     // Score processor
     jimmy
@@ -345,161 +351,162 @@ public class RobotContainer {
                 .alongWith(
                     mled.runPattern(LEDPattern.solid(Color.kGreenYellow).blink(Seconds.of(0.45)))));
 
-    james
-        .button(0)
-        .whileTrue(
-            drive
-                .goToPosAlliance(Constants.Poses.AB)
-                .andThen(Commands.run(() -> getPath("AutoBuilder AB - Reef A.path"))));
-    james
-        .button(1)
-        .whileTrue(
-            drive
-                .goToPosAlliance(Constants.Poses.AB)
-                .andThen(Commands.run(() -> getPath("AutoBuilder AB - Reef B.path"))));
-    james
-        .button(2)
-        .whileTrue(
-            drive
-                .goToPosAlliance(Constants.Poses.CD)
-                .andThen(Commands.run(() -> getPath("AutoBuilder CD - Reef C.path"))));
-    james
-        .button(3)
-        .whileTrue(
-            drive
-                .goToPosAlliance(Constants.Poses.CD)
-                .andThen(Commands.run(() -> getPath("AutoBuilder CD - Reef D.path"))));
-    james
-        .button(4)
-        .whileTrue(
-            drive
-                .goToPosAlliance(Constants.Poses.EF)
-                .andThen(Commands.run(() -> getPath("AutoBuilder EF - Reef E.path"))));
-    james
-        .button(5)
-        .whileTrue(
-            drive
-                .goToPosAlliance(Constants.Poses.EF)
-                .andThen(Commands.run(() -> getPath("AutoBuilder EF - Reef F.path"))));
-    james
-        .button(6)
-        .whileTrue(
-            drive
-                .goToPosAlliance(Constants.Poses.GH)
-                .andThen(Commands.run(() -> getPath("AutoBuilder GH - Reef G.path"))));
-    james
-        .button(7)
-        .whileTrue(
-            drive
-                .goToPosAlliance(Constants.Poses.GH)
-                .andThen(Commands.run(() -> getPath("AutoBuilder GH - Reef H.path"))));
-    james
-        .button(8)
-        .whileTrue(
-            drive
-                .goToPosAlliance(Constants.Poses.IJ)
-                .andThen(Commands.run(() -> getPath("AutoBuilder IJ - Reef I.path"))));
-    james
-        .button(9)
-        .whileTrue(
-            drive
-                .goToPosAlliance(Constants.Poses.IJ)
-                .andThen(Commands.run(() -> getPath("AutoBuilder IJ - Reef J.path"))));
-    james
-        .button(10)
-        .whileTrue(
-            drive
-                .goToPosAlliance(Constants.Poses.KL)
-                .andThen(Commands.run(() -> getPath("AutoBuilder KL- Reef K.path"))));
-    james
-        .button(11)
-        .whileTrue(
-            drive
-                .goToPosAlliance(Constants.Poses.KL)
-                .andThen(Commands.run(() -> getPath("AutoBuilder KL- Reef L.path"))));
+    // james
+    //     .button(0)
+    //     .whileTrue(
+    //         drive
+    //             .goToPosAlliance(Constants.Poses.AB)
+    //             .andThen(Commands.run(() -> getPath("AutoBuilder AB - Reef A.path"))));
+    // james
+    //     .button(1)
+    //     .whileTrue(
+    //         drive
+    //             .goToPosAlliance(Constants.Poses.AB)
+    //             .andThen(Commands.run(() -> getPath("AutoBuilder AB - Reef B.path"))));
+    // james
+    //     .button(2)
+    //     .whileTrue(
+    //         drive
+    //             .goToPosAlliance(Constants.Poses.CD)
+    //             .andThen(Commands.run(() -> getPath("AutoBuilder CD - Reef C.path"))));
+    // james
+    //     .button(3)
+    //     .whileTrue(
+    //         drive
+    //             .goToPosAlliance(Constants.Poses.CD)
+    //             .andThen(Commands.run(() -> getPath("AutoBuilder CD - Reef D.path"))));
+    // james
+    //     .button(4)
+    //     .whileTrue(
+    //         drive
+    //             .goToPosAlliance(Constants.Poses.EF)
+    //             .andThen(Commands.run(() -> getPath("AutoBuilder EF - Reef E.path"))));
+    // james
+    //     .button(5)
+    //     .whileTrue(
+    //         drive
+    //             .goToPosAlliance(Constants.Poses.EF)
+    //             .andThen(Commands.run(() -> getPath("AutoBuilder EF - Reef F.path"))));
+    // james
+    //     .button(6)
+    //     .whileTrue(
+    //         drive
+    //             .goToPosAlliance(Constants.Poses.GH)
+    //             .andThen(Commands.run(() -> getPath("AutoBuilder GH - Reef G.path"))));
+    // james
+    //     .button(7)
+    //     .whileTrue(
+    //         drive
+    //             .goToPosAlliance(Constants.Poses.GH)
+    //             .andThen(Commands.run(() -> getPath("AutoBuilder GH - Reef H.path"))));
+    // james
+    //     .button(8)
+    //     .whileTrue(
+    //         drive
+    //             .goToPosAlliance(Constants.Poses.IJ)
+    //             .andThen(Commands.run(() -> getPath("AutoBuilder IJ - Reef I.path"))));
+    // james
+    //     .button(9)
+    //     .whileTrue(
+    //         drive
+    //             .goToPosAlliance(Constants.Poses.IJ)
+    //             .andThen(Commands.run(() -> getPath("AutoBuilder IJ - Reef J.path"))));
+    // james
+    //     .button(10)
+    //     .whileTrue(
+    //         drive
+    //             .goToPosAlliance(Constants.Poses.KL)
+    //             .andThen(Commands.run(() -> getPath("AutoBuilder KL- Reef K.path"))));
+    // james
+    //     .button(11)
+    //     .whileTrue(
+    //         drive
+    //             .goToPosAlliance(Constants.Poses.KL)
+    //             .andThen(Commands.run(() -> getPath("AutoBuilder KL- Reef L.path"))));
 
-    james.button(12).whileTrue(drive.goToPosAlliance(Constants.Poses.LCS));
-    james.button(13).whileTrue(drive.goToPosAlliance(Constants.Poses.RCS));
-    james.button(14).whileTrue(drive.goToPosAlliance(Constants.Poses.processor));
+    // james.button(12).whileTrue(drive.goToPosAlliance(Constants.Poses.LCS));
+    // james.button(13).whileTrue(drive.goToPosAlliance(Constants.Poses.RCS));
+    // james.button(14).whileTrue(drive.goToPosAlliance(Constants.Poses.processor));
 
-    james
-        .button(15)
-        .whileTrue(Commands.runEnd(() -> algae.runAlgae(0.5), () -> algae.stop(), algae));
+    // james
+    //     .button(15)
+    //     .whileTrue(Commands.runEnd(() -> algae.runAlgae(0.5), () -> algae.stop(), algae));
 
-    james
-        .button(16)
-        .whileTrue(Commands.runEnd(() -> algae.reverseAlgae(0.5), () -> algae.stop(), algae));
+    // james
+    //     .button(16)
+    //     .whileTrue(Commands.runEnd(() -> algae.reverseAlgae(0.5), () -> algae.stop(), algae));
 
-    james
-        .button(17)
-        .whileTrue(Commands.runEnd(() -> algae.setPivotSpeed(0.3), () -> algae.stopPivot(), algae));
+    // james
+    //     .button(17)
+    //     .whileTrue(Commands.runEnd(() -> algae.setPivotSpeed(0.3), () -> algae.stopPivot(),
+    // algae));
 
-    james
-        .button(18)
-        .whileTrue(
-            Commands.runEnd(() -> algae.setPivotSpeed(-0.3), () -> algae.stopPivot(), algae));
+    // james
+    //     .button(18)
+    //     .whileTrue(
+    //         Commands.runEnd(() -> algae.setPivotSpeed(-0.3), () -> algae.stopPivot(), algae));
 
-    james
-        .button(19)
-        .whileTrue(Commands.runEnd(() -> coral.setSpeed(-0.15), () -> coral.setSpeed(0), coral));
+    // james
+    //     .button(19)
+    //     .whileTrue(Commands.runEnd(() -> coral.setSpeed(-0.15), () -> coral.setSpeed(0), coral));
 
-    james
-        .button(20)
-        .whileTrue(Commands.runEnd(() -> coral.setSpeed(0.15), () -> coral.setSpeed(0), coral));
+    // james
+    //     .button(20)
+    //     .whileTrue(Commands.runEnd(() -> coral.setSpeed(0.15), () -> coral.setSpeed(0), coral));
 
-    james.button(21).whileTrue(UtilCommands.intakeCoral(coral));
+    // james.button(21).whileTrue(UtilCommands.intakeCoral(coral));
 
-    james
-        .button(22)
-        .whileTrue(
-            Commands.runEnd(
-                () -> elevator.setPosition(Constants.Elevator.L1),
-                () -> elevator.stop(),
-                elevator));
+    // james
+    //     .button(22)
+    //     .whileTrue(
+    //         Commands.runEnd(
+    //             () -> elevator.setPosition(Constants.Elevator.L1),
+    //             () -> elevator.stop(),
+    //             elevator));
 
-    james
-        .button(23)
-        .whileTrue(
-            Commands.runEnd(
-                () -> elevator.setPosition(Constants.Elevator.processor),
-                () -> elevator.stop(),
-                elevator));
-    james
-        .button(24)
-        .whileTrue(
-            Commands.runEnd(
-                () -> elevator.setPosition(Constants.Elevator.L2),
-                () -> elevator.stop(),
-                elevator));
+    // james
+    //     .button(23)
+    //     .whileTrue(
+    //         Commands.runEnd(
+    //             () -> elevator.setPosition(Constants.Elevator.processor),
+    //             () -> elevator.stop(),
+    //             elevator));
+    // james
+    //     .button(24)
+    //     .whileTrue(
+    //         Commands.runEnd(
+    //             () -> elevator.setPosition(Constants.Elevator.L2),
+    //             () -> elevator.stop(),
+    //             elevator));
 
-    james
-        .button(25)
-        .whileTrue(
-            Commands.runEnd(
-                () -> elevator.setPosition(Constants.Elevator.algae1),
-                () -> elevator.stop(),
-                elevator));
-    james
-        .button(26)
-        .whileTrue(
-            Commands.runEnd(
-                () -> elevator.setPosition(Constants.Elevator.L3),
-                () -> elevator.stop(),
-                elevator));
-    james
-        .button(27)
-        .whileTrue(
-            Commands.runEnd(
-                () -> elevator.setPosition(Constants.Elevator.algae2),
-                () -> elevator.stop(),
-                elevator));
-    james
-        .button(27)
-        .whileTrue(
-            Commands.runEnd(
-                () -> elevator.setPosition(Constants.Elevator.L4),
-                () -> elevator.stop(),
-                elevator));
+    // james
+    //     .button(25)
+    //     .whileTrue(
+    //         Commands.runEnd(
+    //             () -> elevator.setPosition(Constants.Elevator.algae1),
+    //             () -> elevator.stop(),
+    //             elevator));
+    // james
+    //     .button(26)
+    //     .whileTrue(
+    //         Commands.runEnd(
+    //             () -> elevator.setPosition(Constants.Elevator.L3),
+    //             () -> elevator.stop(),
+    //             elevator));
+    // james
+    //     .button(27)
+    //     .whileTrue(
+    //         Commands.runEnd(
+    //             () -> elevator.setPosition(Constants.Elevator.algae2),
+    //             () -> elevator.stop(),
+    //             elevator));
+    // james
+    //     .button(27)
+    //     .whileTrue(
+    //         Commands.runEnd(
+    //             () -> elevator.setPosition(Constants.Elevator.L4),
+    //             () -> elevator.stop(),
+    //             elevator));
   }
 
   /**

@@ -1,4 +1,4 @@
-ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccSIcTMj.s 			page 1
+ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccIbpdWs.s 			page 1
 
 
    1              		.syntax unified
@@ -58,7 +58,7 @@ ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccSIcTMj.s 			page 1
   28:main.c        **** * written permission of Cypress.
   29:main.c        **** *
   30:main.c        **** * Disclaimer: THIS SOFTWARE IS PROVIDED AS-IS, WITH NO WARRANTY OF ANY KIND, 
-ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccSIcTMj.s 			page 2
+ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccIbpdWs.s 			page 2
 
 
   31:main.c        **** * EXPRESS OR IMPLIED, INCLUDING, BUT NOT LIMITED TO, NONINFRINGEMENT, IMPLIED 
@@ -77,7 +77,7 @@ ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccSIcTMj.s 			page 1
   44:main.c        **** 
   45:main.c        **** #include <project.h>
   46:main.c        **** 
-  47:main.c        **** static int8 Mouse_Data[5] = {0,0,0,0}; /* [0] = buttons 1-8, [1] = buttoms 9-16, [2] buttons 17-24,
+  47:main.c        **** static int8 Mouse_Data[6] = {0,0,0,0,0,0}; /* [2] = buttons 1-8, [3] = buttoms 9-16, [4] buttons 17
   48:main.c        **** 
   49:main.c        **** 
   50:main.c        **** /*******************************************************************************
@@ -118,7 +118,7 @@ ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccSIcTMj.s 			page 1
   41              	@ 0 "" 2
   72:main.c        **** 	USBFS_1_Start(0, USBFS_1_DWR_VDDD_OPERATION);   /* Start USBFS Operation/device 0 and with 5V oper
   42              		.loc 1 72 0
-ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccSIcTMj.s 			page 3
+ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccIbpdWs.s 			page 3
 
 
   43              		.thumb
@@ -175,10 +175,10 @@ ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccSIcTMj.s 			page 1
   82 003a FFF7FEFF 		bl	Pin_1_Read
   83              	.LVL6:
   84 003e A04C     		ldr	r4, .L106
-  85 0040 2B78     		ldrb	r3, [r5]	@ zero_extendqisi2
+  85 0040 AB78     		ldrb	r3, [r5, #2]	@ zero_extendqisi2
   86 0042 10B9     		cbnz	r0, .L5
-  83:main.c        ****             Mouse_Data[0] |= 0x01;
-ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccSIcTMj.s 			page 4
+  83:main.c        ****             Mouse_Data[2] |= 0x01;
+ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccIbpdWs.s 			page 4
 
 
   87              		.loc 1 83 0
@@ -186,20 +186,20 @@ ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccSIcTMj.s 			page 1
   89 0048 01E0     		b	.L74
   90              	.L5:
   84:main.c        ****          }else{
-  85:main.c        ****             Mouse_Data[0] &= ~0x01;
+  85:main.c        ****             Mouse_Data[2] &= ~0x01;
   91              		.loc 1 85 0
   92 004a 23F00103 		bic	r3, r3, #1
   93              	.L74:
-  94 004e 2B70     		strb	r3, [r5]
+  94 004e AB70     		strb	r3, [r5, #2]
   86:main.c        ****         }
   87:main.c        ****         if(Pin_2_Read() ==0) {
   95              		.loc 1 87 0
   96 0050 FFF7FEFF 		bl	Pin_2_Read
   97              	.LVL7:
-  88:main.c        ****             Mouse_Data[0] |= 0x02;
+  88:main.c        ****             Mouse_Data[2] |= 0x02;
   98              		.loc 1 88 0
-  99 0054 2378     		ldrb	r3, [r4]	@ zero_extendqisi2
-  87:main.c        ****             Mouse_Data[0] |= 0x02;
+  99 0054 A378     		ldrb	r3, [r4, #2]	@ zero_extendqisi2
+  87:main.c        ****             Mouse_Data[2] |= 0x02;
  100              		.loc 1 87 0
  101 0056 10B9     		cbnz	r0, .L7
  102              		.loc 1 88 0
@@ -207,20 +207,20 @@ ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccSIcTMj.s 			page 1
  104 005c 01E0     		b	.L75
  105              	.L7:
   89:main.c        ****         }else{
-  90:main.c        ****             Mouse_Data[0] &= ~0x02;
+  90:main.c        ****             Mouse_Data[2] &= ~0x02;
  106              		.loc 1 90 0
  107 005e 23F00203 		bic	r3, r3, #2
  108              	.L75:
- 109 0062 2370     		strb	r3, [r4]
+ 109 0062 A370     		strb	r3, [r4, #2]
   91:main.c        ****         }
   92:main.c        ****         if(Pin_3_Read() ==0) {
  110              		.loc 1 92 0
  111 0064 FFF7FEFF 		bl	Pin_3_Read
  112              	.LVL8:
-  93:main.c        ****             Mouse_Data[0] |= 0x04;
+  93:main.c        ****             Mouse_Data[2] |= 0x04;
  113              		.loc 1 93 0
- 114 0068 2378     		ldrb	r3, [r4]	@ zero_extendqisi2
-  92:main.c        ****             Mouse_Data[0] |= 0x04;
+ 114 0068 A378     		ldrb	r3, [r4, #2]	@ zero_extendqisi2
+  92:main.c        ****             Mouse_Data[2] |= 0x04;
  115              		.loc 1 92 0
  116 006a 10B9     		cbnz	r0, .L9
  117              		.loc 1 93 0
@@ -228,24 +228,24 @@ ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccSIcTMj.s 			page 1
  119 0070 01E0     		b	.L76
  120              	.L9:
   94:main.c        ****         }else{
-  95:main.c        ****             Mouse_Data[0] &= ~0x04;
+  95:main.c        ****             Mouse_Data[2] &= ~0x04;
  121              		.loc 1 95 0
  122 0072 23F00403 		bic	r3, r3, #4
  123              	.L76:
- 124 0076 2370     		strb	r3, [r4]
+ 124 0076 A370     		strb	r3, [r4, #2]
   96:main.c        ****         }
   97:main.c        ****         
   98:main.c        ****         if(Pin_4_Read() ==0) {
  125              		.loc 1 98 0
  126 0078 FFF7FEFF 		bl	Pin_4_Read
-ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccSIcTMj.s 			page 5
+ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccIbpdWs.s 			page 5
 
 
  127              	.LVL9:
-  99:main.c        ****             Mouse_Data[0] |= 0x08;
+  99:main.c        ****             Mouse_Data[2] |= 0x08;
  128              		.loc 1 99 0
- 129 007c 2378     		ldrb	r3, [r4]	@ zero_extendqisi2
-  98:main.c        ****             Mouse_Data[0] |= 0x08;
+ 129 007c A378     		ldrb	r3, [r4, #2]	@ zero_extendqisi2
+  98:main.c        ****             Mouse_Data[2] |= 0x08;
  130              		.loc 1 98 0
  131 007e 10B9     		cbnz	r0, .L11
  132              		.loc 1 99 0
@@ -253,21 +253,21 @@ ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccSIcTMj.s 			page 1
  134 0084 01E0     		b	.L77
  135              	.L11:
  100:main.c        ****         }else{
- 101:main.c        ****             Mouse_Data[0] &= ~0x08;
+ 101:main.c        ****             Mouse_Data[2] &= ~0x08;
  136              		.loc 1 101 0
  137 0086 23F00803 		bic	r3, r3, #8
  138              	.L77:
- 139 008a 2370     		strb	r3, [r4]
+ 139 008a A370     		strb	r3, [r4, #2]
  102:main.c        ****         }
  103:main.c        ****         
  104:main.c        ****         if(Pin_5_Read() ==0) {
  140              		.loc 1 104 0
  141 008c FFF7FEFF 		bl	Pin_5_Read
  142              	.LVL10:
- 105:main.c        ****             Mouse_Data[0] |= 0x10;
+ 105:main.c        ****             Mouse_Data[2] |= 0x10;
  143              		.loc 1 105 0
- 144 0090 2378     		ldrb	r3, [r4]	@ zero_extendqisi2
- 104:main.c        ****             Mouse_Data[0] |= 0x10;
+ 144 0090 A378     		ldrb	r3, [r4, #2]	@ zero_extendqisi2
+ 104:main.c        ****             Mouse_Data[2] |= 0x10;
  145              		.loc 1 104 0
  146 0092 10B9     		cbnz	r0, .L13
  147              		.loc 1 105 0
@@ -275,20 +275,20 @@ ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccSIcTMj.s 			page 1
  149 0098 01E0     		b	.L78
  150              	.L13:
  106:main.c        ****         }else{
- 107:main.c        ****             Mouse_Data[0] &= ~0x10;
+ 107:main.c        ****             Mouse_Data[2] &= ~0x10;
  151              		.loc 1 107 0
  152 009a 23F01003 		bic	r3, r3, #16
  153              	.L78:
- 154 009e 2370     		strb	r3, [r4]
+ 154 009e A370     		strb	r3, [r4, #2]
  108:main.c        ****         }
  109:main.c        ****         if(Pin_6_Read() ==0) {
  155              		.loc 1 109 0
  156 00a0 FFF7FEFF 		bl	Pin_6_Read
  157              	.LVL11:
- 110:main.c        ****             Mouse_Data[0] |= 0x20;
+ 110:main.c        ****             Mouse_Data[2] |= 0x20;
  158              		.loc 1 110 0
- 159 00a4 2378     		ldrb	r3, [r4]	@ zero_extendqisi2
- 109:main.c        ****             Mouse_Data[0] |= 0x20;
+ 159 00a4 A378     		ldrb	r3, [r4, #2]	@ zero_extendqisi2
+ 109:main.c        ****             Mouse_Data[2] |= 0x20;
  160              		.loc 1 109 0
  161 00a6 10B9     		cbnz	r0, .L15
  162              		.loc 1 110 0
@@ -296,23 +296,23 @@ ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccSIcTMj.s 			page 1
  164 00ac 01E0     		b	.L79
  165              	.L15:
  111:main.c        ****         }else{
- 112:main.c        ****             Mouse_Data[0] &= ~0x20;
+ 112:main.c        ****             Mouse_Data[2] &= ~0x20;
  166              		.loc 1 112 0
-ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccSIcTMj.s 			page 6
+ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccIbpdWs.s 			page 6
 
 
  167 00ae 23F02003 		bic	r3, r3, #32
  168              	.L79:
- 169 00b2 2370     		strb	r3, [r4]
+ 169 00b2 A370     		strb	r3, [r4, #2]
  113:main.c        ****         }
  114:main.c        ****         if(Pin_7_Read() ==0) {
  170              		.loc 1 114 0
  171 00b4 FFF7FEFF 		bl	Pin_7_Read
  172              	.LVL12:
- 115:main.c        ****             Mouse_Data[0] |= 0x40;
+ 115:main.c        ****             Mouse_Data[2] |= 0x40;
  173              		.loc 1 115 0
- 174 00b8 2378     		ldrb	r3, [r4]	@ zero_extendqisi2
- 114:main.c        ****             Mouse_Data[0] |= 0x40;
+ 174 00b8 A378     		ldrb	r3, [r4, #2]	@ zero_extendqisi2
+ 114:main.c        ****             Mouse_Data[2] |= 0x40;
  175              		.loc 1 114 0
  176 00ba 10B9     		cbnz	r0, .L17
  177              		.loc 1 115 0
@@ -320,20 +320,20 @@ ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccSIcTMj.s 			page 1
  179 00c0 01E0     		b	.L80
  180              	.L17:
  116:main.c        ****         }else{
- 117:main.c        ****             Mouse_Data[0] &= ~0x40;
+ 117:main.c        ****             Mouse_Data[2] &= ~0x40;
  181              		.loc 1 117 0
  182 00c2 23F04003 		bic	r3, r3, #64
  183              	.L80:
- 184 00c6 2370     		strb	r3, [r4]
+ 184 00c6 A370     		strb	r3, [r4, #2]
  118:main.c        ****         }
  119:main.c        ****         if(Pin_8_Read() ==0) {
  185              		.loc 1 119 0
  186 00c8 FFF7FEFF 		bl	Pin_8_Read
  187              	.LVL13:
- 120:main.c        ****             Mouse_Data[0] |= 0x80;
+ 120:main.c        ****             Mouse_Data[2] |= 0x80;
  188              		.loc 1 120 0
- 189 00cc 2378     		ldrb	r3, [r4]	@ zero_extendqisi2
- 119:main.c        ****             Mouse_Data[0] |= 0x80;
+ 189 00cc A378     		ldrb	r3, [r4, #2]	@ zero_extendqisi2
+ 119:main.c        ****             Mouse_Data[2] |= 0x80;
  190              		.loc 1 119 0
  191 00ce 10B9     		cbnz	r0, .L19
  192              		.loc 1 120 0
@@ -341,44 +341,44 @@ ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccSIcTMj.s 			page 1
  194 00d4 01E0     		b	.L81
  195              	.L19:
  121:main.c        ****         }else{
- 122:main.c        ****             Mouse_Data[0] &= ~0x80;
+ 122:main.c        ****             Mouse_Data[2] &= ~0x80;
  196              		.loc 1 122 0
  197 00d6 03F07F03 		and	r3, r3, #127
  198              	.L81:
- 199 00da 2370     		strb	r3, [r4]
+ 199 00da A370     		strb	r3, [r4, #2]
  123:main.c        ****         }
  124:main.c        ****         if(Pin_9_Read() ==0) {
  200              		.loc 1 124 0
  201 00dc FFF7FEFF 		bl	Pin_9_Read
  202              	.LVL14:
- 125:main.c        ****             Mouse_Data[1] |= 0x01;
+ 125:main.c        ****             Mouse_Data[3] |= 0x01;
  203              		.loc 1 125 0
- 204 00e0 6378     		ldrb	r3, [r4, #1]	@ zero_extendqisi2
- 124:main.c        ****             Mouse_Data[1] |= 0x01;
+ 204 00e0 E378     		ldrb	r3, [r4, #3]	@ zero_extendqisi2
+ 124:main.c        ****             Mouse_Data[3] |= 0x01;
  205              		.loc 1 124 0
  206 00e2 10B9     		cbnz	r0, .L21
  207              		.loc 1 125 0
-ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccSIcTMj.s 			page 7
+ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccIbpdWs.s 			page 7
 
 
  208 00e4 43F00103 		orr	r3, r3, #1
  209 00e8 01E0     		b	.L82
  210              	.L21:
  126:main.c        ****         }else{
- 127:main.c        ****             Mouse_Data[1] &= ~0x01;
+ 127:main.c        ****             Mouse_Data[3] &= ~0x01;
  211              		.loc 1 127 0
  212 00ea 23F00103 		bic	r3, r3, #1
  213              	.L82:
- 214 00ee 6370     		strb	r3, [r4, #1]
+ 214 00ee E370     		strb	r3, [r4, #3]
  128:main.c        ****         }
  129:main.c        ****         if(Pin_10_Read() ==0) {
  215              		.loc 1 129 0
  216 00f0 FFF7FEFF 		bl	Pin_10_Read
  217              	.LVL15:
- 130:main.c        ****             Mouse_Data[1] |= 0x02;
+ 130:main.c        ****             Mouse_Data[3] |= 0x02;
  218              		.loc 1 130 0
- 219 00f4 6378     		ldrb	r3, [r4, #1]	@ zero_extendqisi2
- 129:main.c        ****             Mouse_Data[1] |= 0x02;
+ 219 00f4 E378     		ldrb	r3, [r4, #3]	@ zero_extendqisi2
+ 129:main.c        ****             Mouse_Data[3] |= 0x02;
  220              		.loc 1 129 0
  221 00f6 10B9     		cbnz	r0, .L23
  222              		.loc 1 130 0
@@ -386,20 +386,20 @@ ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccSIcTMj.s 			page 1
  224 00fc 01E0     		b	.L83
  225              	.L23:
  131:main.c        ****         }else{
- 132:main.c        ****             Mouse_Data[1] &= ~0x02;
+ 132:main.c        ****             Mouse_Data[3] &= ~0x02;
  226              		.loc 1 132 0
  227 00fe 23F00203 		bic	r3, r3, #2
  228              	.L83:
- 229 0102 6370     		strb	r3, [r4, #1]
+ 229 0102 E370     		strb	r3, [r4, #3]
  133:main.c        ****         }
  134:main.c        ****         if(Pin_11_Read() ==0) {
  230              		.loc 1 134 0
  231 0104 FFF7FEFF 		bl	Pin_11_Read
  232              	.LVL16:
- 135:main.c        ****             Mouse_Data[1] |= 0x04;
+ 135:main.c        ****             Mouse_Data[3] |= 0x04;
  233              		.loc 1 135 0
- 234 0108 6378     		ldrb	r3, [r4, #1]	@ zero_extendqisi2
- 134:main.c        ****             Mouse_Data[1] |= 0x04;
+ 234 0108 E378     		ldrb	r3, [r4, #3]	@ zero_extendqisi2
+ 134:main.c        ****             Mouse_Data[3] |= 0x04;
  235              		.loc 1 134 0
  236 010a 10B9     		cbnz	r0, .L25
  237              		.loc 1 135 0
@@ -407,23 +407,23 @@ ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccSIcTMj.s 			page 1
  239 0110 01E0     		b	.L84
  240              	.L25:
  136:main.c        ****         }else{
- 137:main.c        ****             Mouse_Data[1] &= ~0x04;
+ 137:main.c        ****             Mouse_Data[3] &= ~0x04;
  241              		.loc 1 137 0
  242 0112 23F00403 		bic	r3, r3, #4
  243              	.L84:
- 244 0116 6370     		strb	r3, [r4, #1]
+ 244 0116 E370     		strb	r3, [r4, #3]
  138:main.c        ****         }
  139:main.c        ****         if(Pin_12_Read() ==0) {
  245              		.loc 1 139 0
  246 0118 FFF7FEFF 		bl	Pin_12_Read
  247              	.LVL17:
- 140:main.c        ****             Mouse_Data[1] |= 0x08;
-ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccSIcTMj.s 			page 8
+ 140:main.c        ****             Mouse_Data[3] |= 0x08;
+ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccIbpdWs.s 			page 8
 
 
  248              		.loc 1 140 0
- 249 011c 6378     		ldrb	r3, [r4, #1]	@ zero_extendqisi2
- 139:main.c        ****             Mouse_Data[1] |= 0x08;
+ 249 011c E378     		ldrb	r3, [r4, #3]	@ zero_extendqisi2
+ 139:main.c        ****             Mouse_Data[3] |= 0x08;
  250              		.loc 1 139 0
  251 011e 10B9     		cbnz	r0, .L27
  252              		.loc 1 140 0
@@ -431,20 +431,20 @@ ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccSIcTMj.s 			page 1
  254 0124 01E0     		b	.L85
  255              	.L27:
  141:main.c        ****         }else{
- 142:main.c        ****             Mouse_Data[1] &= ~0x08;
+ 142:main.c        ****             Mouse_Data[3] &= ~0x08;
  256              		.loc 1 142 0
  257 0126 23F00803 		bic	r3, r3, #8
  258              	.L85:
- 259 012a 6370     		strb	r3, [r4, #1]
+ 259 012a E370     		strb	r3, [r4, #3]
  143:main.c        ****         }
  144:main.c        ****         if(Pin_13_Read() ==0) {
  260              		.loc 1 144 0
  261 012c FFF7FEFF 		bl	Pin_13_Read
  262              	.LVL18:
- 145:main.c        ****             Mouse_Data[1] |= 0x10;
+ 145:main.c        ****             Mouse_Data[3] |= 0x10;
  263              		.loc 1 145 0
- 264 0130 6378     		ldrb	r3, [r4, #1]	@ zero_extendqisi2
- 144:main.c        ****             Mouse_Data[1] |= 0x10;
+ 264 0130 E378     		ldrb	r3, [r4, #3]	@ zero_extendqisi2
+ 144:main.c        ****             Mouse_Data[3] |= 0x10;
  265              		.loc 1 144 0
  266 0132 10B9     		cbnz	r0, .L29
  267              		.loc 1 145 0
@@ -452,20 +452,20 @@ ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccSIcTMj.s 			page 1
  269 0138 01E0     		b	.L86
  270              	.L29:
  146:main.c        ****         }else{
- 147:main.c        ****             Mouse_Data[1] &= ~0x10;
+ 147:main.c        ****             Mouse_Data[3] &= ~0x10;
  271              		.loc 1 147 0
  272 013a 23F01003 		bic	r3, r3, #16
  273              	.L86:
- 274 013e 6370     		strb	r3, [r4, #1]
+ 274 013e E370     		strb	r3, [r4, #3]
  148:main.c        ****         }
  149:main.c        ****         if(Pin_14_Read() ==0) {
  275              		.loc 1 149 0
  276 0140 FFF7FEFF 		bl	Pin_14_Read
  277              	.LVL19:
- 150:main.c        ****             Mouse_Data[1] |= 0x20;
+ 150:main.c        ****             Mouse_Data[3] |= 0x20;
  278              		.loc 1 150 0
- 279 0144 6378     		ldrb	r3, [r4, #1]	@ zero_extendqisi2
- 149:main.c        ****             Mouse_Data[1] |= 0x20;
+ 279 0144 E378     		ldrb	r3, [r4, #3]	@ zero_extendqisi2
+ 149:main.c        ****             Mouse_Data[3] |= 0x20;
  280              		.loc 1 149 0
  281 0146 10B9     		cbnz	r0, .L31
  282              		.loc 1 150 0
@@ -473,12 +473,12 @@ ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccSIcTMj.s 			page 1
  284 014c 01E0     		b	.L87
  285              	.L31:
  151:main.c        ****         }else{
- 152:main.c        ****             Mouse_Data[1] &= ~0x20;
+ 152:main.c        ****             Mouse_Data[3] &= ~0x20;
  286              		.loc 1 152 0
  287 014e 23F02003 		bic	r3, r3, #32
  288              	.L87:
- 289 0152 6370     		strb	r3, [r4, #1]
-ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccSIcTMj.s 			page 9
+ 289 0152 E370     		strb	r3, [r4, #3]
+ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccIbpdWs.s 			page 9
 
 
  153:main.c        ****         }
@@ -486,10 +486,10 @@ ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccSIcTMj.s 			page 1
  290              		.loc 1 154 0
  291 0154 FFF7FEFF 		bl	Pin_15_Read
  292              	.LVL20:
- 155:main.c        ****             Mouse_Data[1] |= 0x40;
+ 155:main.c        ****             Mouse_Data[3] |= 0x40;
  293              		.loc 1 155 0
- 294 0158 6378     		ldrb	r3, [r4, #1]	@ zero_extendqisi2
- 154:main.c        ****             Mouse_Data[1] |= 0x40;
+ 294 0158 E378     		ldrb	r3, [r4, #3]	@ zero_extendqisi2
+ 154:main.c        ****             Mouse_Data[3] |= 0x40;
  295              		.loc 1 154 0
  296 015a 10B9     		cbnz	r0, .L33
  297              		.loc 1 155 0
@@ -497,20 +497,20 @@ ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccSIcTMj.s 			page 1
  299 0160 01E0     		b	.L88
  300              	.L33:
  156:main.c        ****         }else{
- 157:main.c        ****             Mouse_Data[1] &= ~0x40;
+ 157:main.c        ****             Mouse_Data[3] &= ~0x40;
  301              		.loc 1 157 0
  302 0162 23F04003 		bic	r3, r3, #64
  303              	.L88:
- 304 0166 6370     		strb	r3, [r4, #1]
+ 304 0166 E370     		strb	r3, [r4, #3]
  158:main.c        ****         }
  159:main.c        ****         if(Pin_16_Read() ==0) {
  305              		.loc 1 159 0
  306 0168 FFF7FEFF 		bl	Pin_16_Read
  307              	.LVL21:
- 160:main.c        ****             Mouse_Data[1] |= 0x80;
+ 160:main.c        ****             Mouse_Data[3] |= 0x80;
  308              		.loc 1 160 0
- 309 016c 6378     		ldrb	r3, [r4, #1]	@ zero_extendqisi2
- 159:main.c        ****             Mouse_Data[1] |= 0x80;
+ 309 016c E378     		ldrb	r3, [r4, #3]	@ zero_extendqisi2
+ 159:main.c        ****             Mouse_Data[3] |= 0x80;
  310              		.loc 1 159 0
  311 016e 10B9     		cbnz	r0, .L35
  312              		.loc 1 160 0
@@ -518,44 +518,44 @@ ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccSIcTMj.s 			page 1
  314 0174 01E0     		b	.L89
  315              	.L35:
  161:main.c        ****         }else{
- 162:main.c        ****             Mouse_Data[1] &= ~0x80;
+ 162:main.c        ****             Mouse_Data[3] &= ~0x80;
  316              		.loc 1 162 0
  317 0176 03F07F03 		and	r3, r3, #127
  318              	.L89:
- 319 017a 6370     		strb	r3, [r4, #1]
+ 319 017a E370     		strb	r3, [r4, #3]
  163:main.c        ****         }
  164:main.c        ****         if(Pin_17_Read() ==0) {
  320              		.loc 1 164 0
  321 017c FFF7FEFF 		bl	Pin_17_Read
  322              	.LVL22:
- 165:main.c        ****             Mouse_Data[2] |= 0x01;
+ 165:main.c        ****             Mouse_Data[4] |= 0x01;
  323              		.loc 1 165 0
- 324 0180 A378     		ldrb	r3, [r4, #2]	@ zero_extendqisi2
- 164:main.c        ****             Mouse_Data[2] |= 0x01;
+ 324 0180 2379     		ldrb	r3, [r4, #4]	@ zero_extendqisi2
+ 164:main.c        ****             Mouse_Data[4] |= 0x01;
  325              		.loc 1 164 0
  326 0182 10B9     		cbnz	r0, .L37
  327              		.loc 1 165 0
  328 0184 43F00103 		orr	r3, r3, #1
  329 0188 01E0     		b	.L90
  330              	.L37:
-ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccSIcTMj.s 			page 10
+ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccIbpdWs.s 			page 10
 
 
  166:main.c        ****         }else{
- 167:main.c        ****             Mouse_Data[2] &= ~0x01;
+ 167:main.c        ****             Mouse_Data[4] &= ~0x01;
  331              		.loc 1 167 0
  332 018a 23F00103 		bic	r3, r3, #1
  333              	.L90:
- 334 018e A370     		strb	r3, [r4, #2]
+ 334 018e 2371     		strb	r3, [r4, #4]
  168:main.c        ****         }
  169:main.c        ****         if(Pin_18_Read() ==0) {
  335              		.loc 1 169 0
  336 0190 FFF7FEFF 		bl	Pin_18_Read
  337              	.LVL23:
- 170:main.c        ****             Mouse_Data[2] |= 0x02;
+ 170:main.c        ****             Mouse_Data[4] |= 0x02;
  338              		.loc 1 170 0
- 339 0194 A378     		ldrb	r3, [r4, #2]	@ zero_extendqisi2
- 169:main.c        ****             Mouse_Data[2] |= 0x02;
+ 339 0194 2379     		ldrb	r3, [r4, #4]	@ zero_extendqisi2
+ 169:main.c        ****             Mouse_Data[4] |= 0x02;
  340              		.loc 1 169 0
  341 0196 10B9     		cbnz	r0, .L39
  342              		.loc 1 170 0
@@ -563,20 +563,20 @@ ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccSIcTMj.s 			page 1
  344 019c 01E0     		b	.L91
  345              	.L39:
  171:main.c        ****         }else{
- 172:main.c        ****             Mouse_Data[2] &= ~0x02;
+ 172:main.c        ****             Mouse_Data[4] &= ~0x02;
  346              		.loc 1 172 0
  347 019e 23F00203 		bic	r3, r3, #2
  348              	.L91:
- 349 01a2 A370     		strb	r3, [r4, #2]
+ 349 01a2 2371     		strb	r3, [r4, #4]
  173:main.c        ****         }
  174:main.c        ****         if(Pin_19_Read() ==0) {
  350              		.loc 1 174 0
  351 01a4 FFF7FEFF 		bl	Pin_19_Read
  352              	.LVL24:
- 175:main.c        ****             Mouse_Data[2] |= 0x04;
+ 175:main.c        ****             Mouse_Data[4] |= 0x04;
  353              		.loc 1 175 0
- 354 01a8 A378     		ldrb	r3, [r4, #2]	@ zero_extendqisi2
- 174:main.c        ****             Mouse_Data[2] |= 0x04;
+ 354 01a8 2379     		ldrb	r3, [r4, #4]	@ zero_extendqisi2
+ 174:main.c        ****             Mouse_Data[4] |= 0x04;
  355              		.loc 1 174 0
  356 01aa 10B9     		cbnz	r0, .L41
  357              		.loc 1 175 0
@@ -584,21 +584,21 @@ ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccSIcTMj.s 			page 1
  359 01b0 01E0     		b	.L92
  360              	.L41:
  176:main.c        ****         }else{
- 177:main.c        ****             Mouse_Data[2] &= ~0x04;
+ 177:main.c        ****             Mouse_Data[4] &= ~0x04;
  361              		.loc 1 177 0
  362 01b2 23F00403 		bic	r3, r3, #4
  363              	.L92:
- 364 01b6 A370     		strb	r3, [r4, #2]
+ 364 01b6 2371     		strb	r3, [r4, #4]
  178:main.c        ****         }
  179:main.c        ****         if(Pin_20_Read() ==0) {
  365              		.loc 1 179 0
  366 01b8 FFF7FEFF 		bl	Pin_20_Read
  367              	.LVL25:
- 180:main.c        ****             Mouse_Data[2] |= 0x08;
+ 180:main.c        ****             Mouse_Data[4] |= 0x08;
  368              		.loc 1 180 0
- 369 01bc A378     		ldrb	r3, [r4, #2]	@ zero_extendqisi2
- 179:main.c        ****             Mouse_Data[2] |= 0x08;
-ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccSIcTMj.s 			page 11
+ 369 01bc 2379     		ldrb	r3, [r4, #4]	@ zero_extendqisi2
+ 179:main.c        ****             Mouse_Data[4] |= 0x08;
+ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccIbpdWs.s 			page 11
 
 
  370              		.loc 1 179 0
@@ -608,20 +608,20 @@ ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccSIcTMj.s 			page 1
  374 01c4 01E0     		b	.L93
  375              	.L43:
  181:main.c        ****         }else{
- 182:main.c        ****             Mouse_Data[2] &= ~0x08;
+ 182:main.c        ****             Mouse_Data[4] &= ~0x08;
  376              		.loc 1 182 0
  377 01c6 23F00803 		bic	r3, r3, #8
  378              	.L93:
- 379 01ca A370     		strb	r3, [r4, #2]
+ 379 01ca 2371     		strb	r3, [r4, #4]
  183:main.c        ****         }
  184:main.c        ****         if(Pin_21_Read() ==0) {
  380              		.loc 1 184 0
  381 01cc FFF7FEFF 		bl	Pin_21_Read
  382              	.LVL26:
- 185:main.c        ****             Mouse_Data[2] |= 0x10;
+ 185:main.c        ****             Mouse_Data[4] |= 0x10;
  383              		.loc 1 185 0
- 384 01d0 A378     		ldrb	r3, [r4, #2]	@ zero_extendqisi2
- 184:main.c        ****             Mouse_Data[2] |= 0x10;
+ 384 01d0 2379     		ldrb	r3, [r4, #4]	@ zero_extendqisi2
+ 184:main.c        ****             Mouse_Data[4] |= 0x10;
  385              		.loc 1 184 0
  386 01d2 10B9     		cbnz	r0, .L45
  387              		.loc 1 185 0
@@ -629,20 +629,20 @@ ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccSIcTMj.s 			page 1
  389 01d8 01E0     		b	.L94
  390              	.L45:
  186:main.c        ****         }else{
- 187:main.c        ****             Mouse_Data[2] &= ~0x10;
+ 187:main.c        ****             Mouse_Data[4] &= ~0x10;
  391              		.loc 1 187 0
  392 01da 23F01003 		bic	r3, r3, #16
  393              	.L94:
- 394 01de A370     		strb	r3, [r4, #2]
+ 394 01de 2371     		strb	r3, [r4, #4]
  188:main.c        ****         }
  189:main.c        ****         if(Pin_22_Read() ==0) {
  395              		.loc 1 189 0
  396 01e0 FFF7FEFF 		bl	Pin_22_Read
  397              	.LVL27:
- 190:main.c        ****             Mouse_Data[2] |= 0x20;
+ 190:main.c        ****             Mouse_Data[4] |= 0x20;
  398              		.loc 1 190 0
- 399 01e4 A378     		ldrb	r3, [r4, #2]	@ zero_extendqisi2
- 189:main.c        ****             Mouse_Data[2] |= 0x20;
+ 399 01e4 2379     		ldrb	r3, [r4, #4]	@ zero_extendqisi2
+ 189:main.c        ****             Mouse_Data[4] |= 0x20;
  400              		.loc 1 189 0
  401 01e6 10B9     		cbnz	r0, .L47
  402              		.loc 1 190 0
@@ -650,23 +650,23 @@ ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccSIcTMj.s 			page 1
  404 01ec 01E0     		b	.L95
  405              	.L47:
  191:main.c        ****         }else{
- 192:main.c        ****             Mouse_Data[2] &= ~0x20;
+ 192:main.c        ****             Mouse_Data[4] &= ~0x20;
  406              		.loc 1 192 0
  407 01ee 23F02003 		bic	r3, r3, #32
  408              	.L95:
- 409 01f2 A370     		strb	r3, [r4, #2]
+ 409 01f2 2371     		strb	r3, [r4, #4]
  193:main.c        ****         }
  194:main.c        ****         if(Pin_23_Read() ==0) {
  410              		.loc 1 194 0
-ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccSIcTMj.s 			page 12
+ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccIbpdWs.s 			page 12
 
 
  411 01f4 FFF7FEFF 		bl	Pin_23_Read
  412              	.LVL28:
- 195:main.c        ****             Mouse_Data[2] |= 0x40;
+ 195:main.c        ****             Mouse_Data[4] |= 0x40;
  413              		.loc 1 195 0
- 414 01f8 A378     		ldrb	r3, [r4, #2]	@ zero_extendqisi2
- 194:main.c        ****             Mouse_Data[2] |= 0x40;
+ 414 01f8 2379     		ldrb	r3, [r4, #4]	@ zero_extendqisi2
+ 194:main.c        ****             Mouse_Data[4] |= 0x40;
  415              		.loc 1 194 0
  416 01fa 10B9     		cbnz	r0, .L49
  417              		.loc 1 195 0
@@ -674,20 +674,20 @@ ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccSIcTMj.s 			page 1
  419 0200 01E0     		b	.L96
  420              	.L49:
  196:main.c        ****         }else{
- 197:main.c        ****             Mouse_Data[2] &= ~0x40;
+ 197:main.c        ****             Mouse_Data[4] &= ~0x40;
  421              		.loc 1 197 0
  422 0202 23F04003 		bic	r3, r3, #64
  423              	.L96:
- 424 0206 A370     		strb	r3, [r4, #2]
+ 424 0206 2371     		strb	r3, [r4, #4]
  198:main.c        ****         }
  199:main.c        ****         if(Pin_24_Read() ==0) {
  425              		.loc 1 199 0
  426 0208 FFF7FEFF 		bl	Pin_24_Read
  427              	.LVL29:
- 200:main.c        ****             Mouse_Data[2] |= 0x80;
+ 200:main.c        ****             Mouse_Data[4] |= 0x80;
  428              		.loc 1 200 0
- 429 020c A378     		ldrb	r3, [r4, #2]	@ zero_extendqisi2
- 199:main.c        ****             Mouse_Data[2] |= 0x80;
+ 429 020c 2379     		ldrb	r3, [r4, #4]	@ zero_extendqisi2
+ 199:main.c        ****             Mouse_Data[4] |= 0x80;
  430              		.loc 1 199 0
  431 020e 10B9     		cbnz	r0, .L51
  432              		.loc 1 200 0
@@ -695,20 +695,20 @@ ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccSIcTMj.s 			page 1
  434 0214 01E0     		b	.L97
  435              	.L51:
  201:main.c        ****         }else{
- 202:main.c        ****             Mouse_Data[2] &= ~0x80;
+ 202:main.c        ****             Mouse_Data[4] &= ~0x80;
  436              		.loc 1 202 0
  437 0216 03F07F03 		and	r3, r3, #127
  438              	.L97:
- 439 021a A370     		strb	r3, [r4, #2]
+ 439 021a 2371     		strb	r3, [r4, #4]
  203:main.c        ****         }
  204:main.c        ****         if(Pin_25_Read() ==0) {
  440              		.loc 1 204 0
  441 021c FFF7FEFF 		bl	Pin_25_Read
  442              	.LVL30:
- 205:main.c        ****             Mouse_Data[3] |= 0x01;
+ 205:main.c        ****             Mouse_Data[5] |= 0x01;
  443              		.loc 1 205 0
- 444 0220 E378     		ldrb	r3, [r4, #3]	@ zero_extendqisi2
- 204:main.c        ****             Mouse_Data[3] |= 0x01;
+ 444 0220 6379     		ldrb	r3, [r4, #5]	@ zero_extendqisi2
+ 204:main.c        ****             Mouse_Data[5] |= 0x01;
  445              		.loc 1 204 0
  446 0222 10B9     		cbnz	r0, .L53
  447              		.loc 1 205 0
@@ -716,23 +716,23 @@ ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccSIcTMj.s 			page 1
  449 0228 01E0     		b	.L98
  450              	.L53:
  206:main.c        ****         }else{
- 207:main.c        ****             Mouse_Data[3] &= ~0x01;
+ 207:main.c        ****             Mouse_Data[5] &= ~0x01;
  451              		.loc 1 207 0
-ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccSIcTMj.s 			page 13
+ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccIbpdWs.s 			page 13
 
 
  452 022a 23F00103 		bic	r3, r3, #1
  453              	.L98:
- 454 022e E370     		strb	r3, [r4, #3]
+ 454 022e 6371     		strb	r3, [r4, #5]
  208:main.c        ****         }
  209:main.c        ****         if(Pin_26_Read() ==0) {
  455              		.loc 1 209 0
  456 0230 FFF7FEFF 		bl	Pin_26_Read
  457              	.LVL31:
- 210:main.c        ****             Mouse_Data[3] |= 0x02;
+ 210:main.c        ****             Mouse_Data[5] |= 0x02;
  458              		.loc 1 210 0
- 459 0234 E378     		ldrb	r3, [r4, #3]	@ zero_extendqisi2
- 209:main.c        ****             Mouse_Data[3] |= 0x02;
+ 459 0234 6379     		ldrb	r3, [r4, #5]	@ zero_extendqisi2
+ 209:main.c        ****             Mouse_Data[5] |= 0x02;
  460              		.loc 1 209 0
  461 0236 10B9     		cbnz	r0, .L55
  462              		.loc 1 210 0
@@ -740,20 +740,20 @@ ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccSIcTMj.s 			page 1
  464 023c 01E0     		b	.L99
  465              	.L55:
  211:main.c        ****         }else{
- 212:main.c        ****             Mouse_Data[3] &= ~0x02;
+ 212:main.c        ****             Mouse_Data[5] &= ~0x02;
  466              		.loc 1 212 0
  467 023e 23F00203 		bic	r3, r3, #2
  468              	.L99:
- 469 0242 E370     		strb	r3, [r4, #3]
+ 469 0242 6371     		strb	r3, [r4, #5]
  213:main.c        ****         }
  214:main.c        ****         if(Pin_27_Read() ==0) {
  470              		.loc 1 214 0
  471 0244 FFF7FEFF 		bl	Pin_27_Read
  472              	.LVL32:
- 215:main.c        ****             Mouse_Data[3] |= 0x04;
+ 215:main.c        ****             Mouse_Data[5] |= 0x04;
  473              		.loc 1 215 0
- 474 0248 E378     		ldrb	r3, [r4, #3]	@ zero_extendqisi2
- 214:main.c        ****             Mouse_Data[3] |= 0x04;
+ 474 0248 6379     		ldrb	r3, [r4, #5]	@ zero_extendqisi2
+ 214:main.c        ****             Mouse_Data[5] |= 0x04;
  475              		.loc 1 214 0
  476 024a 10B9     		cbnz	r0, .L57
  477              		.loc 1 215 0
@@ -761,44 +761,44 @@ ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccSIcTMj.s 			page 1
  479 0250 01E0     		b	.L100
  480              	.L57:
  216:main.c        ****         }else{
- 217:main.c        ****             Mouse_Data[3] &= ~0x04;
+ 217:main.c        ****             Mouse_Data[5] &= ~0x04;
  481              		.loc 1 217 0
  482 0252 23F00403 		bic	r3, r3, #4
  483              	.L100:
- 484 0256 E370     		strb	r3, [r4, #3]
+ 484 0256 6371     		strb	r3, [r4, #5]
  218:main.c        ****         }
  219:main.c        ****         if(Pin_28_Read() ==0) {
  485              		.loc 1 219 0
  486 0258 FFF7FEFF 		bl	Pin_28_Read
  487              	.LVL33:
- 220:main.c        ****             Mouse_Data[3] |= 0x08;
+ 220:main.c        ****             Mouse_Data[5] |= 0x08;
  488              		.loc 1 220 0
- 489 025c E378     		ldrb	r3, [r4, #3]	@ zero_extendqisi2
- 219:main.c        ****             Mouse_Data[3] |= 0x08;
+ 489 025c 6379     		ldrb	r3, [r4, #5]	@ zero_extendqisi2
+ 219:main.c        ****             Mouse_Data[5] |= 0x08;
  490              		.loc 1 219 0
  491 025e 10B9     		cbnz	r0, .L59
  492              		.loc 1 220 0
-ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccSIcTMj.s 			page 14
+ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccIbpdWs.s 			page 14
 
 
  493 0260 43F00803 		orr	r3, r3, #8
  494 0264 01E0     		b	.L101
  495              	.L59:
  221:main.c        ****         }else{
- 222:main.c        ****             Mouse_Data[3] &= ~0x08;
+ 222:main.c        ****             Mouse_Data[5] &= ~0x08;
  496              		.loc 1 222 0
  497 0266 23F00803 		bic	r3, r3, #8
  498              	.L101:
- 499 026a E370     		strb	r3, [r4, #3]
+ 499 026a 6371     		strb	r3, [r4, #5]
  223:main.c        ****         }
  224:main.c        ****         if(Pin_29_Read() ==0) {
  500              		.loc 1 224 0
  501 026c FFF7FEFF 		bl	Pin_29_Read
  502              	.LVL34:
- 225:main.c        ****             Mouse_Data[3] |= 0x10;
+ 225:main.c        ****             Mouse_Data[5] |= 0x10;
  503              		.loc 1 225 0
- 504 0270 E378     		ldrb	r3, [r4, #3]	@ zero_extendqisi2
- 224:main.c        ****             Mouse_Data[3] |= 0x10;
+ 504 0270 6379     		ldrb	r3, [r4, #5]	@ zero_extendqisi2
+ 224:main.c        ****             Mouse_Data[5] |= 0x10;
  505              		.loc 1 224 0
  506 0272 10B9     		cbnz	r0, .L61
  507              		.loc 1 225 0
@@ -806,20 +806,20 @@ ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccSIcTMj.s 			page 1
  509 0278 01E0     		b	.L102
  510              	.L61:
  226:main.c        ****         }else{
- 227:main.c        ****             Mouse_Data[3] &= ~0x10;
+ 227:main.c        ****             Mouse_Data[5] &= ~0x10;
  511              		.loc 1 227 0
  512 027a 23F01003 		bic	r3, r3, #16
  513              	.L102:
- 514 027e E370     		strb	r3, [r4, #3]
+ 514 027e 6371     		strb	r3, [r4, #5]
  228:main.c        ****         }
  229:main.c        ****         if(Pin_30_Read() ==0) {
  515              		.loc 1 229 0
  516 0280 FFF7FEFF 		bl	Pin_30_Read
  517              	.LVL35:
- 230:main.c        ****             Mouse_Data[3] |= 0x20;
+ 230:main.c        ****             Mouse_Data[5] |= 0x20;
  518              		.loc 1 230 0
- 519 0284 E378     		ldrb	r3, [r4, #3]	@ zero_extendqisi2
- 229:main.c        ****             Mouse_Data[3] |= 0x20;
+ 519 0284 6379     		ldrb	r3, [r4, #5]	@ zero_extendqisi2
+ 229:main.c        ****             Mouse_Data[5] |= 0x20;
  520              		.loc 1 229 0
  521 0286 10B9     		cbnz	r0, .L63
  522              		.loc 1 230 0
@@ -827,23 +827,23 @@ ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccSIcTMj.s 			page 1
  524 028c 01E0     		b	.L103
  525              	.L63:
  231:main.c        ****         }else{
- 232:main.c        ****             Mouse_Data[3] &= ~0x20;
+ 232:main.c        ****             Mouse_Data[5] &= ~0x20;
  526              		.loc 1 232 0
  527 028e 23F02003 		bic	r3, r3, #32
  528              	.L103:
- 529 0292 E370     		strb	r3, [r4, #3]
+ 529 0292 6371     		strb	r3, [r4, #5]
  233:main.c        ****         }
  234:main.c        ****         if(Pin_31_Read() ==0) {
  530              		.loc 1 234 0
  531 0294 FFF7FEFF 		bl	Pin_31_Read
  532              	.LVL36:
- 235:main.c        ****             Mouse_Data[3] |= 0x40;
-ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccSIcTMj.s 			page 15
+ 235:main.c        ****             Mouse_Data[5] |= 0x40;
+ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccIbpdWs.s 			page 15
 
 
  533              		.loc 1 235 0
- 534 0298 EB78     		ldrb	r3, [r5, #3]	@ zero_extendqisi2
- 234:main.c        ****             Mouse_Data[3] |= 0x40;
+ 534 0298 6B79     		ldrb	r3, [r5, #5]	@ zero_extendqisi2
+ 234:main.c        ****             Mouse_Data[5] |= 0x40;
  535              		.loc 1 234 0
  536 029a 10B9     		cbnz	r0, .L65
  537              		.loc 1 235 0
@@ -851,20 +851,20 @@ ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccSIcTMj.s 			page 1
  539 02a0 01E0     		b	.L104
  540              	.L65:
  236:main.c        ****         }else{
- 237:main.c        ****             Mouse_Data[3] &= ~0x40;
+ 237:main.c        ****             Mouse_Data[5] &= ~0x40;
  541              		.loc 1 237 0
  542 02a2 23F04003 		bic	r3, r3, #64
  543              	.L104:
- 544 02a6 EB70     		strb	r3, [r5, #3]
+ 544 02a6 6B71     		strb	r3, [r5, #5]
  238:main.c        ****         }
  239:main.c        ****         if(Pin_32_Read() ==0) {
  545              		.loc 1 239 0
  546 02a8 FFF7FEFF 		bl	Pin_32_Read
  547              	.LVL37:
- 240:main.c        ****             Mouse_Data[3] |= 0x80;
+ 240:main.c        ****             Mouse_Data[5] |= 0x80;
  548              		.loc 1 240 0
- 549 02ac EB78     		ldrb	r3, [r5, #3]	@ zero_extendqisi2
- 239:main.c        ****             Mouse_Data[3] |= 0x80;
+ 549 02ac 6B79     		ldrb	r3, [r5, #5]	@ zero_extendqisi2
+ 239:main.c        ****             Mouse_Data[5] |= 0x80;
  550              		.loc 1 239 0
  551 02ae 10B9     		cbnz	r0, .L67
  552              		.loc 1 240 0
@@ -872,11 +872,11 @@ ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccSIcTMj.s 			page 1
  554 02b4 01E0     		b	.L73
  555              	.L67:
  241:main.c        ****         }else{
- 242:main.c        ****             Mouse_Data[3] &= ~0x80;
+ 242:main.c        ****             Mouse_Data[5] &= ~0x80;
  556              		.loc 1 242 0
  557 02b6 03F07F03 		and	r3, r3, #127
  558              	.L73:
- 559 02ba EB70     		strb	r3, [r5, #3]
+ 559 02ba 6B71     		strb	r3, [r5, #5]
  560 02bc B0E6     		b	.L3
  561              	.L107:
  562 02be 00BF     		.align	2
@@ -888,17 +888,17 @@ ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccSIcTMj.s 			page 1
  568              		.bss
  569              		.set	.LANCHOR0,. + 0
  570              		.type	Mouse_Data, %object
- 571              		.size	Mouse_Data, 5
+ 571              		.size	Mouse_Data, 6
  572              	Mouse_Data:
- 573 0000 00000000 		.space	5
- 573      00
+ 573 0000 00000000 		.space	6
+ 573      0000
  574              		.text
  575              	.Letext0:
  576              		.file 2 "c:\\program files (x86)\\cypress\\psoc creator\\4.2\\psoc creator\\import\\gnu\\arm\\5.4.
  577              		.file 3 "c:\\program files (x86)\\cypress\\psoc creator\\4.2\\psoc creator\\import\\gnu\\arm\\5.4.
  578              		.file 4 "Generated_Source\\PSoC5/cytypes.h"
  579              		.file 5 "Generated_Source\\PSoC5/USBFS_1.h"
-ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccSIcTMj.s 			page 16
+ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccIbpdWs.s 			page 16
 
 
  580              		.file 6 "Generated_Source\\PSoC5/CyLib.h"
@@ -958,7 +958,7 @@ ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccSIcTMj.s 			page 1
  634 002e 08       		.byte	0x8
  635 002f 0A010000 		.4byte	.LASF1
  636 0033 02       		.uleb128 0x2
-ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccSIcTMj.s 			page 17
+ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccIbpdWs.s 			page 17
 
 
  637 0034 02       		.byte	0x2
@@ -1018,7 +1018,7 @@ ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccSIcTMj.s 			page 1
  691 009c 8B000000 		.4byte	.LASF13
  692 00a0 02       		.uleb128 0x2
  693 00a1 08       		.byte	0x8
-ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccSIcTMj.s 			page 18
+ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccIbpdWs.s 			page 18
 
 
  694 00a2 04       		.byte	0x4
@@ -1078,7 +1078,7 @@ ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccSIcTMj.s 			page 1
  748 010b 05       		.uleb128 0x5
  749 010c 03       		.byte	0x3
  750 010d 00000000 		.4byte	.LANCHOR0
-ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccSIcTMj.s 			page 19
+ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccIbpdWs.s 			page 19
 
 
  751 0111 08       		.uleb128 0x8
@@ -1138,7 +1138,7 @@ ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccSIcTMj.s 			page 1
  805 016e 68000000 		.4byte	.LVL8
  806 0172 FF020000 		.4byte	0x2ff
  807 0176 09       		.uleb128 0x9
-ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccSIcTMj.s 			page 20
+ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccIbpdWs.s 			page 20
 
 
  808 0177 7C000000 		.4byte	.LVL9
@@ -1198,7 +1198,7 @@ ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccSIcTMj.s 			page 1
  862 0219 E4010000 		.4byte	.LVL27
  863 021d D0030000 		.4byte	0x3d0
  864 0221 09       		.uleb128 0x9
-ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccSIcTMj.s 			page 21
+ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccIbpdWs.s 			page 21
 
 
  865 0222 F8010000 		.4byte	.LVL28
@@ -1236,7 +1236,7 @@ ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccSIcTMj.s 			page 1
  897 0281 8C020000 		.4byte	0x28c
  898 0285 0B       		.uleb128 0xb
  899 0286 B5000000 		.4byte	0xb5
- 900 028a 04       		.byte	0x4
+ 900 028a 05       		.byte	0x5
  901 028b 00       		.byte	0
  902 028c 0C       		.uleb128 0xc
  903 028d 56030000 		.4byte	.LASF59
@@ -1258,7 +1258,7 @@ ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccSIcTMj.s 			page 1
  919 02b3 3B010000 		.4byte	.LASF18
  920 02b7 05       		.byte	0x5
  921 02b8 2D01     		.2byte	0x12d
-ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccSIcTMj.s 			page 22
+ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccIbpdWs.s 			page 22
 
 
  922 02ba 0F       		.uleb128 0xf
@@ -1318,7 +1318,7 @@ ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccSIcTMj.s 			page 1
  976 0335 29       		.byte	0x29
  977 0336 10       		.uleb128 0x10
  978 0337 4B030000 		.4byte	.LASF30
-ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccSIcTMj.s 			page 23
+ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccIbpdWs.s 			page 23
 
 
  979 033b 4B030000 		.4byte	.LASF30
@@ -1378,7 +1378,7 @@ ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccSIcTMj.s 			page 1
  1033 03b0 5C000000 		.4byte	.LASF41
  1034 03b4 5C000000 		.4byte	.LASF41
  1035 03b8 19       		.byte	0x19
-ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccSIcTMj.s 			page 24
+ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccIbpdWs.s 			page 24
 
 
  1036 03b9 29       		.byte	0x29
@@ -1438,7 +1438,7 @@ ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccSIcTMj.s 			page 1
  1090 0431 24       		.byte	0x24
  1091 0432 29       		.byte	0x29
  1092 0433 10       		.uleb128 0x10
-ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccSIcTMj.s 			page 25
+ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccIbpdWs.s 			page 25
 
 
  1093 0434 9C000000 		.4byte	.LASF53
@@ -1498,7 +1498,7 @@ ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccSIcTMj.s 			page 1
  1147 002a 00       		.byte	0
  1148 002b 04       		.uleb128 0x4
  1149 002c 24       		.uleb128 0x24
-ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccSIcTMj.s 			page 26
+ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccIbpdWs.s 			page 26
 
 
  1150 002d 00       		.byte	0
@@ -1558,7 +1558,7 @@ ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccSIcTMj.s 			page 1
  1204 0067 31       		.uleb128 0x31
  1205 0068 13       		.uleb128 0x13
  1206 0069 01       		.uleb128 0x1
-ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccSIcTMj.s 			page 27
+ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccIbpdWs.s 			page 27
 
 
  1207 006a 13       		.uleb128 0x13
@@ -1618,7 +1618,7 @@ ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccSIcTMj.s 			page 1
  1261 00a5 0D       		.uleb128 0xd
  1262 00a6 34       		.uleb128 0x34
  1263 00a7 00       		.byte	0
-ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccSIcTMj.s 			page 28
+ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccIbpdWs.s 			page 28
 
 
  1264 00a8 03       		.uleb128 0x3
@@ -1678,7 +1678,7 @@ ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccSIcTMj.s 			page 1
  1318 00de 00       		.byte	0
  1319 00df 00       		.byte	0
  1320              		.section	.debug_aranges,"",%progbits
-ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccSIcTMj.s 			page 29
+ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccIbpdWs.s 			page 29
 
 
  1321 0000 1C000000 		.4byte	0x1c
@@ -1738,7 +1738,7 @@ ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccSIcTMj.s 			page 1
  1356      32345F52 
  1356      65616400 
  1357              	.LASF41:
-ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccSIcTMj.s 			page 30
+ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccIbpdWs.s 			page 30
 
 
  1358 005c 50696E5F 		.ascii	"Pin_19_Read\000"
@@ -1798,7 +1798,7 @@ ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccSIcTMj.s 			page 1
  1382      47657443 
  1382      6F6E6669 
  1382      67757261 
-ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccSIcTMj.s 			page 31
+ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccIbpdWs.s 			page 31
 
 
  1383              	.LASF1:
@@ -1858,7 +1858,7 @@ ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccSIcTMj.s 			page 1
  1408      31345F52 
  1408      65616400 
  1409              	.LASF26:
-ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccSIcTMj.s 			page 32
+ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccIbpdWs.s 			page 32
 
 
  1410 01a7 50696E5F 		.ascii	"Pin_4_Read\000"
@@ -1918,7 +1918,7 @@ ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccSIcTMj.s 			page 1
  1436      6861776B 
  1436      735C3230 
  1437 0260 39353339 		.ascii	"95394_HID_Mouse01.cydsn\000"
-ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccSIcTMj.s 			page 33
+ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccIbpdWs.s 			page 33
 
 
  1437      345F4849 
@@ -1978,7 +1978,7 @@ ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccSIcTMj.s 			page 1
  1459      6C617900 
  1460              	.LASF40:
  1461 0369 50696E5F 		.ascii	"Pin_18_Read\000"
-ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccSIcTMj.s 			page 34
+ARM GAS  C:\Users\Warhawks\AppData\Local\Temp\ccIbpdWs.s 			page 34
 
 
  1461      31385F52 

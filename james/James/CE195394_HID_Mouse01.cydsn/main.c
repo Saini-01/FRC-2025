@@ -44,7 +44,7 @@
 
 #include <project.h>
 
-static int8 Mouse_Data[5] = {0,0,0,0}; /* [0] = buttons 1-8, [1] = buttoms 9-16, [2] buttons 17-24, [3] buttons 25-32 */
+static int8 Mouse_Data[6] = {0,0,0,0,0,0}; /* [2] = buttons 1-8, [3] = buttoms 9-16, [4] buttons 17-24, [5] buttons 25-32 */
 
 
 /*******************************************************************************
@@ -80,166 +80,166 @@ int main()
 		USBFS_1_LoadInEP(1, (uint8 *)Mouse_Data, 5); 	/* Load latest mouse data into EP1 and send to PC */
         
         if(Pin_1_Read() == 0){
-            Mouse_Data[0] |= 0x01;
-         }else{
-            Mouse_Data[0] &= ~0x01;
-        }
-        if(Pin_2_Read() ==0) {
-            Mouse_Data[0] |= 0x02;
-        }else{
-            Mouse_Data[0] &= ~0x02;
-        }
-        if(Pin_3_Read() ==0) {
-            Mouse_Data[0] |= 0x04;
-        }else{
-            Mouse_Data[0] &= ~0x04;
-        }
-        
-        if(Pin_4_Read() ==0) {
-            Mouse_Data[0] |= 0x08;
-        }else{
-            Mouse_Data[0] &= ~0x08;
-        }
-        
-        if(Pin_5_Read() ==0) {
-            Mouse_Data[0] |= 0x10;
-        }else{
-            Mouse_Data[0] &= ~0x10;
-        }
-        if(Pin_6_Read() ==0) {
-            Mouse_Data[0] |= 0x20;
-        }else{
-            Mouse_Data[0] &= ~0x20;
-        }
-        if(Pin_7_Read() ==0) {
-            Mouse_Data[0] |= 0x40;
-        }else{
-            Mouse_Data[0] &= ~0x40;
-        }
-        if(Pin_8_Read() ==0) {
-            Mouse_Data[0] |= 0x80;
-        }else{
-            Mouse_Data[0] &= ~0x80;
-        }
-        if(Pin_9_Read() ==0) {
-            Mouse_Data[1] |= 0x01;
-        }else{
-            Mouse_Data[1] &= ~0x01;
-        }
-        if(Pin_10_Read() ==0) {
-            Mouse_Data[1] |= 0x02;
-        }else{
-            Mouse_Data[1] &= ~0x02;
-        }
-        if(Pin_11_Read() ==0) {
-            Mouse_Data[1] |= 0x04;
-        }else{
-            Mouse_Data[1] &= ~0x04;
-        }
-        if(Pin_12_Read() ==0) {
-            Mouse_Data[1] |= 0x08;
-        }else{
-            Mouse_Data[1] &= ~0x08;
-        }
-        if(Pin_13_Read() ==0) {
-            Mouse_Data[1] |= 0x10;
-        }else{
-            Mouse_Data[1] &= ~0x10;
-        }
-        if(Pin_14_Read() ==0) {
-            Mouse_Data[1] |= 0x20;
-        }else{
-            Mouse_Data[1] &= ~0x20;
-        }
-        if(Pin_15_Read() ==0) {
-            Mouse_Data[1] |= 0x40;
-        }else{
-            Mouse_Data[1] &= ~0x40;
-        }
-        if(Pin_16_Read() ==0) {
-            Mouse_Data[1] |= 0x80;
-        }else{
-            Mouse_Data[1] &= ~0x80;
-        }
-        if(Pin_17_Read() ==0) {
             Mouse_Data[2] |= 0x01;
-        }else{
+         }else{
             Mouse_Data[2] &= ~0x01;
         }
-        if(Pin_18_Read() ==0) {
+        if(Pin_2_Read() ==0) {
             Mouse_Data[2] |= 0x02;
         }else{
             Mouse_Data[2] &= ~0x02;
         }
-        if(Pin_19_Read() ==0) {
+        if(Pin_3_Read() ==0) {
             Mouse_Data[2] |= 0x04;
         }else{
             Mouse_Data[2] &= ~0x04;
         }
-        if(Pin_20_Read() ==0) {
+        
+        if(Pin_4_Read() ==0) {
             Mouse_Data[2] |= 0x08;
         }else{
             Mouse_Data[2] &= ~0x08;
         }
-        if(Pin_21_Read() ==0) {
+        
+        if(Pin_5_Read() ==0) {
             Mouse_Data[2] |= 0x10;
         }else{
             Mouse_Data[2] &= ~0x10;
         }
-        if(Pin_22_Read() ==0) {
+        if(Pin_6_Read() ==0) {
             Mouse_Data[2] |= 0x20;
         }else{
             Mouse_Data[2] &= ~0x20;
         }
-        if(Pin_23_Read() ==0) {
+        if(Pin_7_Read() ==0) {
             Mouse_Data[2] |= 0x40;
         }else{
             Mouse_Data[2] &= ~0x40;
         }
-        if(Pin_24_Read() ==0) {
+        if(Pin_8_Read() ==0) {
             Mouse_Data[2] |= 0x80;
         }else{
             Mouse_Data[2] &= ~0x80;
         }
-        if(Pin_25_Read() ==0) {
+        if(Pin_9_Read() ==0) {
             Mouse_Data[3] |= 0x01;
         }else{
             Mouse_Data[3] &= ~0x01;
         }
-        if(Pin_26_Read() ==0) {
+        if(Pin_10_Read() ==0) {
             Mouse_Data[3] |= 0x02;
         }else{
             Mouse_Data[3] &= ~0x02;
         }
-        if(Pin_27_Read() ==0) {
+        if(Pin_11_Read() ==0) {
             Mouse_Data[3] |= 0x04;
         }else{
             Mouse_Data[3] &= ~0x04;
         }
-        if(Pin_28_Read() ==0) {
+        if(Pin_12_Read() ==0) {
             Mouse_Data[3] |= 0x08;
         }else{
             Mouse_Data[3] &= ~0x08;
         }
-        if(Pin_29_Read() ==0) {
+        if(Pin_13_Read() ==0) {
             Mouse_Data[3] |= 0x10;
         }else{
             Mouse_Data[3] &= ~0x10;
         }
-        if(Pin_30_Read() ==0) {
+        if(Pin_14_Read() ==0) {
             Mouse_Data[3] |= 0x20;
         }else{
             Mouse_Data[3] &= ~0x20;
         }
-        if(Pin_31_Read() ==0) {
+        if(Pin_15_Read() ==0) {
             Mouse_Data[3] |= 0x40;
         }else{
             Mouse_Data[3] &= ~0x40;
         }
-        if(Pin_32_Read() ==0) {
+        if(Pin_16_Read() ==0) {
             Mouse_Data[3] |= 0x80;
         }else{
             Mouse_Data[3] &= ~0x80;
+        }
+        if(Pin_17_Read() ==0) {
+            Mouse_Data[4] |= 0x01;
+        }else{
+            Mouse_Data[4] &= ~0x01;
+        }
+        if(Pin_18_Read() ==0) {
+            Mouse_Data[4] |= 0x02;
+        }else{
+            Mouse_Data[4] &= ~0x02;
+        }
+        if(Pin_19_Read() ==0) {
+            Mouse_Data[4] |= 0x04;
+        }else{
+            Mouse_Data[4] &= ~0x04;
+        }
+        if(Pin_20_Read() ==0) {
+            Mouse_Data[4] |= 0x08;
+        }else{
+            Mouse_Data[4] &= ~0x08;
+        }
+        if(Pin_21_Read() ==0) {
+            Mouse_Data[4] |= 0x10;
+        }else{
+            Mouse_Data[4] &= ~0x10;
+        }
+        if(Pin_22_Read() ==0) {
+            Mouse_Data[4] |= 0x20;
+        }else{
+            Mouse_Data[4] &= ~0x20;
+        }
+        if(Pin_23_Read() ==0) {
+            Mouse_Data[4] |= 0x40;
+        }else{
+            Mouse_Data[4] &= ~0x40;
+        }
+        if(Pin_24_Read() ==0) {
+            Mouse_Data[4] |= 0x80;
+        }else{
+            Mouse_Data[4] &= ~0x80;
+        }
+        if(Pin_25_Read() ==0) {
+            Mouse_Data[5] |= 0x01;
+        }else{
+            Mouse_Data[5] &= ~0x01;
+        }
+        if(Pin_26_Read() ==0) {
+            Mouse_Data[5] |= 0x02;
+        }else{
+            Mouse_Data[5] &= ~0x02;
+        }
+        if(Pin_27_Read() ==0) {
+            Mouse_Data[5] |= 0x04;
+        }else{
+            Mouse_Data[5] &= ~0x04;
+        }
+        if(Pin_28_Read() ==0) {
+            Mouse_Data[5] |= 0x08;
+        }else{
+            Mouse_Data[5] &= ~0x08;
+        }
+        if(Pin_29_Read() ==0) {
+            Mouse_Data[5] |= 0x10;
+        }else{
+            Mouse_Data[5] &= ~0x10;
+        }
+        if(Pin_30_Read() ==0) {
+            Mouse_Data[5] |= 0x20;
+        }else{
+            Mouse_Data[5] &= ~0x20;
+        }
+        if(Pin_31_Read() ==0) {
+            Mouse_Data[5] |= 0x40;
+        }else{
+            Mouse_Data[5] &= ~0x40;
+        }
+        if(Pin_32_Read() ==0) {
+            Mouse_Data[5] |= 0x80;
+        }else{
+            Mouse_Data[5] &= ~0x80;
         }
 	}
 }

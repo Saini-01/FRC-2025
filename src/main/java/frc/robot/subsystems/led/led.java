@@ -13,7 +13,7 @@ import edu.wpi.first.wpilibj2.command.SubsystemBase;
 public class led extends SubsystemBase {
 
   AddressableLED m_led = new AddressableLED(7);
-  AddressableLEDBuffer m_ledBuffer = new AddressableLEDBuffer(350);
+  AddressableLEDBuffer m_ledBuffer = new AddressableLEDBuffer(60);
 
   public led() {
     m_led.setLength(m_ledBuffer.getLength());
@@ -22,7 +22,7 @@ public class led extends SubsystemBase {
 
     setDefaultCommand(
         runPattern(
-            LEDPattern.gradient(GradientType.kContinuous, Color.kGreen, Color.kGold)
+            LEDPattern.gradient(GradientType.kContinuous, Color.kPurple, Color.kGold)
                 .breathe(Seconds.of(2))));
   }
 
