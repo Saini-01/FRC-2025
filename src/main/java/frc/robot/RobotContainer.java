@@ -200,6 +200,9 @@ public class RobotContainer {
     // algae.setDefaultCommand(new InstantCommand(() -> algae.setPosition(36.6), algae));
     // // // Lock to 0° when triangle button is held
 
+    elevator.setDefaultCommand(
+        Commands.runOnce(() -> elevator.setPosition(Constants.Elevator.intake), elevator));
+
     controller
         .triangle()
         .whileTrue(
@@ -243,13 +246,10 @@ public class RobotContainer {
         .button(16)
         .whileTrue(
             UtilCommands.runToSetpoint(elevator, coral, Constants.Elevator.L4)
-                // Commands.runEnd(
-                //         () -> elevator.setPosition(Constants.Elevator.L4),
-                //         () -> elevator.stop(),
-                //         elevator)
                 .alongWith(
                     mled.runPattern(
-                        LEDPattern.progressMaskLayer(() -> elevator.getPosition() / 76.9))));
+                        LEDPattern.progressMaskLayer(
+                            () -> elevator.getPosition() / Constants.Elevator.L4))));
     // Manually pivot algae down
     controller
         .L1()
@@ -293,52 +293,38 @@ public class RobotContainer {
     // Score L2
     jimmy
         .button(22)
-        .whileTrue(UtilCommands.runToSetpoint(elevator, coral, Constants.Elevator.L2)
-        .alongWith(
-            mled.runPattern(
-                LEDPattern.progressMaskLayer(() -> elevator.getPosition() / Constants.Elevator.L2))))
-        ;
-    // Commands.runEnd(
-    //     () -> elevator.setPosition(Constants.Elevator.L2),
-    //     () -> elevator.stop(),
-    //     elevator));
+        .whileTrue(
+            UtilCommands.runToSetpoint(elevator, coral, Constants.Elevator.L2)
+                .alongWith(
+                    mled.runPattern(
+                        LEDPattern.progressMaskLayer(
+                            () -> elevator.getPosition() / Constants.Elevator.L2))));
 
     // Score L3
     jimmy
         .button(13)
-        .whileTrue(UtilCommands.runToSetpoint(elevator, coral, Constants.Elevator.L3)
-        .alongWith(
-            mled.runPattern(
-                LEDPattern.progressMaskLayer(() -> elevator.getPosition() / Constants.Elevator.L3))));
-    // Commands.runEnd(
-    //     () -> elevator.setPosition(Constants.Elevator.L3),
-    //     () -> elevator.stop(),
-    //     elevator));
+        .whileTrue(
+            UtilCommands.runToSetpoint(elevator, coral, Constants.Elevator.L3)
+                .alongWith(
+                    mled.runPattern(
+                        LEDPattern.progressMaskLayer(
+                            () -> elevator.getPosition() / Constants.Elevator.L3))));
 
     // Score processor
     jimmy
         .button(12)
         .whileTrue(
-            Commands.runEnd(
-                () -> elevator.setPosition(Constants.Elevator.processor),
-                () -> elevator.stop(),
-                elevator));
+            Commands.runOnce(() -> elevator.setPosition(Constants.Elevator.processor), elevator));
     // Go to Algae Level 2
     jimmy
         .button(18)
         .whileTrue(
-            Commands.runEnd(
-                () -> elevator.setPosition(Constants.Elevator.algae2),
-                () -> elevator.stop(),
-                elevator));
+            Commands.runOnce(() -> elevator.setPosition(Constants.Elevator.algae2), elevator));
     // Go to Algae Level 1
     jimmy
         .button(15)
         .whileTrue(
-            Commands.runEnd(
-                () -> elevator.setPosition(Constants.Elevator.algae1),
-                () -> elevator.stop(),
-                elevator));
+            Commands.runOnce(() -> elevator.setPosition(Constants.Elevator.algae1), elevator));
     // Intake Algae
     jimmy
         .button(1)
