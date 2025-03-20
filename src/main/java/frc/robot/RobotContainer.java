@@ -190,12 +190,12 @@ public class RobotContainer {
    */
   private void configureButtonBindings() {
     // Default command, normal field-relative drive
-    drive.setDefaultCommand(
-        DriveCommands.joystickDrive(
-            drive,
-            () -> -controller.getLeftY(),
-            () -> -controller.getLeftX(),
-            () -> -controller.getRightX()));
+    // drive.setDefaultCommand(
+    //     DriveCommands.joystickDrive(
+    //         drive,
+    //         () -> -controller.getLeftY(),
+    //         () -> -controller.getLeftX(),
+    //         () -> -controller.getRightX()));
 
     // algae.setDefaultCommand(new InstantCommand(() -> algae.setPosition(36.6), algae));
     // // // Lock to 0° when triangle button is held
@@ -229,13 +229,9 @@ public class RobotContainer {
                     drive)
                 .ignoringDisable(true));
     // Manually bring elevator up
-    controller
-        .povUp()
-        .whileTrue(Commands.runEnd(() -> elevator.goUp(), () -> elevator.stop(), elevator));
+    controller.povUp().whileTrue(UtilCommands.runUp(elevator));
     // Manually bring elevator down
-    controller
-        .povDown()
-        .whileTrue(Commands.runEnd(() -> elevator.goDown(), () -> elevator.stop(), elevator));
+    controller.povDown().whileTrue(UtilCommands.runDown(elevator));
 
     jimmy
         .button(14)

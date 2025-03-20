@@ -24,6 +24,14 @@ public class UtilCommands {
         .andThen(Commands.runOnce(() -> elevator.setPosition(setpoint), elevator));
   }
 
+  public static Command runUp(Elevator elevator) {
+    return Commands.run(() -> elevator.goUp(), elevator).withTimeout(0.1);
+  }
+
+  public static Command runDown(Elevator elevator) {
+    return Commands.run(() -> elevator.goDown(), elevator).withTimeout(0.1);
+  }
+
   // Has to end so next command can run
   public static Command intakeCoralAuto(Coral coral) {
     return Commands.runEnd(() -> coral.setSpeed(-0.15), () -> coral.stop(), coral)
