@@ -11317,48 +11317,48 @@ ARM GAS  Generated_Source\PSoC5\CyBootAsmGnu.s 			page 1
  5357              	.set CYCLK_SRC_SEL_DSI_A, 7
   21              	
   22              	/* Pin_1 */
-  23              	.set Pin_1__0__INTTYPE, CYREG_PICU0_INTTYPE3
-  24              	.set Pin_1__0__MASK, 0x08
-  25              	.set Pin_1__0__PC, CYREG_PRT0_PC3
-  26              	.set Pin_1__0__PORT, 0
-  27              	.set Pin_1__0__SHIFT, 3
-  28              	.set Pin_1__AG, CYREG_PRT0_AG
-  29              	.set Pin_1__AMUX, CYREG_PRT0_AMUX
-  30              	.set Pin_1__BIE, CYREG_PRT0_BIE
-  31              	.set Pin_1__BIT_MASK, CYREG_PRT0_BIT_MASK
-  32              	.set Pin_1__BYP, CYREG_PRT0_BYP
-  33              	.set Pin_1__CTL, CYREG_PRT0_CTL
-  34              	.set Pin_1__DM0, CYREG_PRT0_DM0
-  35              	.set Pin_1__DM1, CYREG_PRT0_DM1
-  36              	.set Pin_1__DM2, CYREG_PRT0_DM2
-  37              	.set Pin_1__DR, CYREG_PRT0_DR
-  38              	.set Pin_1__INP_DIS, CYREG_PRT0_INP_DIS
-  39              	.set Pin_1__INTTYPE_BASE, CYDEV_PICU_INTTYPE_PICU0_BASE
-  40              	.set Pin_1__LCD_COM_SEG, CYREG_PRT0_LCD_COM_SEG
-  41              	.set Pin_1__LCD_EN, CYREG_PRT0_LCD_EN
-  42              	.set Pin_1__MASK, 0x08
-  43              	.set Pin_1__PORT, 0
+  23              	.set Pin_1__0__INTTYPE, CYREG_PICU3_INTTYPE2
+  24              	.set Pin_1__0__MASK, 0x04
+  25              	.set Pin_1__0__PC, CYREG_PRT3_PC2
+  26              	.set Pin_1__0__PORT, 3
+  27              	.set Pin_1__0__SHIFT, 2
+  28              	.set Pin_1__AG, CYREG_PRT3_AG
+  29              	.set Pin_1__AMUX, CYREG_PRT3_AMUX
+  30              	.set Pin_1__BIE, CYREG_PRT3_BIE
+  31              	.set Pin_1__BIT_MASK, CYREG_PRT3_BIT_MASK
+  32              	.set Pin_1__BYP, CYREG_PRT3_BYP
+  33              	.set Pin_1__CTL, CYREG_PRT3_CTL
+  34              	.set Pin_1__DM0, CYREG_PRT3_DM0
+  35              	.set Pin_1__DM1, CYREG_PRT3_DM1
+  36              	.set Pin_1__DM2, CYREG_PRT3_DM2
+  37              	.set Pin_1__DR, CYREG_PRT3_DR
+  38              	.set Pin_1__INP_DIS, CYREG_PRT3_INP_DIS
+  39              	.set Pin_1__INTTYPE_BASE, CYDEV_PICU_INTTYPE_PICU3_BASE
+  40              	.set Pin_1__LCD_COM_SEG, CYREG_PRT3_LCD_COM_SEG
+  41              	.set Pin_1__LCD_EN, CYREG_PRT3_LCD_EN
+  42              	.set Pin_1__MASK, 0x04
+  43              	.set Pin_1__PORT, 3
 ARM GAS  Generated_Source\PSoC5\CyBootAsmGnu.s 			page 190
 
 
-  44              	.set Pin_1__PRT, CYREG_PRT0_PRT
-  45              	.set Pin_1__PRTDSI__CAPS_SEL, CYREG_PRT0_CAPS_SEL
-  46              	.set Pin_1__PRTDSI__DBL_SYNC_IN, CYREG_PRT0_DBL_SYNC_IN
-  47              	.set Pin_1__PRTDSI__OE_SEL0, CYREG_PRT0_OE_SEL0
-  48              	.set Pin_1__PRTDSI__OE_SEL1, CYREG_PRT0_OE_SEL1
-  49              	.set Pin_1__PRTDSI__OUT_SEL0, CYREG_PRT0_OUT_SEL0
-  50              	.set Pin_1__PRTDSI__OUT_SEL1, CYREG_PRT0_OUT_SEL1
-  51              	.set Pin_1__PRTDSI__SYNC_OUT, CYREG_PRT0_SYNC_OUT
-  52              	.set Pin_1__PS, CYREG_PRT0_PS
-  53              	.set Pin_1__SHIFT, 3
-  54              	.set Pin_1__SLW, CYREG_PRT0_SLW
+  44              	.set Pin_1__PRT, CYREG_PRT3_PRT
+  45              	.set Pin_1__PRTDSI__CAPS_SEL, CYREG_PRT3_CAPS_SEL
+  46              	.set Pin_1__PRTDSI__DBL_SYNC_IN, CYREG_PRT3_DBL_SYNC_IN
+  47              	.set Pin_1__PRTDSI__OE_SEL0, CYREG_PRT3_OE_SEL0
+  48              	.set Pin_1__PRTDSI__OE_SEL1, CYREG_PRT3_OE_SEL1
+  49              	.set Pin_1__PRTDSI__OUT_SEL0, CYREG_PRT3_OUT_SEL0
+  50              	.set Pin_1__PRTDSI__OUT_SEL1, CYREG_PRT3_OUT_SEL1
+  51              	.set Pin_1__PRTDSI__SYNC_OUT, CYREG_PRT3_SYNC_OUT
+  52              	.set Pin_1__PS, CYREG_PRT3_PS
+  53              	.set Pin_1__SHIFT, 2
+  54              	.set Pin_1__SLW, CYREG_PRT3_SLW
   55              	
   56              	/* Pin_2 */
-  57              	.set Pin_2__0__INTTYPE, CYREG_PICU0_INTTYPE2
-  58              	.set Pin_2__0__MASK, 0x04
-  59              	.set Pin_2__0__PC, CYREG_PRT0_PC2
+  57              	.set Pin_2__0__INTTYPE, CYREG_PICU0_INTTYPE4
+  58              	.set Pin_2__0__MASK, 0x10
+  59              	.set Pin_2__0__PC, CYREG_PRT0_PC4
   60              	.set Pin_2__0__PORT, 0
-  61              	.set Pin_2__0__SHIFT, 2
+  61              	.set Pin_2__0__SHIFT, 4
   62              	.set Pin_2__AG, CYREG_PRT0_AG
   63              	.set Pin_2__AMUX, CYREG_PRT0_AMUX
   64              	.set Pin_2__BIE, CYREG_PRT0_BIE
@@ -11373,7 +11373,7 @@ ARM GAS  Generated_Source\PSoC5\CyBootAsmGnu.s 			page 1
   73              	.set Pin_2__INTTYPE_BASE, CYDEV_PICU_INTTYPE_PICU0_BASE
   74              	.set Pin_2__LCD_COM_SEG, CYREG_PRT0_LCD_COM_SEG
   75              	.set Pin_2__LCD_EN, CYREG_PRT0_LCD_EN
-  76              	.set Pin_2__MASK, 0x04
+  76              	.set Pin_2__MASK, 0x10
   77              	.set Pin_2__PORT, 0
   78              	.set Pin_2__PRT, CYREG_PRT0_PRT
   79              	.set Pin_2__PRTDSI__CAPS_SEL, CYREG_PRT0_CAPS_SEL
@@ -11384,89 +11384,89 @@ ARM GAS  Generated_Source\PSoC5\CyBootAsmGnu.s 			page 1
   84              	.set Pin_2__PRTDSI__OUT_SEL1, CYREG_PRT0_OUT_SEL1
   85              	.set Pin_2__PRTDSI__SYNC_OUT, CYREG_PRT0_SYNC_OUT
   86              	.set Pin_2__PS, CYREG_PRT0_PS
-  87              	.set Pin_2__SHIFT, 2
+  87              	.set Pin_2__SHIFT, 4
   88              	.set Pin_2__SLW, CYREG_PRT0_SLW
   89              	
   90              	/* Pin_3 */
-  91              	.set Pin_3__0__INTTYPE, CYREG_PICU0_INTTYPE6
-  92              	.set Pin_3__0__MASK, 0x40
-  93              	.set Pin_3__0__PC, CYREG_PRT0_PC6
-  94              	.set Pin_3__0__PORT, 0
-  95              	.set Pin_3__0__SHIFT, 6
-  96              	.set Pin_3__AG, CYREG_PRT0_AG
-  97              	.set Pin_3__AMUX, CYREG_PRT0_AMUX
-  98              	.set Pin_3__BIE, CYREG_PRT0_BIE
-  99              	.set Pin_3__BIT_MASK, CYREG_PRT0_BIT_MASK
- 100              	.set Pin_3__BYP, CYREG_PRT0_BYP
+  91              	.set Pin_3__0__INTTYPE, CYREG_PICU3_INTTYPE1
+  92              	.set Pin_3__0__MASK, 0x02
+  93              	.set Pin_3__0__PC, CYREG_PRT3_PC1
+  94              	.set Pin_3__0__PORT, 3
+  95              	.set Pin_3__0__SHIFT, 1
+  96              	.set Pin_3__AG, CYREG_PRT3_AG
+  97              	.set Pin_3__AMUX, CYREG_PRT3_AMUX
+  98              	.set Pin_3__BIE, CYREG_PRT3_BIE
+  99              	.set Pin_3__BIT_MASK, CYREG_PRT3_BIT_MASK
+ 100              	.set Pin_3__BYP, CYREG_PRT3_BYP
 ARM GAS  Generated_Source\PSoC5\CyBootAsmGnu.s 			page 191
 
 
- 101              	.set Pin_3__CTL, CYREG_PRT0_CTL
- 102              	.set Pin_3__DM0, CYREG_PRT0_DM0
- 103              	.set Pin_3__DM1, CYREG_PRT0_DM1
- 104              	.set Pin_3__DM2, CYREG_PRT0_DM2
- 105              	.set Pin_3__DR, CYREG_PRT0_DR
- 106              	.set Pin_3__INP_DIS, CYREG_PRT0_INP_DIS
- 107              	.set Pin_3__INTTYPE_BASE, CYDEV_PICU_INTTYPE_PICU0_BASE
- 108              	.set Pin_3__LCD_COM_SEG, CYREG_PRT0_LCD_COM_SEG
- 109              	.set Pin_3__LCD_EN, CYREG_PRT0_LCD_EN
- 110              	.set Pin_3__MASK, 0x40
- 111              	.set Pin_3__PORT, 0
- 112              	.set Pin_3__PRT, CYREG_PRT0_PRT
- 113              	.set Pin_3__PRTDSI__CAPS_SEL, CYREG_PRT0_CAPS_SEL
- 114              	.set Pin_3__PRTDSI__DBL_SYNC_IN, CYREG_PRT0_DBL_SYNC_IN
- 115              	.set Pin_3__PRTDSI__OE_SEL0, CYREG_PRT0_OE_SEL0
- 116              	.set Pin_3__PRTDSI__OE_SEL1, CYREG_PRT0_OE_SEL1
- 117              	.set Pin_3__PRTDSI__OUT_SEL0, CYREG_PRT0_OUT_SEL0
- 118              	.set Pin_3__PRTDSI__OUT_SEL1, CYREG_PRT0_OUT_SEL1
- 119              	.set Pin_3__PRTDSI__SYNC_OUT, CYREG_PRT0_SYNC_OUT
- 120              	.set Pin_3__PS, CYREG_PRT0_PS
- 121              	.set Pin_3__SHIFT, 6
- 122              	.set Pin_3__SLW, CYREG_PRT0_SLW
+ 101              	.set Pin_3__CTL, CYREG_PRT3_CTL
+ 102              	.set Pin_3__DM0, CYREG_PRT3_DM0
+ 103              	.set Pin_3__DM1, CYREG_PRT3_DM1
+ 104              	.set Pin_3__DM2, CYREG_PRT3_DM2
+ 105              	.set Pin_3__DR, CYREG_PRT3_DR
+ 106              	.set Pin_3__INP_DIS, CYREG_PRT3_INP_DIS
+ 107              	.set Pin_3__INTTYPE_BASE, CYDEV_PICU_INTTYPE_PICU3_BASE
+ 108              	.set Pin_3__LCD_COM_SEG, CYREG_PRT3_LCD_COM_SEG
+ 109              	.set Pin_3__LCD_EN, CYREG_PRT3_LCD_EN
+ 110              	.set Pin_3__MASK, 0x02
+ 111              	.set Pin_3__PORT, 3
+ 112              	.set Pin_3__PRT, CYREG_PRT3_PRT
+ 113              	.set Pin_3__PRTDSI__CAPS_SEL, CYREG_PRT3_CAPS_SEL
+ 114              	.set Pin_3__PRTDSI__DBL_SYNC_IN, CYREG_PRT3_DBL_SYNC_IN
+ 115              	.set Pin_3__PRTDSI__OE_SEL0, CYREG_PRT3_OE_SEL0
+ 116              	.set Pin_3__PRTDSI__OE_SEL1, CYREG_PRT3_OE_SEL1
+ 117              	.set Pin_3__PRTDSI__OUT_SEL0, CYREG_PRT3_OUT_SEL0
+ 118              	.set Pin_3__PRTDSI__OUT_SEL1, CYREG_PRT3_OUT_SEL1
+ 119              	.set Pin_3__PRTDSI__SYNC_OUT, CYREG_PRT3_SYNC_OUT
+ 120              	.set Pin_3__PS, CYREG_PRT3_PS
+ 121              	.set Pin_3__SHIFT, 1
+ 122              	.set Pin_3__SLW, CYREG_PRT3_SLW
  123              	
  124              	/* Pin_4 */
- 125              	.set Pin_4__0__INTTYPE, CYREG_PICU0_INTTYPE0
- 126              	.set Pin_4__0__MASK, 0x01
- 127              	.set Pin_4__0__PC, CYREG_PRT0_PC0
- 128              	.set Pin_4__0__PORT, 0
- 129              	.set Pin_4__0__SHIFT, 0
- 130              	.set Pin_4__AG, CYREG_PRT0_AG
- 131              	.set Pin_4__AMUX, CYREG_PRT0_AMUX
- 132              	.set Pin_4__BIE, CYREG_PRT0_BIE
- 133              	.set Pin_4__BIT_MASK, CYREG_PRT0_BIT_MASK
- 134              	.set Pin_4__BYP, CYREG_PRT0_BYP
- 135              	.set Pin_4__CTL, CYREG_PRT0_CTL
- 136              	.set Pin_4__DM0, CYREG_PRT0_DM0
- 137              	.set Pin_4__DM1, CYREG_PRT0_DM1
- 138              	.set Pin_4__DM2, CYREG_PRT0_DM2
- 139              	.set Pin_4__DR, CYREG_PRT0_DR
- 140              	.set Pin_4__INP_DIS, CYREG_PRT0_INP_DIS
- 141              	.set Pin_4__INTTYPE_BASE, CYDEV_PICU_INTTYPE_PICU0_BASE
- 142              	.set Pin_4__LCD_COM_SEG, CYREG_PRT0_LCD_COM_SEG
- 143              	.set Pin_4__LCD_EN, CYREG_PRT0_LCD_EN
- 144              	.set Pin_4__MASK, 0x01
- 145              	.set Pin_4__PORT, 0
- 146              	.set Pin_4__PRT, CYREG_PRT0_PRT
- 147              	.set Pin_4__PRTDSI__CAPS_SEL, CYREG_PRT0_CAPS_SEL
- 148              	.set Pin_4__PRTDSI__DBL_SYNC_IN, CYREG_PRT0_DBL_SYNC_IN
- 149              	.set Pin_4__PRTDSI__OE_SEL0, CYREG_PRT0_OE_SEL0
- 150              	.set Pin_4__PRTDSI__OE_SEL1, CYREG_PRT0_OE_SEL1
- 151              	.set Pin_4__PRTDSI__OUT_SEL0, CYREG_PRT0_OUT_SEL0
- 152              	.set Pin_4__PRTDSI__OUT_SEL1, CYREG_PRT0_OUT_SEL1
- 153              	.set Pin_4__PRTDSI__SYNC_OUT, CYREG_PRT0_SYNC_OUT
- 154              	.set Pin_4__PS, CYREG_PRT0_PS
- 155              	.set Pin_4__SHIFT, 0
- 156              	.set Pin_4__SLW, CYREG_PRT0_SLW
+ 125              	.set Pin_4__0__INTTYPE, CYREG_PICU1_INTTYPE7
+ 126              	.set Pin_4__0__MASK, 0x80
+ 127              	.set Pin_4__0__PC, CYREG_PRT1_PC7
+ 128              	.set Pin_4__0__PORT, 1
+ 129              	.set Pin_4__0__SHIFT, 7
+ 130              	.set Pin_4__AG, CYREG_PRT1_AG
+ 131              	.set Pin_4__AMUX, CYREG_PRT1_AMUX
+ 132              	.set Pin_4__BIE, CYREG_PRT1_BIE
+ 133              	.set Pin_4__BIT_MASK, CYREG_PRT1_BIT_MASK
+ 134              	.set Pin_4__BYP, CYREG_PRT1_BYP
+ 135              	.set Pin_4__CTL, CYREG_PRT1_CTL
+ 136              	.set Pin_4__DM0, CYREG_PRT1_DM0
+ 137              	.set Pin_4__DM1, CYREG_PRT1_DM1
+ 138              	.set Pin_4__DM2, CYREG_PRT1_DM2
+ 139              	.set Pin_4__DR, CYREG_PRT1_DR
+ 140              	.set Pin_4__INP_DIS, CYREG_PRT1_INP_DIS
+ 141              	.set Pin_4__INTTYPE_BASE, CYDEV_PICU_INTTYPE_PICU1_BASE
+ 142              	.set Pin_4__LCD_COM_SEG, CYREG_PRT1_LCD_COM_SEG
+ 143              	.set Pin_4__LCD_EN, CYREG_PRT1_LCD_EN
+ 144              	.set Pin_4__MASK, 0x80
+ 145              	.set Pin_4__PORT, 1
+ 146              	.set Pin_4__PRT, CYREG_PRT1_PRT
+ 147              	.set Pin_4__PRTDSI__CAPS_SEL, CYREG_PRT1_CAPS_SEL
+ 148              	.set Pin_4__PRTDSI__DBL_SYNC_IN, CYREG_PRT1_DBL_SYNC_IN
+ 149              	.set Pin_4__PRTDSI__OE_SEL0, CYREG_PRT1_OE_SEL0
+ 150              	.set Pin_4__PRTDSI__OE_SEL1, CYREG_PRT1_OE_SEL1
+ 151              	.set Pin_4__PRTDSI__OUT_SEL0, CYREG_PRT1_OUT_SEL0
+ 152              	.set Pin_4__PRTDSI__OUT_SEL1, CYREG_PRT1_OUT_SEL1
+ 153              	.set Pin_4__PRTDSI__SYNC_OUT, CYREG_PRT1_SYNC_OUT
+ 154              	.set Pin_4__PS, CYREG_PRT1_PS
+ 155              	.set Pin_4__SHIFT, 7
+ 156              	.set Pin_4__SLW, CYREG_PRT1_SLW
  157              	
 ARM GAS  Generated_Source\PSoC5\CyBootAsmGnu.s 			page 192
 
 
  158              	/* Pin_5 */
- 159              	.set Pin_5__0__INTTYPE, CYREG_PICU0_INTTYPE1
- 160              	.set Pin_5__0__MASK, 0x02
- 161              	.set Pin_5__0__PC, CYREG_PRT0_PC1
+ 159              	.set Pin_5__0__INTTYPE, CYREG_PICU0_INTTYPE3
+ 160              	.set Pin_5__0__MASK, 0x08
+ 161              	.set Pin_5__0__PC, CYREG_PRT0_PC3
  162              	.set Pin_5__0__PORT, 0
- 163              	.set Pin_5__0__SHIFT, 1
+ 163              	.set Pin_5__0__SHIFT, 3
  164              	.set Pin_5__AG, CYREG_PRT0_AG
  165              	.set Pin_5__AMUX, CYREG_PRT0_AMUX
  166              	.set Pin_5__BIE, CYREG_PRT0_BIE
@@ -11481,7 +11481,7 @@ ARM GAS  Generated_Source\PSoC5\CyBootAsmGnu.s 			page 1
  175              	.set Pin_5__INTTYPE_BASE, CYDEV_PICU_INTTYPE_PICU0_BASE
  176              	.set Pin_5__LCD_COM_SEG, CYREG_PRT0_LCD_COM_SEG
  177              	.set Pin_5__LCD_EN, CYREG_PRT0_LCD_EN
- 178              	.set Pin_5__MASK, 0x02
+ 178              	.set Pin_5__MASK, 0x08
  179              	.set Pin_5__PORT, 0
  180              	.set Pin_5__PRT, CYREG_PRT0_PRT
  181              	.set Pin_5__PRTDSI__CAPS_SEL, CYREG_PRT0_CAPS_SEL
@@ -11492,373 +11492,373 @@ ARM GAS  Generated_Source\PSoC5\CyBootAsmGnu.s 			page 1
  186              	.set Pin_5__PRTDSI__OUT_SEL1, CYREG_PRT0_OUT_SEL1
  187              	.set Pin_5__PRTDSI__SYNC_OUT, CYREG_PRT0_SYNC_OUT
  188              	.set Pin_5__PS, CYREG_PRT0_PS
- 189              	.set Pin_5__SHIFT, 1
+ 189              	.set Pin_5__SHIFT, 3
  190              	.set Pin_5__SLW, CYREG_PRT0_SLW
  191              	
  192              	/* Pin_6 */
- 193              	.set Pin_6__0__INTTYPE, CYREG_PICU3_INTTYPE2
- 194              	.set Pin_6__0__MASK, 0x04
- 195              	.set Pin_6__0__PC, CYREG_PRT3_PC2
- 196              	.set Pin_6__0__PORT, 3
- 197              	.set Pin_6__0__SHIFT, 2
- 198              	.set Pin_6__AG, CYREG_PRT3_AG
- 199              	.set Pin_6__AMUX, CYREG_PRT3_AMUX
- 200              	.set Pin_6__BIE, CYREG_PRT3_BIE
- 201              	.set Pin_6__BIT_MASK, CYREG_PRT3_BIT_MASK
- 202              	.set Pin_6__BYP, CYREG_PRT3_BYP
- 203              	.set Pin_6__CTL, CYREG_PRT3_CTL
- 204              	.set Pin_6__DM0, CYREG_PRT3_DM0
- 205              	.set Pin_6__DM1, CYREG_PRT3_DM1
- 206              	.set Pin_6__DM2, CYREG_PRT3_DM2
- 207              	.set Pin_6__DR, CYREG_PRT3_DR
- 208              	.set Pin_6__INP_DIS, CYREG_PRT3_INP_DIS
- 209              	.set Pin_6__INTTYPE_BASE, CYDEV_PICU_INTTYPE_PICU3_BASE
- 210              	.set Pin_6__LCD_COM_SEG, CYREG_PRT3_LCD_COM_SEG
- 211              	.set Pin_6__LCD_EN, CYREG_PRT3_LCD_EN
- 212              	.set Pin_6__MASK, 0x04
- 213              	.set Pin_6__PORT, 3
- 214              	.set Pin_6__PRT, CYREG_PRT3_PRT
+ 193              	.set Pin_6__0__INTTYPE, CYREG_PICU1_INTTYPE0
+ 194              	.set Pin_6__0__MASK, 0x01
+ 195              	.set Pin_6__0__PC, CYREG_PRT1_PC0
+ 196              	.set Pin_6__0__PORT, 1
+ 197              	.set Pin_6__0__SHIFT, 0
+ 198              	.set Pin_6__AG, CYREG_PRT1_AG
+ 199              	.set Pin_6__AMUX, CYREG_PRT1_AMUX
+ 200              	.set Pin_6__BIE, CYREG_PRT1_BIE
+ 201              	.set Pin_6__BIT_MASK, CYREG_PRT1_BIT_MASK
+ 202              	.set Pin_6__BYP, CYREG_PRT1_BYP
+ 203              	.set Pin_6__CTL, CYREG_PRT1_CTL
+ 204              	.set Pin_6__DM0, CYREG_PRT1_DM0
+ 205              	.set Pin_6__DM1, CYREG_PRT1_DM1
+ 206              	.set Pin_6__DM2, CYREG_PRT1_DM2
+ 207              	.set Pin_6__DR, CYREG_PRT1_DR
+ 208              	.set Pin_6__INP_DIS, CYREG_PRT1_INP_DIS
+ 209              	.set Pin_6__INTTYPE_BASE, CYDEV_PICU_INTTYPE_PICU1_BASE
+ 210              	.set Pin_6__LCD_COM_SEG, CYREG_PRT1_LCD_COM_SEG
+ 211              	.set Pin_6__LCD_EN, CYREG_PRT1_LCD_EN
+ 212              	.set Pin_6__MASK, 0x01
+ 213              	.set Pin_6__PORT, 1
+ 214              	.set Pin_6__PRT, CYREG_PRT1_PRT
 ARM GAS  Generated_Source\PSoC5\CyBootAsmGnu.s 			page 193
 
 
- 215              	.set Pin_6__PRTDSI__CAPS_SEL, CYREG_PRT3_CAPS_SEL
- 216              	.set Pin_6__PRTDSI__DBL_SYNC_IN, CYREG_PRT3_DBL_SYNC_IN
- 217              	.set Pin_6__PRTDSI__OE_SEL0, CYREG_PRT3_OE_SEL0
- 218              	.set Pin_6__PRTDSI__OE_SEL1, CYREG_PRT3_OE_SEL1
- 219              	.set Pin_6__PRTDSI__OUT_SEL0, CYREG_PRT3_OUT_SEL0
- 220              	.set Pin_6__PRTDSI__OUT_SEL1, CYREG_PRT3_OUT_SEL1
- 221              	.set Pin_6__PRTDSI__SYNC_OUT, CYREG_PRT3_SYNC_OUT
- 222              	.set Pin_6__PS, CYREG_PRT3_PS
- 223              	.set Pin_6__SHIFT, 2
- 224              	.set Pin_6__SLW, CYREG_PRT3_SLW
+ 215              	.set Pin_6__PRTDSI__CAPS_SEL, CYREG_PRT1_CAPS_SEL
+ 216              	.set Pin_6__PRTDSI__DBL_SYNC_IN, CYREG_PRT1_DBL_SYNC_IN
+ 217              	.set Pin_6__PRTDSI__OE_SEL0, CYREG_PRT1_OE_SEL0
+ 218              	.set Pin_6__PRTDSI__OE_SEL1, CYREG_PRT1_OE_SEL1
+ 219              	.set Pin_6__PRTDSI__OUT_SEL0, CYREG_PRT1_OUT_SEL0
+ 220              	.set Pin_6__PRTDSI__OUT_SEL1, CYREG_PRT1_OUT_SEL1
+ 221              	.set Pin_6__PRTDSI__SYNC_OUT, CYREG_PRT1_SYNC_OUT
+ 222              	.set Pin_6__PS, CYREG_PRT1_PS
+ 223              	.set Pin_6__SHIFT, 0
+ 224              	.set Pin_6__SLW, CYREG_PRT1_SLW
  225              	
  226              	/* Pin_7 */
- 227              	.set Pin_7__0__INTTYPE, CYREG_PICU3_INTTYPE3
- 228              	.set Pin_7__0__MASK, 0x08
- 229              	.set Pin_7__0__PC, CYREG_PRT3_PC3
- 230              	.set Pin_7__0__PORT, 3
- 231              	.set Pin_7__0__SHIFT, 3
- 232              	.set Pin_7__AG, CYREG_PRT3_AG
- 233              	.set Pin_7__AMUX, CYREG_PRT3_AMUX
- 234              	.set Pin_7__BIE, CYREG_PRT3_BIE
- 235              	.set Pin_7__BIT_MASK, CYREG_PRT3_BIT_MASK
- 236              	.set Pin_7__BYP, CYREG_PRT3_BYP
- 237              	.set Pin_7__CTL, CYREG_PRT3_CTL
- 238              	.set Pin_7__DM0, CYREG_PRT3_DM0
- 239              	.set Pin_7__DM1, CYREG_PRT3_DM1
- 240              	.set Pin_7__DM2, CYREG_PRT3_DM2
- 241              	.set Pin_7__DR, CYREG_PRT3_DR
- 242              	.set Pin_7__INP_DIS, CYREG_PRT3_INP_DIS
- 243              	.set Pin_7__INTTYPE_BASE, CYDEV_PICU_INTTYPE_PICU3_BASE
- 244              	.set Pin_7__LCD_COM_SEG, CYREG_PRT3_LCD_COM_SEG
- 245              	.set Pin_7__LCD_EN, CYREG_PRT3_LCD_EN
- 246              	.set Pin_7__MASK, 0x08
- 247              	.set Pin_7__PORT, 3
- 248              	.set Pin_7__PRT, CYREG_PRT3_PRT
- 249              	.set Pin_7__PRTDSI__CAPS_SEL, CYREG_PRT3_CAPS_SEL
- 250              	.set Pin_7__PRTDSI__DBL_SYNC_IN, CYREG_PRT3_DBL_SYNC_IN
- 251              	.set Pin_7__PRTDSI__OE_SEL0, CYREG_PRT3_OE_SEL0
- 252              	.set Pin_7__PRTDSI__OE_SEL1, CYREG_PRT3_OE_SEL1
- 253              	.set Pin_7__PRTDSI__OUT_SEL0, CYREG_PRT3_OUT_SEL0
- 254              	.set Pin_7__PRTDSI__OUT_SEL1, CYREG_PRT3_OUT_SEL1
- 255              	.set Pin_7__PRTDSI__SYNC_OUT, CYREG_PRT3_SYNC_OUT
- 256              	.set Pin_7__PS, CYREG_PRT3_PS
- 257              	.set Pin_7__SHIFT, 3
- 258              	.set Pin_7__SLW, CYREG_PRT3_SLW
+ 227              	.set Pin_7__0__INTTYPE, CYREG_PICU2_INTTYPE5
+ 228              	.set Pin_7__0__MASK, 0x20
+ 229              	.set Pin_7__0__PC, CYREG_PRT2_PC5
+ 230              	.set Pin_7__0__PORT, 2
+ 231              	.set Pin_7__0__SHIFT, 5
+ 232              	.set Pin_7__AG, CYREG_PRT2_AG
+ 233              	.set Pin_7__AMUX, CYREG_PRT2_AMUX
+ 234              	.set Pin_7__BIE, CYREG_PRT2_BIE
+ 235              	.set Pin_7__BIT_MASK, CYREG_PRT2_BIT_MASK
+ 236              	.set Pin_7__BYP, CYREG_PRT2_BYP
+ 237              	.set Pin_7__CTL, CYREG_PRT2_CTL
+ 238              	.set Pin_7__DM0, CYREG_PRT2_DM0
+ 239              	.set Pin_7__DM1, CYREG_PRT2_DM1
+ 240              	.set Pin_7__DM2, CYREG_PRT2_DM2
+ 241              	.set Pin_7__DR, CYREG_PRT2_DR
+ 242              	.set Pin_7__INP_DIS, CYREG_PRT2_INP_DIS
+ 243              	.set Pin_7__INTTYPE_BASE, CYDEV_PICU_INTTYPE_PICU2_BASE
+ 244              	.set Pin_7__LCD_COM_SEG, CYREG_PRT2_LCD_COM_SEG
+ 245              	.set Pin_7__LCD_EN, CYREG_PRT2_LCD_EN
+ 246              	.set Pin_7__MASK, 0x20
+ 247              	.set Pin_7__PORT, 2
+ 248              	.set Pin_7__PRT, CYREG_PRT2_PRT
+ 249              	.set Pin_7__PRTDSI__CAPS_SEL, CYREG_PRT2_CAPS_SEL
+ 250              	.set Pin_7__PRTDSI__DBL_SYNC_IN, CYREG_PRT2_DBL_SYNC_IN
+ 251              	.set Pin_7__PRTDSI__OE_SEL0, CYREG_PRT2_OE_SEL0
+ 252              	.set Pin_7__PRTDSI__OE_SEL1, CYREG_PRT2_OE_SEL1
+ 253              	.set Pin_7__PRTDSI__OUT_SEL0, CYREG_PRT2_OUT_SEL0
+ 254              	.set Pin_7__PRTDSI__OUT_SEL1, CYREG_PRT2_OUT_SEL1
+ 255              	.set Pin_7__PRTDSI__SYNC_OUT, CYREG_PRT2_SYNC_OUT
+ 256              	.set Pin_7__PS, CYREG_PRT2_PS
+ 257              	.set Pin_7__SHIFT, 5
+ 258              	.set Pin_7__SLW, CYREG_PRT2_SLW
  259              	
  260              	/* Pin_8 */
- 261              	.set Pin_8__0__INTTYPE, CYREG_PICU3_INTTYPE4
- 262              	.set Pin_8__0__MASK, 0x10
- 263              	.set Pin_8__0__PC, CYREG_PRT3_PC4
- 264              	.set Pin_8__0__PORT, 3
- 265              	.set Pin_8__0__SHIFT, 4
- 266              	.set Pin_8__AG, CYREG_PRT3_AG
- 267              	.set Pin_8__AMUX, CYREG_PRT3_AMUX
- 268              	.set Pin_8__BIE, CYREG_PRT3_BIE
- 269              	.set Pin_8__BIT_MASK, CYREG_PRT3_BIT_MASK
- 270              	.set Pin_8__BYP, CYREG_PRT3_BYP
- 271              	.set Pin_8__CTL, CYREG_PRT3_CTL
+ 261              	.set Pin_8__0__INTTYPE, CYREG_PICU1_INTTYPE6
+ 262              	.set Pin_8__0__MASK, 0x40
+ 263              	.set Pin_8__0__PC, CYREG_PRT1_PC6
+ 264              	.set Pin_8__0__PORT, 1
+ 265              	.set Pin_8__0__SHIFT, 6
+ 266              	.set Pin_8__AG, CYREG_PRT1_AG
+ 267              	.set Pin_8__AMUX, CYREG_PRT1_AMUX
+ 268              	.set Pin_8__BIE, CYREG_PRT1_BIE
+ 269              	.set Pin_8__BIT_MASK, CYREG_PRT1_BIT_MASK
+ 270              	.set Pin_8__BYP, CYREG_PRT1_BYP
+ 271              	.set Pin_8__CTL, CYREG_PRT1_CTL
 ARM GAS  Generated_Source\PSoC5\CyBootAsmGnu.s 			page 194
 
 
- 272              	.set Pin_8__DM0, CYREG_PRT3_DM0
- 273              	.set Pin_8__DM1, CYREG_PRT3_DM1
- 274              	.set Pin_8__DM2, CYREG_PRT3_DM2
- 275              	.set Pin_8__DR, CYREG_PRT3_DR
- 276              	.set Pin_8__INP_DIS, CYREG_PRT3_INP_DIS
- 277              	.set Pin_8__INTTYPE_BASE, CYDEV_PICU_INTTYPE_PICU3_BASE
- 278              	.set Pin_8__LCD_COM_SEG, CYREG_PRT3_LCD_COM_SEG
- 279              	.set Pin_8__LCD_EN, CYREG_PRT3_LCD_EN
- 280              	.set Pin_8__MASK, 0x10
- 281              	.set Pin_8__PORT, 3
- 282              	.set Pin_8__PRT, CYREG_PRT3_PRT
- 283              	.set Pin_8__PRTDSI__CAPS_SEL, CYREG_PRT3_CAPS_SEL
- 284              	.set Pin_8__PRTDSI__DBL_SYNC_IN, CYREG_PRT3_DBL_SYNC_IN
- 285              	.set Pin_8__PRTDSI__OE_SEL0, CYREG_PRT3_OE_SEL0
- 286              	.set Pin_8__PRTDSI__OE_SEL1, CYREG_PRT3_OE_SEL1
- 287              	.set Pin_8__PRTDSI__OUT_SEL0, CYREG_PRT3_OUT_SEL0
- 288              	.set Pin_8__PRTDSI__OUT_SEL1, CYREG_PRT3_OUT_SEL1
- 289              	.set Pin_8__PRTDSI__SYNC_OUT, CYREG_PRT3_SYNC_OUT
- 290              	.set Pin_8__PS, CYREG_PRT3_PS
- 291              	.set Pin_8__SHIFT, 4
- 292              	.set Pin_8__SLW, CYREG_PRT3_SLW
+ 272              	.set Pin_8__DM0, CYREG_PRT1_DM0
+ 273              	.set Pin_8__DM1, CYREG_PRT1_DM1
+ 274              	.set Pin_8__DM2, CYREG_PRT1_DM2
+ 275              	.set Pin_8__DR, CYREG_PRT1_DR
+ 276              	.set Pin_8__INP_DIS, CYREG_PRT1_INP_DIS
+ 277              	.set Pin_8__INTTYPE_BASE, CYDEV_PICU_INTTYPE_PICU1_BASE
+ 278              	.set Pin_8__LCD_COM_SEG, CYREG_PRT1_LCD_COM_SEG
+ 279              	.set Pin_8__LCD_EN, CYREG_PRT1_LCD_EN
+ 280              	.set Pin_8__MASK, 0x40
+ 281              	.set Pin_8__PORT, 1
+ 282              	.set Pin_8__PRT, CYREG_PRT1_PRT
+ 283              	.set Pin_8__PRTDSI__CAPS_SEL, CYREG_PRT1_CAPS_SEL
+ 284              	.set Pin_8__PRTDSI__DBL_SYNC_IN, CYREG_PRT1_DBL_SYNC_IN
+ 285              	.set Pin_8__PRTDSI__OE_SEL0, CYREG_PRT1_OE_SEL0
+ 286              	.set Pin_8__PRTDSI__OE_SEL1, CYREG_PRT1_OE_SEL1
+ 287              	.set Pin_8__PRTDSI__OUT_SEL0, CYREG_PRT1_OUT_SEL0
+ 288              	.set Pin_8__PRTDSI__OUT_SEL1, CYREG_PRT1_OUT_SEL1
+ 289              	.set Pin_8__PRTDSI__SYNC_OUT, CYREG_PRT1_SYNC_OUT
+ 290              	.set Pin_8__PS, CYREG_PRT1_PS
+ 291              	.set Pin_8__SHIFT, 6
+ 292              	.set Pin_8__SLW, CYREG_PRT1_SLW
  293              	
  294              	/* Pin_9 */
- 295              	.set Pin_9__0__INTTYPE, CYREG_PICU3_INTTYPE5
- 296              	.set Pin_9__0__MASK, 0x20
- 297              	.set Pin_9__0__PC, CYREG_PRT3_PC5
- 298              	.set Pin_9__0__PORT, 3
- 299              	.set Pin_9__0__SHIFT, 5
- 300              	.set Pin_9__AG, CYREG_PRT3_AG
- 301              	.set Pin_9__AMUX, CYREG_PRT3_AMUX
- 302              	.set Pin_9__BIE, CYREG_PRT3_BIE
- 303              	.set Pin_9__BIT_MASK, CYREG_PRT3_BIT_MASK
- 304              	.set Pin_9__BYP, CYREG_PRT3_BYP
- 305              	.set Pin_9__CTL, CYREG_PRT3_CTL
- 306              	.set Pin_9__DM0, CYREG_PRT3_DM0
- 307              	.set Pin_9__DM1, CYREG_PRT3_DM1
- 308              	.set Pin_9__DM2, CYREG_PRT3_DM2
- 309              	.set Pin_9__DR, CYREG_PRT3_DR
- 310              	.set Pin_9__INP_DIS, CYREG_PRT3_INP_DIS
- 311              	.set Pin_9__INTTYPE_BASE, CYDEV_PICU_INTTYPE_PICU3_BASE
- 312              	.set Pin_9__LCD_COM_SEG, CYREG_PRT3_LCD_COM_SEG
- 313              	.set Pin_9__LCD_EN, CYREG_PRT3_LCD_EN
- 314              	.set Pin_9__MASK, 0x20
- 315              	.set Pin_9__PORT, 3
- 316              	.set Pin_9__PRT, CYREG_PRT3_PRT
- 317              	.set Pin_9__PRTDSI__CAPS_SEL, CYREG_PRT3_CAPS_SEL
- 318              	.set Pin_9__PRTDSI__DBL_SYNC_IN, CYREG_PRT3_DBL_SYNC_IN
- 319              	.set Pin_9__PRTDSI__OE_SEL0, CYREG_PRT3_OE_SEL0
- 320              	.set Pin_9__PRTDSI__OE_SEL1, CYREG_PRT3_OE_SEL1
- 321              	.set Pin_9__PRTDSI__OUT_SEL0, CYREG_PRT3_OUT_SEL0
- 322              	.set Pin_9__PRTDSI__OUT_SEL1, CYREG_PRT3_OUT_SEL1
- 323              	.set Pin_9__PRTDSI__SYNC_OUT, CYREG_PRT3_SYNC_OUT
- 324              	.set Pin_9__PS, CYREG_PRT3_PS
- 325              	.set Pin_9__SHIFT, 5
- 326              	.set Pin_9__SLW, CYREG_PRT3_SLW
+ 295              	.set Pin_9__0__INTTYPE, CYREG_PICU1_INTTYPE4
+ 296              	.set Pin_9__0__MASK, 0x10
+ 297              	.set Pin_9__0__PC, CYREG_PRT1_PC4
+ 298              	.set Pin_9__0__PORT, 1
+ 299              	.set Pin_9__0__SHIFT, 4
+ 300              	.set Pin_9__AG, CYREG_PRT1_AG
+ 301              	.set Pin_9__AMUX, CYREG_PRT1_AMUX
+ 302              	.set Pin_9__BIE, CYREG_PRT1_BIE
+ 303              	.set Pin_9__BIT_MASK, CYREG_PRT1_BIT_MASK
+ 304              	.set Pin_9__BYP, CYREG_PRT1_BYP
+ 305              	.set Pin_9__CTL, CYREG_PRT1_CTL
+ 306              	.set Pin_9__DM0, CYREG_PRT1_DM0
+ 307              	.set Pin_9__DM1, CYREG_PRT1_DM1
+ 308              	.set Pin_9__DM2, CYREG_PRT1_DM2
+ 309              	.set Pin_9__DR, CYREG_PRT1_DR
+ 310              	.set Pin_9__INP_DIS, CYREG_PRT1_INP_DIS
+ 311              	.set Pin_9__INTTYPE_BASE, CYDEV_PICU_INTTYPE_PICU1_BASE
+ 312              	.set Pin_9__LCD_COM_SEG, CYREG_PRT1_LCD_COM_SEG
+ 313              	.set Pin_9__LCD_EN, CYREG_PRT1_LCD_EN
+ 314              	.set Pin_9__MASK, 0x10
+ 315              	.set Pin_9__PORT, 1
+ 316              	.set Pin_9__PRT, CYREG_PRT1_PRT
+ 317              	.set Pin_9__PRTDSI__CAPS_SEL, CYREG_PRT1_CAPS_SEL
+ 318              	.set Pin_9__PRTDSI__DBL_SYNC_IN, CYREG_PRT1_DBL_SYNC_IN
+ 319              	.set Pin_9__PRTDSI__OE_SEL0, CYREG_PRT1_OE_SEL0
+ 320              	.set Pin_9__PRTDSI__OE_SEL1, CYREG_PRT1_OE_SEL1
+ 321              	.set Pin_9__PRTDSI__OUT_SEL0, CYREG_PRT1_OUT_SEL0
+ 322              	.set Pin_9__PRTDSI__OUT_SEL1, CYREG_PRT1_OUT_SEL1
+ 323              	.set Pin_9__PRTDSI__SYNC_OUT, CYREG_PRT1_SYNC_OUT
+ 324              	.set Pin_9__PS, CYREG_PRT1_PS
+ 325              	.set Pin_9__SHIFT, 4
+ 326              	.set Pin_9__SLW, CYREG_PRT1_SLW
  327              	
  328              	/* Pin_10 */
 ARM GAS  Generated_Source\PSoC5\CyBootAsmGnu.s 			page 195
 
 
- 329              	.set Pin_10__0__INTTYPE, CYREG_PICU3_INTTYPE6
- 330              	.set Pin_10__0__MASK, 0x40
- 331              	.set Pin_10__0__PC, CYREG_PRT3_PC6
- 332              	.set Pin_10__0__PORT, 3
- 333              	.set Pin_10__0__SHIFT, 6
- 334              	.set Pin_10__AG, CYREG_PRT3_AG
- 335              	.set Pin_10__AMUX, CYREG_PRT3_AMUX
- 336              	.set Pin_10__BIE, CYREG_PRT3_BIE
- 337              	.set Pin_10__BIT_MASK, CYREG_PRT3_BIT_MASK
- 338              	.set Pin_10__BYP, CYREG_PRT3_BYP
- 339              	.set Pin_10__CTL, CYREG_PRT3_CTL
- 340              	.set Pin_10__DM0, CYREG_PRT3_DM0
- 341              	.set Pin_10__DM1, CYREG_PRT3_DM1
- 342              	.set Pin_10__DM2, CYREG_PRT3_DM2
- 343              	.set Pin_10__DR, CYREG_PRT3_DR
- 344              	.set Pin_10__INP_DIS, CYREG_PRT3_INP_DIS
- 345              	.set Pin_10__INTTYPE_BASE, CYDEV_PICU_INTTYPE_PICU3_BASE
- 346              	.set Pin_10__LCD_COM_SEG, CYREG_PRT3_LCD_COM_SEG
- 347              	.set Pin_10__LCD_EN, CYREG_PRT3_LCD_EN
- 348              	.set Pin_10__MASK, 0x40
- 349              	.set Pin_10__PORT, 3
- 350              	.set Pin_10__PRT, CYREG_PRT3_PRT
- 351              	.set Pin_10__PRTDSI__CAPS_SEL, CYREG_PRT3_CAPS_SEL
- 352              	.set Pin_10__PRTDSI__DBL_SYNC_IN, CYREG_PRT3_DBL_SYNC_IN
- 353              	.set Pin_10__PRTDSI__OE_SEL0, CYREG_PRT3_OE_SEL0
- 354              	.set Pin_10__PRTDSI__OE_SEL1, CYREG_PRT3_OE_SEL1
- 355              	.set Pin_10__PRTDSI__OUT_SEL0, CYREG_PRT3_OUT_SEL0
- 356              	.set Pin_10__PRTDSI__OUT_SEL1, CYREG_PRT3_OUT_SEL1
- 357              	.set Pin_10__PRTDSI__SYNC_OUT, CYREG_PRT3_SYNC_OUT
- 358              	.set Pin_10__PS, CYREG_PRT3_PS
- 359              	.set Pin_10__SHIFT, 6
- 360              	.set Pin_10__SLW, CYREG_PRT3_SLW
+ 329              	.set Pin_10__0__INTTYPE, CYREG_PICU0_INTTYPE2
+ 330              	.set Pin_10__0__MASK, 0x04
+ 331              	.set Pin_10__0__PC, CYREG_PRT0_PC2
+ 332              	.set Pin_10__0__PORT, 0
+ 333              	.set Pin_10__0__SHIFT, 2
+ 334              	.set Pin_10__AG, CYREG_PRT0_AG
+ 335              	.set Pin_10__AMUX, CYREG_PRT0_AMUX
+ 336              	.set Pin_10__BIE, CYREG_PRT0_BIE
+ 337              	.set Pin_10__BIT_MASK, CYREG_PRT0_BIT_MASK
+ 338              	.set Pin_10__BYP, CYREG_PRT0_BYP
+ 339              	.set Pin_10__CTL, CYREG_PRT0_CTL
+ 340              	.set Pin_10__DM0, CYREG_PRT0_DM0
+ 341              	.set Pin_10__DM1, CYREG_PRT0_DM1
+ 342              	.set Pin_10__DM2, CYREG_PRT0_DM2
+ 343              	.set Pin_10__DR, CYREG_PRT0_DR
+ 344              	.set Pin_10__INP_DIS, CYREG_PRT0_INP_DIS
+ 345              	.set Pin_10__INTTYPE_BASE, CYDEV_PICU_INTTYPE_PICU0_BASE
+ 346              	.set Pin_10__LCD_COM_SEG, CYREG_PRT0_LCD_COM_SEG
+ 347              	.set Pin_10__LCD_EN, CYREG_PRT0_LCD_EN
+ 348              	.set Pin_10__MASK, 0x04
+ 349              	.set Pin_10__PORT, 0
+ 350              	.set Pin_10__PRT, CYREG_PRT0_PRT
+ 351              	.set Pin_10__PRTDSI__CAPS_SEL, CYREG_PRT0_CAPS_SEL
+ 352              	.set Pin_10__PRTDSI__DBL_SYNC_IN, CYREG_PRT0_DBL_SYNC_IN
+ 353              	.set Pin_10__PRTDSI__OE_SEL0, CYREG_PRT0_OE_SEL0
+ 354              	.set Pin_10__PRTDSI__OE_SEL1, CYREG_PRT0_OE_SEL1
+ 355              	.set Pin_10__PRTDSI__OUT_SEL0, CYREG_PRT0_OUT_SEL0
+ 356              	.set Pin_10__PRTDSI__OUT_SEL1, CYREG_PRT0_OUT_SEL1
+ 357              	.set Pin_10__PRTDSI__SYNC_OUT, CYREG_PRT0_SYNC_OUT
+ 358              	.set Pin_10__PS, CYREG_PRT0_PS
+ 359              	.set Pin_10__SHIFT, 2
+ 360              	.set Pin_10__SLW, CYREG_PRT0_SLW
  361              	
  362              	/* Pin_11 */
- 363              	.set Pin_11__0__INTTYPE, CYREG_PICU3_INTTYPE7
- 364              	.set Pin_11__0__MASK, 0x80
- 365              	.set Pin_11__0__PC, CYREG_PRT3_PC7
- 366              	.set Pin_11__0__PORT, 3
- 367              	.set Pin_11__0__SHIFT, 7
- 368              	.set Pin_11__AG, CYREG_PRT3_AG
- 369              	.set Pin_11__AMUX, CYREG_PRT3_AMUX
- 370              	.set Pin_11__BIE, CYREG_PRT3_BIE
- 371              	.set Pin_11__BIT_MASK, CYREG_PRT3_BIT_MASK
- 372              	.set Pin_11__BYP, CYREG_PRT3_BYP
- 373              	.set Pin_11__CTL, CYREG_PRT3_CTL
- 374              	.set Pin_11__DM0, CYREG_PRT3_DM0
- 375              	.set Pin_11__DM1, CYREG_PRT3_DM1
- 376              	.set Pin_11__DM2, CYREG_PRT3_DM2
- 377              	.set Pin_11__DR, CYREG_PRT3_DR
- 378              	.set Pin_11__INP_DIS, CYREG_PRT3_INP_DIS
- 379              	.set Pin_11__INTTYPE_BASE, CYDEV_PICU_INTTYPE_PICU3_BASE
- 380              	.set Pin_11__LCD_COM_SEG, CYREG_PRT3_LCD_COM_SEG
- 381              	.set Pin_11__LCD_EN, CYREG_PRT3_LCD_EN
- 382              	.set Pin_11__MASK, 0x80
- 383              	.set Pin_11__PORT, 3
- 384              	.set Pin_11__PRT, CYREG_PRT3_PRT
- 385              	.set Pin_11__PRTDSI__CAPS_SEL, CYREG_PRT3_CAPS_SEL
+ 363              	.set Pin_11__0__INTTYPE, CYREG_PICU2_INTTYPE3
+ 364              	.set Pin_11__0__MASK, 0x08
+ 365              	.set Pin_11__0__PC, CYREG_PRT2_PC3
+ 366              	.set Pin_11__0__PORT, 2
+ 367              	.set Pin_11__0__SHIFT, 3
+ 368              	.set Pin_11__AG, CYREG_PRT2_AG
+ 369              	.set Pin_11__AMUX, CYREG_PRT2_AMUX
+ 370              	.set Pin_11__BIE, CYREG_PRT2_BIE
+ 371              	.set Pin_11__BIT_MASK, CYREG_PRT2_BIT_MASK
+ 372              	.set Pin_11__BYP, CYREG_PRT2_BYP
+ 373              	.set Pin_11__CTL, CYREG_PRT2_CTL
+ 374              	.set Pin_11__DM0, CYREG_PRT2_DM0
+ 375              	.set Pin_11__DM1, CYREG_PRT2_DM1
+ 376              	.set Pin_11__DM2, CYREG_PRT2_DM2
+ 377              	.set Pin_11__DR, CYREG_PRT2_DR
+ 378              	.set Pin_11__INP_DIS, CYREG_PRT2_INP_DIS
+ 379              	.set Pin_11__INTTYPE_BASE, CYDEV_PICU_INTTYPE_PICU2_BASE
+ 380              	.set Pin_11__LCD_COM_SEG, CYREG_PRT2_LCD_COM_SEG
+ 381              	.set Pin_11__LCD_EN, CYREG_PRT2_LCD_EN
+ 382              	.set Pin_11__MASK, 0x08
+ 383              	.set Pin_11__PORT, 2
+ 384              	.set Pin_11__PRT, CYREG_PRT2_PRT
+ 385              	.set Pin_11__PRTDSI__CAPS_SEL, CYREG_PRT2_CAPS_SEL
 ARM GAS  Generated_Source\PSoC5\CyBootAsmGnu.s 			page 196
 
 
- 386              	.set Pin_11__PRTDSI__DBL_SYNC_IN, CYREG_PRT3_DBL_SYNC_IN
- 387              	.set Pin_11__PRTDSI__OE_SEL0, CYREG_PRT3_OE_SEL0
- 388              	.set Pin_11__PRTDSI__OE_SEL1, CYREG_PRT3_OE_SEL1
- 389              	.set Pin_11__PRTDSI__OUT_SEL0, CYREG_PRT3_OUT_SEL0
- 390              	.set Pin_11__PRTDSI__OUT_SEL1, CYREG_PRT3_OUT_SEL1
- 391              	.set Pin_11__PRTDSI__SYNC_OUT, CYREG_PRT3_SYNC_OUT
- 392              	.set Pin_11__PS, CYREG_PRT3_PS
- 393              	.set Pin_11__SHIFT, 7
- 394              	.set Pin_11__SLW, CYREG_PRT3_SLW
+ 386              	.set Pin_11__PRTDSI__DBL_SYNC_IN, CYREG_PRT2_DBL_SYNC_IN
+ 387              	.set Pin_11__PRTDSI__OE_SEL0, CYREG_PRT2_OE_SEL0
+ 388              	.set Pin_11__PRTDSI__OE_SEL1, CYREG_PRT2_OE_SEL1
+ 389              	.set Pin_11__PRTDSI__OUT_SEL0, CYREG_PRT2_OUT_SEL0
+ 390              	.set Pin_11__PRTDSI__OUT_SEL1, CYREG_PRT2_OUT_SEL1
+ 391              	.set Pin_11__PRTDSI__SYNC_OUT, CYREG_PRT2_SYNC_OUT
+ 392              	.set Pin_11__PS, CYREG_PRT2_PS
+ 393              	.set Pin_11__SHIFT, 3
+ 394              	.set Pin_11__SLW, CYREG_PRT2_SLW
  395              	
  396              	/* Pin_12 */
- 397              	.set Pin_12__0__INTTYPE, CYREG_PICU2_INTTYPE7
+ 397              	.set Pin_12__0__INTTYPE, CYREG_PICU3_INTTYPE7
  398              	.set Pin_12__0__MASK, 0x80
- 399              	.set Pin_12__0__PC, CYREG_PRT2_PC7
- 400              	.set Pin_12__0__PORT, 2
+ 399              	.set Pin_12__0__PC, CYREG_PRT3_PC7
+ 400              	.set Pin_12__0__PORT, 3
  401              	.set Pin_12__0__SHIFT, 7
- 402              	.set Pin_12__AG, CYREG_PRT2_AG
- 403              	.set Pin_12__AMUX, CYREG_PRT2_AMUX
- 404              	.set Pin_12__BIE, CYREG_PRT2_BIE
- 405              	.set Pin_12__BIT_MASK, CYREG_PRT2_BIT_MASK
- 406              	.set Pin_12__BYP, CYREG_PRT2_BYP
- 407              	.set Pin_12__CTL, CYREG_PRT2_CTL
- 408              	.set Pin_12__DM0, CYREG_PRT2_DM0
- 409              	.set Pin_12__DM1, CYREG_PRT2_DM1
- 410              	.set Pin_12__DM2, CYREG_PRT2_DM2
- 411              	.set Pin_12__DR, CYREG_PRT2_DR
- 412              	.set Pin_12__INP_DIS, CYREG_PRT2_INP_DIS
- 413              	.set Pin_12__INTTYPE_BASE, CYDEV_PICU_INTTYPE_PICU2_BASE
- 414              	.set Pin_12__LCD_COM_SEG, CYREG_PRT2_LCD_COM_SEG
- 415              	.set Pin_12__LCD_EN, CYREG_PRT2_LCD_EN
+ 402              	.set Pin_12__AG, CYREG_PRT3_AG
+ 403              	.set Pin_12__AMUX, CYREG_PRT3_AMUX
+ 404              	.set Pin_12__BIE, CYREG_PRT3_BIE
+ 405              	.set Pin_12__BIT_MASK, CYREG_PRT3_BIT_MASK
+ 406              	.set Pin_12__BYP, CYREG_PRT3_BYP
+ 407              	.set Pin_12__CTL, CYREG_PRT3_CTL
+ 408              	.set Pin_12__DM0, CYREG_PRT3_DM0
+ 409              	.set Pin_12__DM1, CYREG_PRT3_DM1
+ 410              	.set Pin_12__DM2, CYREG_PRT3_DM2
+ 411              	.set Pin_12__DR, CYREG_PRT3_DR
+ 412              	.set Pin_12__INP_DIS, CYREG_PRT3_INP_DIS
+ 413              	.set Pin_12__INTTYPE_BASE, CYDEV_PICU_INTTYPE_PICU3_BASE
+ 414              	.set Pin_12__LCD_COM_SEG, CYREG_PRT3_LCD_COM_SEG
+ 415              	.set Pin_12__LCD_EN, CYREG_PRT3_LCD_EN
  416              	.set Pin_12__MASK, 0x80
- 417              	.set Pin_12__PORT, 2
- 418              	.set Pin_12__PRT, CYREG_PRT2_PRT
- 419              	.set Pin_12__PRTDSI__CAPS_SEL, CYREG_PRT2_CAPS_SEL
- 420              	.set Pin_12__PRTDSI__DBL_SYNC_IN, CYREG_PRT2_DBL_SYNC_IN
- 421              	.set Pin_12__PRTDSI__OE_SEL0, CYREG_PRT2_OE_SEL0
- 422              	.set Pin_12__PRTDSI__OE_SEL1, CYREG_PRT2_OE_SEL1
- 423              	.set Pin_12__PRTDSI__OUT_SEL0, CYREG_PRT2_OUT_SEL0
- 424              	.set Pin_12__PRTDSI__OUT_SEL1, CYREG_PRT2_OUT_SEL1
- 425              	.set Pin_12__PRTDSI__SYNC_OUT, CYREG_PRT2_SYNC_OUT
- 426              	.set Pin_12__PS, CYREG_PRT2_PS
+ 417              	.set Pin_12__PORT, 3
+ 418              	.set Pin_12__PRT, CYREG_PRT3_PRT
+ 419              	.set Pin_12__PRTDSI__CAPS_SEL, CYREG_PRT3_CAPS_SEL
+ 420              	.set Pin_12__PRTDSI__DBL_SYNC_IN, CYREG_PRT3_DBL_SYNC_IN
+ 421              	.set Pin_12__PRTDSI__OE_SEL0, CYREG_PRT3_OE_SEL0
+ 422              	.set Pin_12__PRTDSI__OE_SEL1, CYREG_PRT3_OE_SEL1
+ 423              	.set Pin_12__PRTDSI__OUT_SEL0, CYREG_PRT3_OUT_SEL0
+ 424              	.set Pin_12__PRTDSI__OUT_SEL1, CYREG_PRT3_OUT_SEL1
+ 425              	.set Pin_12__PRTDSI__SYNC_OUT, CYREG_PRT3_SYNC_OUT
+ 426              	.set Pin_12__PS, CYREG_PRT3_PS
  427              	.set Pin_12__SHIFT, 7
- 428              	.set Pin_12__SLW, CYREG_PRT2_SLW
+ 428              	.set Pin_12__SLW, CYREG_PRT3_SLW
  429              	
  430              	/* Pin_13 */
- 431              	.set Pin_13__0__INTTYPE, CYREG_PICU2_INTTYPE6
- 432              	.set Pin_13__0__MASK, 0x40
- 433              	.set Pin_13__0__PC, CYREG_PRT2_PC6
- 434              	.set Pin_13__0__PORT, 2
- 435              	.set Pin_13__0__SHIFT, 6
- 436              	.set Pin_13__AG, CYREG_PRT2_AG
- 437              	.set Pin_13__AMUX, CYREG_PRT2_AMUX
- 438              	.set Pin_13__BIE, CYREG_PRT2_BIE
- 439              	.set Pin_13__BIT_MASK, CYREG_PRT2_BIT_MASK
- 440              	.set Pin_13__BYP, CYREG_PRT2_BYP
- 441              	.set Pin_13__CTL, CYREG_PRT2_CTL
- 442              	.set Pin_13__DM0, CYREG_PRT2_DM0
+ 431              	.set Pin_13__0__INTTYPE, CYREG_PICU0_INTTYPE5
+ 432              	.set Pin_13__0__MASK, 0x20
+ 433              	.set Pin_13__0__PC, CYREG_PRT0_PC5
+ 434              	.set Pin_13__0__PORT, 0
+ 435              	.set Pin_13__0__SHIFT, 5
+ 436              	.set Pin_13__AG, CYREG_PRT0_AG
+ 437              	.set Pin_13__AMUX, CYREG_PRT0_AMUX
+ 438              	.set Pin_13__BIE, CYREG_PRT0_BIE
+ 439              	.set Pin_13__BIT_MASK, CYREG_PRT0_BIT_MASK
+ 440              	.set Pin_13__BYP, CYREG_PRT0_BYP
+ 441              	.set Pin_13__CTL, CYREG_PRT0_CTL
+ 442              	.set Pin_13__DM0, CYREG_PRT0_DM0
 ARM GAS  Generated_Source\PSoC5\CyBootAsmGnu.s 			page 197
 
 
- 443              	.set Pin_13__DM1, CYREG_PRT2_DM1
- 444              	.set Pin_13__DM2, CYREG_PRT2_DM2
- 445              	.set Pin_13__DR, CYREG_PRT2_DR
- 446              	.set Pin_13__INP_DIS, CYREG_PRT2_INP_DIS
- 447              	.set Pin_13__INTTYPE_BASE, CYDEV_PICU_INTTYPE_PICU2_BASE
- 448              	.set Pin_13__LCD_COM_SEG, CYREG_PRT2_LCD_COM_SEG
- 449              	.set Pin_13__LCD_EN, CYREG_PRT2_LCD_EN
- 450              	.set Pin_13__MASK, 0x40
- 451              	.set Pin_13__PORT, 2
- 452              	.set Pin_13__PRT, CYREG_PRT2_PRT
- 453              	.set Pin_13__PRTDSI__CAPS_SEL, CYREG_PRT2_CAPS_SEL
- 454              	.set Pin_13__PRTDSI__DBL_SYNC_IN, CYREG_PRT2_DBL_SYNC_IN
- 455              	.set Pin_13__PRTDSI__OE_SEL0, CYREG_PRT2_OE_SEL0
- 456              	.set Pin_13__PRTDSI__OE_SEL1, CYREG_PRT2_OE_SEL1
- 457              	.set Pin_13__PRTDSI__OUT_SEL0, CYREG_PRT2_OUT_SEL0
- 458              	.set Pin_13__PRTDSI__OUT_SEL1, CYREG_PRT2_OUT_SEL1
- 459              	.set Pin_13__PRTDSI__SYNC_OUT, CYREG_PRT2_SYNC_OUT
- 460              	.set Pin_13__PS, CYREG_PRT2_PS
- 461              	.set Pin_13__SHIFT, 6
- 462              	.set Pin_13__SLW, CYREG_PRT2_SLW
+ 443              	.set Pin_13__DM1, CYREG_PRT0_DM1
+ 444              	.set Pin_13__DM2, CYREG_PRT0_DM2
+ 445              	.set Pin_13__DR, CYREG_PRT0_DR
+ 446              	.set Pin_13__INP_DIS, CYREG_PRT0_INP_DIS
+ 447              	.set Pin_13__INTTYPE_BASE, CYDEV_PICU_INTTYPE_PICU0_BASE
+ 448              	.set Pin_13__LCD_COM_SEG, CYREG_PRT0_LCD_COM_SEG
+ 449              	.set Pin_13__LCD_EN, CYREG_PRT0_LCD_EN
+ 450              	.set Pin_13__MASK, 0x20
+ 451              	.set Pin_13__PORT, 0
+ 452              	.set Pin_13__PRT, CYREG_PRT0_PRT
+ 453              	.set Pin_13__PRTDSI__CAPS_SEL, CYREG_PRT0_CAPS_SEL
+ 454              	.set Pin_13__PRTDSI__DBL_SYNC_IN, CYREG_PRT0_DBL_SYNC_IN
+ 455              	.set Pin_13__PRTDSI__OE_SEL0, CYREG_PRT0_OE_SEL0
+ 456              	.set Pin_13__PRTDSI__OE_SEL1, CYREG_PRT0_OE_SEL1
+ 457              	.set Pin_13__PRTDSI__OUT_SEL0, CYREG_PRT0_OUT_SEL0
+ 458              	.set Pin_13__PRTDSI__OUT_SEL1, CYREG_PRT0_OUT_SEL1
+ 459              	.set Pin_13__PRTDSI__SYNC_OUT, CYREG_PRT0_SYNC_OUT
+ 460              	.set Pin_13__PS, CYREG_PRT0_PS
+ 461              	.set Pin_13__SHIFT, 5
+ 462              	.set Pin_13__SLW, CYREG_PRT0_SLW
  463              	
  464              	/* Pin_14 */
- 465              	.set Pin_14__0__INTTYPE, CYREG_PICU2_INTTYPE5
- 466              	.set Pin_14__0__MASK, 0x20
- 467              	.set Pin_14__0__PC, CYREG_PRT2_PC5
- 468              	.set Pin_14__0__PORT, 2
- 469              	.set Pin_14__0__SHIFT, 5
- 470              	.set Pin_14__AG, CYREG_PRT2_AG
- 471              	.set Pin_14__AMUX, CYREG_PRT2_AMUX
- 472              	.set Pin_14__BIE, CYREG_PRT2_BIE
- 473              	.set Pin_14__BIT_MASK, CYREG_PRT2_BIT_MASK
- 474              	.set Pin_14__BYP, CYREG_PRT2_BYP
- 475              	.set Pin_14__CTL, CYREG_PRT2_CTL
- 476              	.set Pin_14__DM0, CYREG_PRT2_DM0
- 477              	.set Pin_14__DM1, CYREG_PRT2_DM1
- 478              	.set Pin_14__DM2, CYREG_PRT2_DM2
- 479              	.set Pin_14__DR, CYREG_PRT2_DR
- 480              	.set Pin_14__INP_DIS, CYREG_PRT2_INP_DIS
- 481              	.set Pin_14__INTTYPE_BASE, CYDEV_PICU_INTTYPE_PICU2_BASE
- 482              	.set Pin_14__LCD_COM_SEG, CYREG_PRT2_LCD_COM_SEG
- 483              	.set Pin_14__LCD_EN, CYREG_PRT2_LCD_EN
- 484              	.set Pin_14__MASK, 0x20
- 485              	.set Pin_14__PORT, 2
- 486              	.set Pin_14__PRT, CYREG_PRT2_PRT
- 487              	.set Pin_14__PRTDSI__CAPS_SEL, CYREG_PRT2_CAPS_SEL
- 488              	.set Pin_14__PRTDSI__DBL_SYNC_IN, CYREG_PRT2_DBL_SYNC_IN
- 489              	.set Pin_14__PRTDSI__OE_SEL0, CYREG_PRT2_OE_SEL0
- 490              	.set Pin_14__PRTDSI__OE_SEL1, CYREG_PRT2_OE_SEL1
- 491              	.set Pin_14__PRTDSI__OUT_SEL0, CYREG_PRT2_OUT_SEL0
- 492              	.set Pin_14__PRTDSI__OUT_SEL1, CYREG_PRT2_OUT_SEL1
- 493              	.set Pin_14__PRTDSI__SYNC_OUT, CYREG_PRT2_SYNC_OUT
- 494              	.set Pin_14__PS, CYREG_PRT2_PS
- 495              	.set Pin_14__SHIFT, 5
- 496              	.set Pin_14__SLW, CYREG_PRT2_SLW
+ 465              	.set Pin_14__0__INTTYPE, CYREG_PICU3_INTTYPE6
+ 466              	.set Pin_14__0__MASK, 0x40
+ 467              	.set Pin_14__0__PC, CYREG_PRT3_PC6
+ 468              	.set Pin_14__0__PORT, 3
+ 469              	.set Pin_14__0__SHIFT, 6
+ 470              	.set Pin_14__AG, CYREG_PRT3_AG
+ 471              	.set Pin_14__AMUX, CYREG_PRT3_AMUX
+ 472              	.set Pin_14__BIE, CYREG_PRT3_BIE
+ 473              	.set Pin_14__BIT_MASK, CYREG_PRT3_BIT_MASK
+ 474              	.set Pin_14__BYP, CYREG_PRT3_BYP
+ 475              	.set Pin_14__CTL, CYREG_PRT3_CTL
+ 476              	.set Pin_14__DM0, CYREG_PRT3_DM0
+ 477              	.set Pin_14__DM1, CYREG_PRT3_DM1
+ 478              	.set Pin_14__DM2, CYREG_PRT3_DM2
+ 479              	.set Pin_14__DR, CYREG_PRT3_DR
+ 480              	.set Pin_14__INP_DIS, CYREG_PRT3_INP_DIS
+ 481              	.set Pin_14__INTTYPE_BASE, CYDEV_PICU_INTTYPE_PICU3_BASE
+ 482              	.set Pin_14__LCD_COM_SEG, CYREG_PRT3_LCD_COM_SEG
+ 483              	.set Pin_14__LCD_EN, CYREG_PRT3_LCD_EN
+ 484              	.set Pin_14__MASK, 0x40
+ 485              	.set Pin_14__PORT, 3
+ 486              	.set Pin_14__PRT, CYREG_PRT3_PRT
+ 487              	.set Pin_14__PRTDSI__CAPS_SEL, CYREG_PRT3_CAPS_SEL
+ 488              	.set Pin_14__PRTDSI__DBL_SYNC_IN, CYREG_PRT3_DBL_SYNC_IN
+ 489              	.set Pin_14__PRTDSI__OE_SEL0, CYREG_PRT3_OE_SEL0
+ 490              	.set Pin_14__PRTDSI__OE_SEL1, CYREG_PRT3_OE_SEL1
+ 491              	.set Pin_14__PRTDSI__OUT_SEL0, CYREG_PRT3_OUT_SEL0
+ 492              	.set Pin_14__PRTDSI__OUT_SEL1, CYREG_PRT3_OUT_SEL1
+ 493              	.set Pin_14__PRTDSI__SYNC_OUT, CYREG_PRT3_SYNC_OUT
+ 494              	.set Pin_14__PS, CYREG_PRT3_PS
+ 495              	.set Pin_14__SHIFT, 6
+ 496              	.set Pin_14__SLW, CYREG_PRT3_SLW
  497              	
  498              	/* Pin_15 */
- 499              	.set Pin_15__0__INTTYPE, CYREG_PICU2_INTTYPE4
+ 499              	.set Pin_15__0__INTTYPE, CYREG_PICU0_INTTYPE6
 ARM GAS  Generated_Source\PSoC5\CyBootAsmGnu.s 			page 198
 
 
- 500              	.set Pin_15__0__MASK, 0x10
- 501              	.set Pin_15__0__PC, CYREG_PRT2_PC4
- 502              	.set Pin_15__0__PORT, 2
- 503              	.set Pin_15__0__SHIFT, 4
- 504              	.set Pin_15__AG, CYREG_PRT2_AG
- 505              	.set Pin_15__AMUX, CYREG_PRT2_AMUX
- 506              	.set Pin_15__BIE, CYREG_PRT2_BIE
- 507              	.set Pin_15__BIT_MASK, CYREG_PRT2_BIT_MASK
- 508              	.set Pin_15__BYP, CYREG_PRT2_BYP
- 509              	.set Pin_15__CTL, CYREG_PRT2_CTL
- 510              	.set Pin_15__DM0, CYREG_PRT2_DM0
- 511              	.set Pin_15__DM1, CYREG_PRT2_DM1
- 512              	.set Pin_15__DM2, CYREG_PRT2_DM2
- 513              	.set Pin_15__DR, CYREG_PRT2_DR
- 514              	.set Pin_15__INP_DIS, CYREG_PRT2_INP_DIS
- 515              	.set Pin_15__INTTYPE_BASE, CYDEV_PICU_INTTYPE_PICU2_BASE
- 516              	.set Pin_15__LCD_COM_SEG, CYREG_PRT2_LCD_COM_SEG
- 517              	.set Pin_15__LCD_EN, CYREG_PRT2_LCD_EN
- 518              	.set Pin_15__MASK, 0x10
- 519              	.set Pin_15__PORT, 2
- 520              	.set Pin_15__PRT, CYREG_PRT2_PRT
- 521              	.set Pin_15__PRTDSI__CAPS_SEL, CYREG_PRT2_CAPS_SEL
- 522              	.set Pin_15__PRTDSI__DBL_SYNC_IN, CYREG_PRT2_DBL_SYNC_IN
- 523              	.set Pin_15__PRTDSI__OE_SEL0, CYREG_PRT2_OE_SEL0
- 524              	.set Pin_15__PRTDSI__OE_SEL1, CYREG_PRT2_OE_SEL1
- 525              	.set Pin_15__PRTDSI__OUT_SEL0, CYREG_PRT2_OUT_SEL0
- 526              	.set Pin_15__PRTDSI__OUT_SEL1, CYREG_PRT2_OUT_SEL1
- 527              	.set Pin_15__PRTDSI__SYNC_OUT, CYREG_PRT2_SYNC_OUT
- 528              	.set Pin_15__PS, CYREG_PRT2_PS
- 529              	.set Pin_15__SHIFT, 4
- 530              	.set Pin_15__SLW, CYREG_PRT2_SLW
+ 500              	.set Pin_15__0__MASK, 0x40
+ 501              	.set Pin_15__0__PC, CYREG_PRT0_PC6
+ 502              	.set Pin_15__0__PORT, 0
+ 503              	.set Pin_15__0__SHIFT, 6
+ 504              	.set Pin_15__AG, CYREG_PRT0_AG
+ 505              	.set Pin_15__AMUX, CYREG_PRT0_AMUX
+ 506              	.set Pin_15__BIE, CYREG_PRT0_BIE
+ 507              	.set Pin_15__BIT_MASK, CYREG_PRT0_BIT_MASK
+ 508              	.set Pin_15__BYP, CYREG_PRT0_BYP
+ 509              	.set Pin_15__CTL, CYREG_PRT0_CTL
+ 510              	.set Pin_15__DM0, CYREG_PRT0_DM0
+ 511              	.set Pin_15__DM1, CYREG_PRT0_DM1
+ 512              	.set Pin_15__DM2, CYREG_PRT0_DM2
+ 513              	.set Pin_15__DR, CYREG_PRT0_DR
+ 514              	.set Pin_15__INP_DIS, CYREG_PRT0_INP_DIS
+ 515              	.set Pin_15__INTTYPE_BASE, CYDEV_PICU_INTTYPE_PICU0_BASE
+ 516              	.set Pin_15__LCD_COM_SEG, CYREG_PRT0_LCD_COM_SEG
+ 517              	.set Pin_15__LCD_EN, CYREG_PRT0_LCD_EN
+ 518              	.set Pin_15__MASK, 0x40
+ 519              	.set Pin_15__PORT, 0
+ 520              	.set Pin_15__PRT, CYREG_PRT0_PRT
+ 521              	.set Pin_15__PRTDSI__CAPS_SEL, CYREG_PRT0_CAPS_SEL
+ 522              	.set Pin_15__PRTDSI__DBL_SYNC_IN, CYREG_PRT0_DBL_SYNC_IN
+ 523              	.set Pin_15__PRTDSI__OE_SEL0, CYREG_PRT0_OE_SEL0
+ 524              	.set Pin_15__PRTDSI__OE_SEL1, CYREG_PRT0_OE_SEL1
+ 525              	.set Pin_15__PRTDSI__OUT_SEL0, CYREG_PRT0_OUT_SEL0
+ 526              	.set Pin_15__PRTDSI__OUT_SEL1, CYREG_PRT0_OUT_SEL1
+ 527              	.set Pin_15__PRTDSI__SYNC_OUT, CYREG_PRT0_SYNC_OUT
+ 528              	.set Pin_15__PS, CYREG_PRT0_PS
+ 529              	.set Pin_15__SHIFT, 6
+ 530              	.set Pin_15__SLW, CYREG_PRT0_SLW
  531              	
  532              	/* Pin_16 */
- 533              	.set Pin_16__0__INTTYPE, CYREG_PICU2_INTTYPE3
- 534              	.set Pin_16__0__MASK, 0x08
- 535              	.set Pin_16__0__PC, CYREG_PRT2_PC3
+ 533              	.set Pin_16__0__INTTYPE, CYREG_PICU2_INTTYPE6
+ 534              	.set Pin_16__0__MASK, 0x40
+ 535              	.set Pin_16__0__PC, CYREG_PRT2_PC6
  536              	.set Pin_16__0__PORT, 2
- 537              	.set Pin_16__0__SHIFT, 3
+ 537              	.set Pin_16__0__SHIFT, 6
  538              	.set Pin_16__AG, CYREG_PRT2_AG
  539              	.set Pin_16__AMUX, CYREG_PRT2_AMUX
  540              	.set Pin_16__BIE, CYREG_PRT2_BIE
@@ -11873,7 +11873,7 @@ ARM GAS  Generated_Source\PSoC5\CyBootAsmGnu.s 			page 1
  549              	.set Pin_16__INTTYPE_BASE, CYDEV_PICU_INTTYPE_PICU2_BASE
  550              	.set Pin_16__LCD_COM_SEG, CYREG_PRT2_LCD_COM_SEG
  551              	.set Pin_16__LCD_EN, CYREG_PRT2_LCD_EN
- 552              	.set Pin_16__MASK, 0x08
+ 552              	.set Pin_16__MASK, 0x40
  553              	.set Pin_16__PORT, 2
  554              	.set Pin_16__PRT, CYREG_PRT2_PRT
  555              	.set Pin_16__PRTDSI__CAPS_SEL, CYREG_PRT2_CAPS_SEL
@@ -11887,15 +11887,15 @@ ARM GAS  Generated_Source\PSoC5\CyBootAsmGnu.s 			page 1
  560              	.set Pin_16__PRTDSI__OUT_SEL1, CYREG_PRT2_OUT_SEL1
  561              	.set Pin_16__PRTDSI__SYNC_OUT, CYREG_PRT2_SYNC_OUT
  562              	.set Pin_16__PS, CYREG_PRT2_PS
- 563              	.set Pin_16__SHIFT, 3
+ 563              	.set Pin_16__SHIFT, 6
  564              	.set Pin_16__SLW, CYREG_PRT2_SLW
  565              	
  566              	/* Pin_17 */
- 567              	.set Pin_17__0__INTTYPE, CYREG_PICU2_INTTYPE2
- 568              	.set Pin_17__0__MASK, 0x04
- 569              	.set Pin_17__0__PC, CYREG_PRT2_PC2
+ 567              	.set Pin_17__0__INTTYPE, CYREG_PICU2_INTTYPE7
+ 568              	.set Pin_17__0__MASK, 0x80
+ 569              	.set Pin_17__0__PC, CYREG_PRT2_PC7
  570              	.set Pin_17__0__PORT, 2
- 571              	.set Pin_17__0__SHIFT, 2
+ 571              	.set Pin_17__0__SHIFT, 7
  572              	.set Pin_17__AG, CYREG_PRT2_AG
  573              	.set Pin_17__AMUX, CYREG_PRT2_AMUX
  574              	.set Pin_17__BIE, CYREG_PRT2_BIE
@@ -11910,7 +11910,7 @@ ARM GAS  Generated_Source\PSoC5\CyBootAsmGnu.s 			page 1
  583              	.set Pin_17__INTTYPE_BASE, CYDEV_PICU_INTTYPE_PICU2_BASE
  584              	.set Pin_17__LCD_COM_SEG, CYREG_PRT2_LCD_COM_SEG
  585              	.set Pin_17__LCD_EN, CYREG_PRT2_LCD_EN
- 586              	.set Pin_17__MASK, 0x04
+ 586              	.set Pin_17__MASK, 0x80
  587              	.set Pin_17__PORT, 2
  588              	.set Pin_17__PRT, CYREG_PRT2_PRT
  589              	.set Pin_17__PRTDSI__CAPS_SEL, CYREG_PRT2_CAPS_SEL
@@ -11921,52 +11921,52 @@ ARM GAS  Generated_Source\PSoC5\CyBootAsmGnu.s 			page 1
  594              	.set Pin_17__PRTDSI__OUT_SEL1, CYREG_PRT2_OUT_SEL1
  595              	.set Pin_17__PRTDSI__SYNC_OUT, CYREG_PRT2_SYNC_OUT
  596              	.set Pin_17__PS, CYREG_PRT2_PS
- 597              	.set Pin_17__SHIFT, 2
+ 597              	.set Pin_17__SHIFT, 7
  598              	.set Pin_17__SLW, CYREG_PRT2_SLW
  599              	
  600              	/* Pin_18 */
- 601              	.set Pin_18__0__INTTYPE, CYREG_PICU2_INTTYPE1
- 602              	.set Pin_18__0__MASK, 0x02
- 603              	.set Pin_18__0__PC, CYREG_PRT2_PC1
- 604              	.set Pin_18__0__PORT, 2
- 605              	.set Pin_18__0__SHIFT, 1
- 606              	.set Pin_18__AG, CYREG_PRT2_AG
- 607              	.set Pin_18__AMUX, CYREG_PRT2_AMUX
- 608              	.set Pin_18__BIE, CYREG_PRT2_BIE
- 609              	.set Pin_18__BIT_MASK, CYREG_PRT2_BIT_MASK
- 610              	.set Pin_18__BYP, CYREG_PRT2_BYP
- 611              	.set Pin_18__CTL, CYREG_PRT2_CTL
- 612              	.set Pin_18__DM0, CYREG_PRT2_DM0
- 613              	.set Pin_18__DM1, CYREG_PRT2_DM1
+ 601              	.set Pin_18__0__INTTYPE, CYREG_PICU3_INTTYPE5
+ 602              	.set Pin_18__0__MASK, 0x20
+ 603              	.set Pin_18__0__PC, CYREG_PRT3_PC5
+ 604              	.set Pin_18__0__PORT, 3
+ 605              	.set Pin_18__0__SHIFT, 5
+ 606              	.set Pin_18__AG, CYREG_PRT3_AG
+ 607              	.set Pin_18__AMUX, CYREG_PRT3_AMUX
+ 608              	.set Pin_18__BIE, CYREG_PRT3_BIE
+ 609              	.set Pin_18__BIT_MASK, CYREG_PRT3_BIT_MASK
+ 610              	.set Pin_18__BYP, CYREG_PRT3_BYP
+ 611              	.set Pin_18__CTL, CYREG_PRT3_CTL
+ 612              	.set Pin_18__DM0, CYREG_PRT3_DM0
+ 613              	.set Pin_18__DM1, CYREG_PRT3_DM1
 ARM GAS  Generated_Source\PSoC5\CyBootAsmGnu.s 			page 200
 
 
- 614              	.set Pin_18__DM2, CYREG_PRT2_DM2
- 615              	.set Pin_18__DR, CYREG_PRT2_DR
- 616              	.set Pin_18__INP_DIS, CYREG_PRT2_INP_DIS
- 617              	.set Pin_18__INTTYPE_BASE, CYDEV_PICU_INTTYPE_PICU2_BASE
- 618              	.set Pin_18__LCD_COM_SEG, CYREG_PRT2_LCD_COM_SEG
- 619              	.set Pin_18__LCD_EN, CYREG_PRT2_LCD_EN
- 620              	.set Pin_18__MASK, 0x02
- 621              	.set Pin_18__PORT, 2
- 622              	.set Pin_18__PRT, CYREG_PRT2_PRT
- 623              	.set Pin_18__PRTDSI__CAPS_SEL, CYREG_PRT2_CAPS_SEL
- 624              	.set Pin_18__PRTDSI__DBL_SYNC_IN, CYREG_PRT2_DBL_SYNC_IN
- 625              	.set Pin_18__PRTDSI__OE_SEL0, CYREG_PRT2_OE_SEL0
- 626              	.set Pin_18__PRTDSI__OE_SEL1, CYREG_PRT2_OE_SEL1
- 627              	.set Pin_18__PRTDSI__OUT_SEL0, CYREG_PRT2_OUT_SEL0
- 628              	.set Pin_18__PRTDSI__OUT_SEL1, CYREG_PRT2_OUT_SEL1
- 629              	.set Pin_18__PRTDSI__SYNC_OUT, CYREG_PRT2_SYNC_OUT
- 630              	.set Pin_18__PS, CYREG_PRT2_PS
- 631              	.set Pin_18__SHIFT, 1
- 632              	.set Pin_18__SLW, CYREG_PRT2_SLW
+ 614              	.set Pin_18__DM2, CYREG_PRT3_DM2
+ 615              	.set Pin_18__DR, CYREG_PRT3_DR
+ 616              	.set Pin_18__INP_DIS, CYREG_PRT3_INP_DIS
+ 617              	.set Pin_18__INTTYPE_BASE, CYDEV_PICU_INTTYPE_PICU3_BASE
+ 618              	.set Pin_18__LCD_COM_SEG, CYREG_PRT3_LCD_COM_SEG
+ 619              	.set Pin_18__LCD_EN, CYREG_PRT3_LCD_EN
+ 620              	.set Pin_18__MASK, 0x20
+ 621              	.set Pin_18__PORT, 3
+ 622              	.set Pin_18__PRT, CYREG_PRT3_PRT
+ 623              	.set Pin_18__PRTDSI__CAPS_SEL, CYREG_PRT3_CAPS_SEL
+ 624              	.set Pin_18__PRTDSI__DBL_SYNC_IN, CYREG_PRT3_DBL_SYNC_IN
+ 625              	.set Pin_18__PRTDSI__OE_SEL0, CYREG_PRT3_OE_SEL0
+ 626              	.set Pin_18__PRTDSI__OE_SEL1, CYREG_PRT3_OE_SEL1
+ 627              	.set Pin_18__PRTDSI__OUT_SEL0, CYREG_PRT3_OUT_SEL0
+ 628              	.set Pin_18__PRTDSI__OUT_SEL1, CYREG_PRT3_OUT_SEL1
+ 629              	.set Pin_18__PRTDSI__SYNC_OUT, CYREG_PRT3_SYNC_OUT
+ 630              	.set Pin_18__PS, CYREG_PRT3_PS
+ 631              	.set Pin_18__SHIFT, 5
+ 632              	.set Pin_18__SLW, CYREG_PRT3_SLW
  633              	
  634              	/* Pin_19 */
- 635              	.set Pin_19__0__INTTYPE, CYREG_PICU2_INTTYPE0
- 636              	.set Pin_19__0__MASK, 0x01
- 637              	.set Pin_19__0__PC, CYREG_PRT2_PC0
+ 635              	.set Pin_19__0__INTTYPE, CYREG_PICU2_INTTYPE1
+ 636              	.set Pin_19__0__MASK, 0x02
+ 637              	.set Pin_19__0__PC, CYREG_PRT2_PC1
  638              	.set Pin_19__0__PORT, 2
- 639              	.set Pin_19__0__SHIFT, 0
+ 639              	.set Pin_19__0__SHIFT, 1
  640              	.set Pin_19__AG, CYREG_PRT2_AG
  641              	.set Pin_19__AMUX, CYREG_PRT2_AMUX
  642              	.set Pin_19__BIE, CYREG_PRT2_BIE
@@ -11981,7 +11981,7 @@ ARM GAS  Generated_Source\PSoC5\CyBootAsmGnu.s 			page 1
  651              	.set Pin_19__INTTYPE_BASE, CYDEV_PICU_INTTYPE_PICU2_BASE
  652              	.set Pin_19__LCD_COM_SEG, CYREG_PRT2_LCD_COM_SEG
  653              	.set Pin_19__LCD_EN, CYREG_PRT2_LCD_EN
- 654              	.set Pin_19__MASK, 0x01
+ 654              	.set Pin_19__MASK, 0x02
  655              	.set Pin_19__PORT, 2
  656              	.set Pin_19__PRT, CYREG_PRT2_PRT
  657              	.set Pin_19__PRTDSI__CAPS_SEL, CYREG_PRT2_CAPS_SEL
@@ -11992,18 +11992,18 @@ ARM GAS  Generated_Source\PSoC5\CyBootAsmGnu.s 			page 1
  662              	.set Pin_19__PRTDSI__OUT_SEL1, CYREG_PRT2_OUT_SEL1
  663              	.set Pin_19__PRTDSI__SYNC_OUT, CYREG_PRT2_SYNC_OUT
  664              	.set Pin_19__PS, CYREG_PRT2_PS
- 665              	.set Pin_19__SHIFT, 0
+ 665              	.set Pin_19__SHIFT, 1
  666              	.set Pin_19__SLW, CYREG_PRT2_SLW
  667              	
  668              	/* Pin_20 */
- 669              	.set Pin_20__0__INTTYPE, CYREG_PICU0_INTTYPE7
- 670              	.set Pin_20__0__MASK, 0x80
+ 669              	.set Pin_20__0__INTTYPE, CYREG_PICU0_INTTYPE1
+ 670              	.set Pin_20__0__MASK, 0x02
 ARM GAS  Generated_Source\PSoC5\CyBootAsmGnu.s 			page 201
 
 
- 671              	.set Pin_20__0__PC, CYREG_PRT0_PC7
+ 671              	.set Pin_20__0__PC, CYREG_PRT0_PC1
  672              	.set Pin_20__0__PORT, 0
- 673              	.set Pin_20__0__SHIFT, 7
+ 673              	.set Pin_20__0__SHIFT, 1
  674              	.set Pin_20__AG, CYREG_PRT0_AG
  675              	.set Pin_20__AMUX, CYREG_PRT0_AMUX
  676              	.set Pin_20__BIE, CYREG_PRT0_BIE
@@ -12018,7 +12018,7 @@ ARM GAS  Generated_Source\PSoC5\CyBootAsmGnu.s 			page 1
  685              	.set Pin_20__INTTYPE_BASE, CYDEV_PICU_INTTYPE_PICU0_BASE
  686              	.set Pin_20__LCD_COM_SEG, CYREG_PRT0_LCD_COM_SEG
  687              	.set Pin_20__LCD_EN, CYREG_PRT0_LCD_EN
- 688              	.set Pin_20__MASK, 0x80
+ 688              	.set Pin_20__MASK, 0x02
  689              	.set Pin_20__PORT, 0
  690              	.set Pin_20__PRT, CYREG_PRT0_PRT
  691              	.set Pin_20__PRTDSI__CAPS_SEL, CYREG_PRT0_CAPS_SEL
@@ -12029,52 +12029,52 @@ ARM GAS  Generated_Source\PSoC5\CyBootAsmGnu.s 			page 1
  696              	.set Pin_20__PRTDSI__OUT_SEL1, CYREG_PRT0_OUT_SEL1
  697              	.set Pin_20__PRTDSI__SYNC_OUT, CYREG_PRT0_SYNC_OUT
  698              	.set Pin_20__PS, CYREG_PRT0_PS
- 699              	.set Pin_20__SHIFT, 7
+ 699              	.set Pin_20__SHIFT, 1
  700              	.set Pin_20__SLW, CYREG_PRT0_SLW
  701              	
  702              	/* Pin_21 */
- 703              	.set Pin_21__0__INTTYPE, CYREG_PICU0_INTTYPE4
+ 703              	.set Pin_21__0__INTTYPE, CYREG_PICU2_INTTYPE4
  704              	.set Pin_21__0__MASK, 0x10
- 705              	.set Pin_21__0__PC, CYREG_PRT0_PC4
- 706              	.set Pin_21__0__PORT, 0
+ 705              	.set Pin_21__0__PC, CYREG_PRT2_PC4
+ 706              	.set Pin_21__0__PORT, 2
  707              	.set Pin_21__0__SHIFT, 4
- 708              	.set Pin_21__AG, CYREG_PRT0_AG
- 709              	.set Pin_21__AMUX, CYREG_PRT0_AMUX
- 710              	.set Pin_21__BIE, CYREG_PRT0_BIE
- 711              	.set Pin_21__BIT_MASK, CYREG_PRT0_BIT_MASK
- 712              	.set Pin_21__BYP, CYREG_PRT0_BYP
- 713              	.set Pin_21__CTL, CYREG_PRT0_CTL
- 714              	.set Pin_21__DM0, CYREG_PRT0_DM0
- 715              	.set Pin_21__DM1, CYREG_PRT0_DM1
- 716              	.set Pin_21__DM2, CYREG_PRT0_DM2
- 717              	.set Pin_21__DR, CYREG_PRT0_DR
- 718              	.set Pin_21__INP_DIS, CYREG_PRT0_INP_DIS
- 719              	.set Pin_21__INTTYPE_BASE, CYDEV_PICU_INTTYPE_PICU0_BASE
- 720              	.set Pin_21__LCD_COM_SEG, CYREG_PRT0_LCD_COM_SEG
- 721              	.set Pin_21__LCD_EN, CYREG_PRT0_LCD_EN
+ 708              	.set Pin_21__AG, CYREG_PRT2_AG
+ 709              	.set Pin_21__AMUX, CYREG_PRT2_AMUX
+ 710              	.set Pin_21__BIE, CYREG_PRT2_BIE
+ 711              	.set Pin_21__BIT_MASK, CYREG_PRT2_BIT_MASK
+ 712              	.set Pin_21__BYP, CYREG_PRT2_BYP
+ 713              	.set Pin_21__CTL, CYREG_PRT2_CTL
+ 714              	.set Pin_21__DM0, CYREG_PRT2_DM0
+ 715              	.set Pin_21__DM1, CYREG_PRT2_DM1
+ 716              	.set Pin_21__DM2, CYREG_PRT2_DM2
+ 717              	.set Pin_21__DR, CYREG_PRT2_DR
+ 718              	.set Pin_21__INP_DIS, CYREG_PRT2_INP_DIS
+ 719              	.set Pin_21__INTTYPE_BASE, CYDEV_PICU_INTTYPE_PICU2_BASE
+ 720              	.set Pin_21__LCD_COM_SEG, CYREG_PRT2_LCD_COM_SEG
+ 721              	.set Pin_21__LCD_EN, CYREG_PRT2_LCD_EN
  722              	.set Pin_21__MASK, 0x10
- 723              	.set Pin_21__PORT, 0
- 724              	.set Pin_21__PRT, CYREG_PRT0_PRT
- 725              	.set Pin_21__PRTDSI__CAPS_SEL, CYREG_PRT0_CAPS_SEL
- 726              	.set Pin_21__PRTDSI__DBL_SYNC_IN, CYREG_PRT0_DBL_SYNC_IN
- 727              	.set Pin_21__PRTDSI__OE_SEL0, CYREG_PRT0_OE_SEL0
+ 723              	.set Pin_21__PORT, 2
+ 724              	.set Pin_21__PRT, CYREG_PRT2_PRT
+ 725              	.set Pin_21__PRTDSI__CAPS_SEL, CYREG_PRT2_CAPS_SEL
+ 726              	.set Pin_21__PRTDSI__DBL_SYNC_IN, CYREG_PRT2_DBL_SYNC_IN
+ 727              	.set Pin_21__PRTDSI__OE_SEL0, CYREG_PRT2_OE_SEL0
 ARM GAS  Generated_Source\PSoC5\CyBootAsmGnu.s 			page 202
 
 
- 728              	.set Pin_21__PRTDSI__OE_SEL1, CYREG_PRT0_OE_SEL1
- 729              	.set Pin_21__PRTDSI__OUT_SEL0, CYREG_PRT0_OUT_SEL0
- 730              	.set Pin_21__PRTDSI__OUT_SEL1, CYREG_PRT0_OUT_SEL1
- 731              	.set Pin_21__PRTDSI__SYNC_OUT, CYREG_PRT0_SYNC_OUT
- 732              	.set Pin_21__PS, CYREG_PRT0_PS
+ 728              	.set Pin_21__PRTDSI__OE_SEL1, CYREG_PRT2_OE_SEL1
+ 729              	.set Pin_21__PRTDSI__OUT_SEL0, CYREG_PRT2_OUT_SEL0
+ 730              	.set Pin_21__PRTDSI__OUT_SEL1, CYREG_PRT2_OUT_SEL1
+ 731              	.set Pin_21__PRTDSI__SYNC_OUT, CYREG_PRT2_SYNC_OUT
+ 732              	.set Pin_21__PS, CYREG_PRT2_PS
  733              	.set Pin_21__SHIFT, 4
- 734              	.set Pin_21__SLW, CYREG_PRT0_SLW
+ 734              	.set Pin_21__SLW, CYREG_PRT2_SLW
  735              	
  736              	/* Pin_22 */
- 737              	.set Pin_22__0__INTTYPE, CYREG_PICU0_INTTYPE5
- 738              	.set Pin_22__0__MASK, 0x20
- 739              	.set Pin_22__0__PC, CYREG_PRT0_PC5
+ 737              	.set Pin_22__0__INTTYPE, CYREG_PICU0_INTTYPE7
+ 738              	.set Pin_22__0__MASK, 0x80
+ 739              	.set Pin_22__0__PC, CYREG_PRT0_PC7
  740              	.set Pin_22__0__PORT, 0
- 741              	.set Pin_22__0__SHIFT, 5
+ 741              	.set Pin_22__0__SHIFT, 7
  742              	.set Pin_22__AG, CYREG_PRT0_AG
  743              	.set Pin_22__AMUX, CYREG_PRT0_AMUX
  744              	.set Pin_22__BIE, CYREG_PRT0_BIE
@@ -12089,7 +12089,7 @@ ARM GAS  Generated_Source\PSoC5\CyBootAsmGnu.s 			page 1
  753              	.set Pin_22__INTTYPE_BASE, CYDEV_PICU_INTTYPE_PICU0_BASE
  754              	.set Pin_22__LCD_COM_SEG, CYREG_PRT0_LCD_COM_SEG
  755              	.set Pin_22__LCD_EN, CYREG_PRT0_LCD_EN
- 756              	.set Pin_22__MASK, 0x20
+ 756              	.set Pin_22__MASK, 0x80
  757              	.set Pin_22__PORT, 0
  758              	.set Pin_22__PRT, CYREG_PRT0_PRT
  759              	.set Pin_22__PRTDSI__CAPS_SEL, CYREG_PRT0_CAPS_SEL
@@ -12100,52 +12100,52 @@ ARM GAS  Generated_Source\PSoC5\CyBootAsmGnu.s 			page 1
  764              	.set Pin_22__PRTDSI__OUT_SEL1, CYREG_PRT0_OUT_SEL1
  765              	.set Pin_22__PRTDSI__SYNC_OUT, CYREG_PRT0_SYNC_OUT
  766              	.set Pin_22__PS, CYREG_PRT0_PS
- 767              	.set Pin_22__SHIFT, 5
+ 767              	.set Pin_22__SHIFT, 7
  768              	.set Pin_22__SLW, CYREG_PRT0_SLW
  769              	
  770              	/* Pin_23 */
- 771              	.set Pin_23__0__INTTYPE, CYREG_PICU1_INTTYPE2
- 772              	.set Pin_23__0__MASK, 0x04
- 773              	.set Pin_23__0__PC, CYREG_PRT1_PC2
- 774              	.set Pin_23__0__PORT, 1
- 775              	.set Pin_23__0__SHIFT, 2
- 776              	.set Pin_23__AG, CYREG_PRT1_AG
- 777              	.set Pin_23__AMUX, CYREG_PRT1_AMUX
- 778              	.set Pin_23__BIE, CYREG_PRT1_BIE
- 779              	.set Pin_23__BIT_MASK, CYREG_PRT1_BIT_MASK
- 780              	.set Pin_23__BYP, CYREG_PRT1_BYP
- 781              	.set Pin_23__CTL, CYREG_PRT1_CTL
- 782              	.set Pin_23__DM0, CYREG_PRT1_DM0
- 783              	.set Pin_23__DM1, CYREG_PRT1_DM1
- 784              	.set Pin_23__DM2, CYREG_PRT1_DM2
+ 771              	.set Pin_23__0__INTTYPE, CYREG_PICU3_INTTYPE3
+ 772              	.set Pin_23__0__MASK, 0x08
+ 773              	.set Pin_23__0__PC, CYREG_PRT3_PC3
+ 774              	.set Pin_23__0__PORT, 3
+ 775              	.set Pin_23__0__SHIFT, 3
+ 776              	.set Pin_23__AG, CYREG_PRT3_AG
+ 777              	.set Pin_23__AMUX, CYREG_PRT3_AMUX
+ 778              	.set Pin_23__BIE, CYREG_PRT3_BIE
+ 779              	.set Pin_23__BIT_MASK, CYREG_PRT3_BIT_MASK
+ 780              	.set Pin_23__BYP, CYREG_PRT3_BYP
+ 781              	.set Pin_23__CTL, CYREG_PRT3_CTL
+ 782              	.set Pin_23__DM0, CYREG_PRT3_DM0
+ 783              	.set Pin_23__DM1, CYREG_PRT3_DM1
+ 784              	.set Pin_23__DM2, CYREG_PRT3_DM2
 ARM GAS  Generated_Source\PSoC5\CyBootAsmGnu.s 			page 203
 
 
- 785              	.set Pin_23__DR, CYREG_PRT1_DR
- 786              	.set Pin_23__INP_DIS, CYREG_PRT1_INP_DIS
- 787              	.set Pin_23__INTTYPE_BASE, CYDEV_PICU_INTTYPE_PICU1_BASE
- 788              	.set Pin_23__LCD_COM_SEG, CYREG_PRT1_LCD_COM_SEG
- 789              	.set Pin_23__LCD_EN, CYREG_PRT1_LCD_EN
- 790              	.set Pin_23__MASK, 0x04
- 791              	.set Pin_23__PORT, 1
- 792              	.set Pin_23__PRT, CYREG_PRT1_PRT
- 793              	.set Pin_23__PRTDSI__CAPS_SEL, CYREG_PRT1_CAPS_SEL
- 794              	.set Pin_23__PRTDSI__DBL_SYNC_IN, CYREG_PRT1_DBL_SYNC_IN
- 795              	.set Pin_23__PRTDSI__OE_SEL0, CYREG_PRT1_OE_SEL0
- 796              	.set Pin_23__PRTDSI__OE_SEL1, CYREG_PRT1_OE_SEL1
- 797              	.set Pin_23__PRTDSI__OUT_SEL0, CYREG_PRT1_OUT_SEL0
- 798              	.set Pin_23__PRTDSI__OUT_SEL1, CYREG_PRT1_OUT_SEL1
- 799              	.set Pin_23__PRTDSI__SYNC_OUT, CYREG_PRT1_SYNC_OUT
- 800              	.set Pin_23__PS, CYREG_PRT1_PS
- 801              	.set Pin_23__SHIFT, 2
- 802              	.set Pin_23__SLW, CYREG_PRT1_SLW
+ 785              	.set Pin_23__DR, CYREG_PRT3_DR
+ 786              	.set Pin_23__INP_DIS, CYREG_PRT3_INP_DIS
+ 787              	.set Pin_23__INTTYPE_BASE, CYDEV_PICU_INTTYPE_PICU3_BASE
+ 788              	.set Pin_23__LCD_COM_SEG, CYREG_PRT3_LCD_COM_SEG
+ 789              	.set Pin_23__LCD_EN, CYREG_PRT3_LCD_EN
+ 790              	.set Pin_23__MASK, 0x08
+ 791              	.set Pin_23__PORT, 3
+ 792              	.set Pin_23__PRT, CYREG_PRT3_PRT
+ 793              	.set Pin_23__PRTDSI__CAPS_SEL, CYREG_PRT3_CAPS_SEL
+ 794              	.set Pin_23__PRTDSI__DBL_SYNC_IN, CYREG_PRT3_DBL_SYNC_IN
+ 795              	.set Pin_23__PRTDSI__OE_SEL0, CYREG_PRT3_OE_SEL0
+ 796              	.set Pin_23__PRTDSI__OE_SEL1, CYREG_PRT3_OE_SEL1
+ 797              	.set Pin_23__PRTDSI__OUT_SEL0, CYREG_PRT3_OUT_SEL0
+ 798              	.set Pin_23__PRTDSI__OUT_SEL1, CYREG_PRT3_OUT_SEL1
+ 799              	.set Pin_23__PRTDSI__SYNC_OUT, CYREG_PRT3_SYNC_OUT
+ 800              	.set Pin_23__PS, CYREG_PRT3_PS
+ 801              	.set Pin_23__SHIFT, 3
+ 802              	.set Pin_23__SLW, CYREG_PRT3_SLW
  803              	
  804              	/* Pin_24 */
- 805              	.set Pin_24__0__INTTYPE, CYREG_PICU1_INTTYPE7
- 806              	.set Pin_24__0__MASK, 0x80
- 807              	.set Pin_24__0__PC, CYREG_PRT1_PC7
+ 805              	.set Pin_24__0__INTTYPE, CYREG_PICU1_INTTYPE5
+ 806              	.set Pin_24__0__MASK, 0x20
+ 807              	.set Pin_24__0__PC, CYREG_PRT1_PC5
  808              	.set Pin_24__0__PORT, 1
- 809              	.set Pin_24__0__SHIFT, 7
+ 809              	.set Pin_24__0__SHIFT, 5
  810              	.set Pin_24__AG, CYREG_PRT1_AG
  811              	.set Pin_24__AMUX, CYREG_PRT1_AMUX
  812              	.set Pin_24__BIE, CYREG_PRT1_BIE
@@ -12160,7 +12160,7 @@ ARM GAS  Generated_Source\PSoC5\CyBootAsmGnu.s 			page 1
  821              	.set Pin_24__INTTYPE_BASE, CYDEV_PICU_INTTYPE_PICU1_BASE
  822              	.set Pin_24__LCD_COM_SEG, CYREG_PRT1_LCD_COM_SEG
  823              	.set Pin_24__LCD_EN, CYREG_PRT1_LCD_EN
- 824              	.set Pin_24__MASK, 0x80
+ 824              	.set Pin_24__MASK, 0x20
  825              	.set Pin_24__PORT, 1
  826              	.set Pin_24__PRT, CYREG_PRT1_PRT
  827              	.set Pin_24__PRTDSI__CAPS_SEL, CYREG_PRT1_CAPS_SEL
@@ -12171,18 +12171,18 @@ ARM GAS  Generated_Source\PSoC5\CyBootAsmGnu.s 			page 1
  832              	.set Pin_24__PRTDSI__OUT_SEL1, CYREG_PRT1_OUT_SEL1
  833              	.set Pin_24__PRTDSI__SYNC_OUT, CYREG_PRT1_SYNC_OUT
  834              	.set Pin_24__PS, CYREG_PRT1_PS
- 835              	.set Pin_24__SHIFT, 7
+ 835              	.set Pin_24__SHIFT, 5
  836              	.set Pin_24__SLW, CYREG_PRT1_SLW
  837              	
  838              	/* Pin_25 */
- 839              	.set Pin_25__0__INTTYPE, CYREG_PICU1_INTTYPE4
- 840              	.set Pin_25__0__MASK, 0x10
- 841              	.set Pin_25__0__PC, CYREG_PRT1_PC4
+ 839              	.set Pin_25__0__INTTYPE, CYREG_PICU1_INTTYPE1
+ 840              	.set Pin_25__0__MASK, 0x02
+ 841              	.set Pin_25__0__PC, CYREG_PRT1_PC1
 ARM GAS  Generated_Source\PSoC5\CyBootAsmGnu.s 			page 204
 
 
  842              	.set Pin_25__0__PORT, 1
- 843              	.set Pin_25__0__SHIFT, 4
+ 843              	.set Pin_25__0__SHIFT, 1
  844              	.set Pin_25__AG, CYREG_PRT1_AG
  845              	.set Pin_25__AMUX, CYREG_PRT1_AMUX
  846              	.set Pin_25__BIE, CYREG_PRT1_BIE
@@ -12197,7 +12197,7 @@ ARM GAS  Generated_Source\PSoC5\CyBootAsmGnu.s 			page 1
  855              	.set Pin_25__INTTYPE_BASE, CYDEV_PICU_INTTYPE_PICU1_BASE
  856              	.set Pin_25__LCD_COM_SEG, CYREG_PRT1_LCD_COM_SEG
  857              	.set Pin_25__LCD_EN, CYREG_PRT1_LCD_EN
- 858              	.set Pin_25__MASK, 0x10
+ 858              	.set Pin_25__MASK, 0x02
  859              	.set Pin_25__PORT, 1
  860              	.set Pin_25__PRT, CYREG_PRT1_PRT
  861              	.set Pin_25__PRTDSI__CAPS_SEL, CYREG_PRT1_CAPS_SEL
@@ -12208,52 +12208,52 @@ ARM GAS  Generated_Source\PSoC5\CyBootAsmGnu.s 			page 1
  866              	.set Pin_25__PRTDSI__OUT_SEL1, CYREG_PRT1_OUT_SEL1
  867              	.set Pin_25__PRTDSI__SYNC_OUT, CYREG_PRT1_SYNC_OUT
  868              	.set Pin_25__PS, CYREG_PRT1_PS
- 869              	.set Pin_25__SHIFT, 4
+ 869              	.set Pin_25__SHIFT, 1
  870              	.set Pin_25__SLW, CYREG_PRT1_SLW
  871              	
  872              	/* Pin_26 */
- 873              	.set Pin_26__0__INTTYPE, CYREG_PICU1_INTTYPE5
- 874              	.set Pin_26__0__MASK, 0x20
- 875              	.set Pin_26__0__PC, CYREG_PRT1_PC5
- 876              	.set Pin_26__0__PORT, 1
- 877              	.set Pin_26__0__SHIFT, 5
- 878              	.set Pin_26__AG, CYREG_PRT1_AG
- 879              	.set Pin_26__AMUX, CYREG_PRT1_AMUX
- 880              	.set Pin_26__BIE, CYREG_PRT1_BIE
- 881              	.set Pin_26__BIT_MASK, CYREG_PRT1_BIT_MASK
- 882              	.set Pin_26__BYP, CYREG_PRT1_BYP
- 883              	.set Pin_26__CTL, CYREG_PRT1_CTL
- 884              	.set Pin_26__DM0, CYREG_PRT1_DM0
- 885              	.set Pin_26__DM1, CYREG_PRT1_DM1
- 886              	.set Pin_26__DM2, CYREG_PRT1_DM2
- 887              	.set Pin_26__DR, CYREG_PRT1_DR
- 888              	.set Pin_26__INP_DIS, CYREG_PRT1_INP_DIS
- 889              	.set Pin_26__INTTYPE_BASE, CYDEV_PICU_INTTYPE_PICU1_BASE
- 890              	.set Pin_26__LCD_COM_SEG, CYREG_PRT1_LCD_COM_SEG
- 891              	.set Pin_26__LCD_EN, CYREG_PRT1_LCD_EN
- 892              	.set Pin_26__MASK, 0x20
- 893              	.set Pin_26__PORT, 1
- 894              	.set Pin_26__PRT, CYREG_PRT1_PRT
- 895              	.set Pin_26__PRTDSI__CAPS_SEL, CYREG_PRT1_CAPS_SEL
- 896              	.set Pin_26__PRTDSI__DBL_SYNC_IN, CYREG_PRT1_DBL_SYNC_IN
- 897              	.set Pin_26__PRTDSI__OE_SEL0, CYREG_PRT1_OE_SEL0
- 898              	.set Pin_26__PRTDSI__OE_SEL1, CYREG_PRT1_OE_SEL1
+ 873              	.set Pin_26__0__INTTYPE, CYREG_PICU2_INTTYPE2
+ 874              	.set Pin_26__0__MASK, 0x04
+ 875              	.set Pin_26__0__PC, CYREG_PRT2_PC2
+ 876              	.set Pin_26__0__PORT, 2
+ 877              	.set Pin_26__0__SHIFT, 2
+ 878              	.set Pin_26__AG, CYREG_PRT2_AG
+ 879              	.set Pin_26__AMUX, CYREG_PRT2_AMUX
+ 880              	.set Pin_26__BIE, CYREG_PRT2_BIE
+ 881              	.set Pin_26__BIT_MASK, CYREG_PRT2_BIT_MASK
+ 882              	.set Pin_26__BYP, CYREG_PRT2_BYP
+ 883              	.set Pin_26__CTL, CYREG_PRT2_CTL
+ 884              	.set Pin_26__DM0, CYREG_PRT2_DM0
+ 885              	.set Pin_26__DM1, CYREG_PRT2_DM1
+ 886              	.set Pin_26__DM2, CYREG_PRT2_DM2
+ 887              	.set Pin_26__DR, CYREG_PRT2_DR
+ 888              	.set Pin_26__INP_DIS, CYREG_PRT2_INP_DIS
+ 889              	.set Pin_26__INTTYPE_BASE, CYDEV_PICU_INTTYPE_PICU2_BASE
+ 890              	.set Pin_26__LCD_COM_SEG, CYREG_PRT2_LCD_COM_SEG
+ 891              	.set Pin_26__LCD_EN, CYREG_PRT2_LCD_EN
+ 892              	.set Pin_26__MASK, 0x04
+ 893              	.set Pin_26__PORT, 2
+ 894              	.set Pin_26__PRT, CYREG_PRT2_PRT
+ 895              	.set Pin_26__PRTDSI__CAPS_SEL, CYREG_PRT2_CAPS_SEL
+ 896              	.set Pin_26__PRTDSI__DBL_SYNC_IN, CYREG_PRT2_DBL_SYNC_IN
+ 897              	.set Pin_26__PRTDSI__OE_SEL0, CYREG_PRT2_OE_SEL0
+ 898              	.set Pin_26__PRTDSI__OE_SEL1, CYREG_PRT2_OE_SEL1
 ARM GAS  Generated_Source\PSoC5\CyBootAsmGnu.s 			page 205
 
 
- 899              	.set Pin_26__PRTDSI__OUT_SEL0, CYREG_PRT1_OUT_SEL0
- 900              	.set Pin_26__PRTDSI__OUT_SEL1, CYREG_PRT1_OUT_SEL1
- 901              	.set Pin_26__PRTDSI__SYNC_OUT, CYREG_PRT1_SYNC_OUT
- 902              	.set Pin_26__PS, CYREG_PRT1_PS
- 903              	.set Pin_26__SHIFT, 5
- 904              	.set Pin_26__SLW, CYREG_PRT1_SLW
+ 899              	.set Pin_26__PRTDSI__OUT_SEL0, CYREG_PRT2_OUT_SEL0
+ 900              	.set Pin_26__PRTDSI__OUT_SEL1, CYREG_PRT2_OUT_SEL1
+ 901              	.set Pin_26__PRTDSI__SYNC_OUT, CYREG_PRT2_SYNC_OUT
+ 902              	.set Pin_26__PS, CYREG_PRT2_PS
+ 903              	.set Pin_26__SHIFT, 2
+ 904              	.set Pin_26__SLW, CYREG_PRT2_SLW
  905              	
  906              	/* Pin_27 */
- 907              	.set Pin_27__0__INTTYPE, CYREG_PICU1_INTTYPE6
- 908              	.set Pin_27__0__MASK, 0x40
- 909              	.set Pin_27__0__PC, CYREG_PRT1_PC6
+ 907              	.set Pin_27__0__INTTYPE, CYREG_PICU1_INTTYPE2
+ 908              	.set Pin_27__0__MASK, 0x04
+ 909              	.set Pin_27__0__PC, CYREG_PRT1_PC2
  910              	.set Pin_27__0__PORT, 1
- 911              	.set Pin_27__0__SHIFT, 6
+ 911              	.set Pin_27__0__SHIFT, 2
  912              	.set Pin_27__AG, CYREG_PRT1_AG
  913              	.set Pin_27__AMUX, CYREG_PRT1_AMUX
  914              	.set Pin_27__BIE, CYREG_PRT1_BIE
@@ -12268,7 +12268,7 @@ ARM GAS  Generated_Source\PSoC5\CyBootAsmGnu.s 			page 1
  923              	.set Pin_27__INTTYPE_BASE, CYDEV_PICU_INTTYPE_PICU1_BASE
  924              	.set Pin_27__LCD_COM_SEG, CYREG_PRT1_LCD_COM_SEG
  925              	.set Pin_27__LCD_EN, CYREG_PRT1_LCD_EN
- 926              	.set Pin_27__MASK, 0x40
+ 926              	.set Pin_27__MASK, 0x04
  927              	.set Pin_27__PORT, 1
  928              	.set Pin_27__PRT, CYREG_PRT1_PRT
  929              	.set Pin_27__PRTDSI__CAPS_SEL, CYREG_PRT1_CAPS_SEL
@@ -12279,187 +12279,187 @@ ARM GAS  Generated_Source\PSoC5\CyBootAsmGnu.s 			page 1
  934              	.set Pin_27__PRTDSI__OUT_SEL1, CYREG_PRT1_OUT_SEL1
  935              	.set Pin_27__PRTDSI__SYNC_OUT, CYREG_PRT1_SYNC_OUT
  936              	.set Pin_27__PS, CYREG_PRT1_PS
- 937              	.set Pin_27__SHIFT, 6
+ 937              	.set Pin_27__SHIFT, 2
  938              	.set Pin_27__SLW, CYREG_PRT1_SLW
  939              	
  940              	/* Pin_28 */
- 941              	.set Pin_28__0__INTTYPE, CYREG_PICU15_INTTYPE0
+ 941              	.set Pin_28__0__INTTYPE, CYREG_PICU3_INTTYPE0
  942              	.set Pin_28__0__MASK, 0x01
- 943              	.set Pin_28__0__PC, CYREG_IO_PC_PRT15_PC0
- 944              	.set Pin_28__0__PORT, 15
+ 943              	.set Pin_28__0__PC, CYREG_PRT3_PC0
+ 944              	.set Pin_28__0__PORT, 3
  945              	.set Pin_28__0__SHIFT, 0
- 946              	.set Pin_28__AG, CYREG_PRT15_AG
- 947              	.set Pin_28__AMUX, CYREG_PRT15_AMUX
- 948              	.set Pin_28__BIE, CYREG_PRT15_BIE
- 949              	.set Pin_28__BIT_MASK, CYREG_PRT15_BIT_MASK
- 950              	.set Pin_28__BYP, CYREG_PRT15_BYP
- 951              	.set Pin_28__CTL, CYREG_PRT15_CTL
- 952              	.set Pin_28__DM0, CYREG_PRT15_DM0
- 953              	.set Pin_28__DM1, CYREG_PRT15_DM1
- 954              	.set Pin_28__DM2, CYREG_PRT15_DM2
- 955              	.set Pin_28__DR, CYREG_PRT15_DR
+ 946              	.set Pin_28__AG, CYREG_PRT3_AG
+ 947              	.set Pin_28__AMUX, CYREG_PRT3_AMUX
+ 948              	.set Pin_28__BIE, CYREG_PRT3_BIE
+ 949              	.set Pin_28__BIT_MASK, CYREG_PRT3_BIT_MASK
+ 950              	.set Pin_28__BYP, CYREG_PRT3_BYP
+ 951              	.set Pin_28__CTL, CYREG_PRT3_CTL
+ 952              	.set Pin_28__DM0, CYREG_PRT3_DM0
+ 953              	.set Pin_28__DM1, CYREG_PRT3_DM1
+ 954              	.set Pin_28__DM2, CYREG_PRT3_DM2
+ 955              	.set Pin_28__DR, CYREG_PRT3_DR
 ARM GAS  Generated_Source\PSoC5\CyBootAsmGnu.s 			page 206
 
 
- 956              	.set Pin_28__INP_DIS, CYREG_PRT15_INP_DIS
- 957              	.set Pin_28__INTTYPE_BASE, CYDEV_PICU_INTTYPE_PICU15_BASE
- 958              	.set Pin_28__LCD_COM_SEG, CYREG_PRT15_LCD_COM_SEG
- 959              	.set Pin_28__LCD_EN, CYREG_PRT15_LCD_EN
+ 956              	.set Pin_28__INP_DIS, CYREG_PRT3_INP_DIS
+ 957              	.set Pin_28__INTTYPE_BASE, CYDEV_PICU_INTTYPE_PICU3_BASE
+ 958              	.set Pin_28__LCD_COM_SEG, CYREG_PRT3_LCD_COM_SEG
+ 959              	.set Pin_28__LCD_EN, CYREG_PRT3_LCD_EN
  960              	.set Pin_28__MASK, 0x01
- 961              	.set Pin_28__PORT, 15
- 962              	.set Pin_28__PRT, CYREG_PRT15_PRT
- 963              	.set Pin_28__PRTDSI__CAPS_SEL, CYREG_PRT15_CAPS_SEL
- 964              	.set Pin_28__PRTDSI__DBL_SYNC_IN, CYREG_PRT15_DBL_SYNC_IN
- 965              	.set Pin_28__PRTDSI__OE_SEL0, CYREG_PRT15_OE_SEL0
- 966              	.set Pin_28__PRTDSI__OE_SEL1, CYREG_PRT15_OE_SEL1
- 967              	.set Pin_28__PRTDSI__OUT_SEL0, CYREG_PRT15_OUT_SEL0
- 968              	.set Pin_28__PRTDSI__OUT_SEL1, CYREG_PRT15_OUT_SEL1
- 969              	.set Pin_28__PRTDSI__SYNC_OUT, CYREG_PRT15_SYNC_OUT
- 970              	.set Pin_28__PS, CYREG_PRT15_PS
+ 961              	.set Pin_28__PORT, 3
+ 962              	.set Pin_28__PRT, CYREG_PRT3_PRT
+ 963              	.set Pin_28__PRTDSI__CAPS_SEL, CYREG_PRT3_CAPS_SEL
+ 964              	.set Pin_28__PRTDSI__DBL_SYNC_IN, CYREG_PRT3_DBL_SYNC_IN
+ 965              	.set Pin_28__PRTDSI__OE_SEL0, CYREG_PRT3_OE_SEL0
+ 966              	.set Pin_28__PRTDSI__OE_SEL1, CYREG_PRT3_OE_SEL1
+ 967              	.set Pin_28__PRTDSI__OUT_SEL0, CYREG_PRT3_OUT_SEL0
+ 968              	.set Pin_28__PRTDSI__OUT_SEL1, CYREG_PRT3_OUT_SEL1
+ 969              	.set Pin_28__PRTDSI__SYNC_OUT, CYREG_PRT3_SYNC_OUT
+ 970              	.set Pin_28__PS, CYREG_PRT3_PS
  971              	.set Pin_28__SHIFT, 0
- 972              	.set Pin_28__SLW, CYREG_PRT15_SLW
+ 972              	.set Pin_28__SLW, CYREG_PRT3_SLW
  973              	
  974              	/* Pin_29 */
- 975              	.set Pin_29__0__INTTYPE, CYREG_PICU15_INTTYPE1
- 976              	.set Pin_29__0__MASK, 0x02
- 977              	.set Pin_29__0__PC, CYREG_IO_PC_PRT15_PC1
- 978              	.set Pin_29__0__PORT, 15
- 979              	.set Pin_29__0__SHIFT, 1
- 980              	.set Pin_29__AG, CYREG_PRT15_AG
- 981              	.set Pin_29__AMUX, CYREG_PRT15_AMUX
- 982              	.set Pin_29__BIE, CYREG_PRT15_BIE
- 983              	.set Pin_29__BIT_MASK, CYREG_PRT15_BIT_MASK
- 984              	.set Pin_29__BYP, CYREG_PRT15_BYP
- 985              	.set Pin_29__CTL, CYREG_PRT15_CTL
- 986              	.set Pin_29__DM0, CYREG_PRT15_DM0
- 987              	.set Pin_29__DM1, CYREG_PRT15_DM1
- 988              	.set Pin_29__DM2, CYREG_PRT15_DM2
- 989              	.set Pin_29__DR, CYREG_PRT15_DR
- 990              	.set Pin_29__INP_DIS, CYREG_PRT15_INP_DIS
- 991              	.set Pin_29__INTTYPE_BASE, CYDEV_PICU_INTTYPE_PICU15_BASE
- 992              	.set Pin_29__LCD_COM_SEG, CYREG_PRT15_LCD_COM_SEG
- 993              	.set Pin_29__LCD_EN, CYREG_PRT15_LCD_EN
- 994              	.set Pin_29__MASK, 0x02
- 995              	.set Pin_29__PORT, 15
- 996              	.set Pin_29__PRT, CYREG_PRT15_PRT
- 997              	.set Pin_29__PRTDSI__CAPS_SEL, CYREG_PRT15_CAPS_SEL
- 998              	.set Pin_29__PRTDSI__DBL_SYNC_IN, CYREG_PRT15_DBL_SYNC_IN
- 999              	.set Pin_29__PRTDSI__OE_SEL0, CYREG_PRT15_OE_SEL0
- 1000              	.set Pin_29__PRTDSI__OE_SEL1, CYREG_PRT15_OE_SEL1
- 1001              	.set Pin_29__PRTDSI__OUT_SEL0, CYREG_PRT15_OUT_SEL0
- 1002              	.set Pin_29__PRTDSI__OUT_SEL1, CYREG_PRT15_OUT_SEL1
- 1003              	.set Pin_29__PRTDSI__SYNC_OUT, CYREG_PRT15_SYNC_OUT
- 1004              	.set Pin_29__PS, CYREG_PRT15_PS
- 1005              	.set Pin_29__SHIFT, 1
- 1006              	.set Pin_29__SLW, CYREG_PRT15_SLW
+ 975              	.set Pin_29__0__INTTYPE, CYREG_PICU3_INTTYPE4
+ 976              	.set Pin_29__0__MASK, 0x10
+ 977              	.set Pin_29__0__PC, CYREG_PRT3_PC4
+ 978              	.set Pin_29__0__PORT, 3
+ 979              	.set Pin_29__0__SHIFT, 4
+ 980              	.set Pin_29__AG, CYREG_PRT3_AG
+ 981              	.set Pin_29__AMUX, CYREG_PRT3_AMUX
+ 982              	.set Pin_29__BIE, CYREG_PRT3_BIE
+ 983              	.set Pin_29__BIT_MASK, CYREG_PRT3_BIT_MASK
+ 984              	.set Pin_29__BYP, CYREG_PRT3_BYP
+ 985              	.set Pin_29__CTL, CYREG_PRT3_CTL
+ 986              	.set Pin_29__DM0, CYREG_PRT3_DM0
+ 987              	.set Pin_29__DM1, CYREG_PRT3_DM1
+ 988              	.set Pin_29__DM2, CYREG_PRT3_DM2
+ 989              	.set Pin_29__DR, CYREG_PRT3_DR
+ 990              	.set Pin_29__INP_DIS, CYREG_PRT3_INP_DIS
+ 991              	.set Pin_29__INTTYPE_BASE, CYDEV_PICU_INTTYPE_PICU3_BASE
+ 992              	.set Pin_29__LCD_COM_SEG, CYREG_PRT3_LCD_COM_SEG
+ 993              	.set Pin_29__LCD_EN, CYREG_PRT3_LCD_EN
+ 994              	.set Pin_29__MASK, 0x10
+ 995              	.set Pin_29__PORT, 3
+ 996              	.set Pin_29__PRT, CYREG_PRT3_PRT
+ 997              	.set Pin_29__PRTDSI__CAPS_SEL, CYREG_PRT3_CAPS_SEL
+ 998              	.set Pin_29__PRTDSI__DBL_SYNC_IN, CYREG_PRT3_DBL_SYNC_IN
+ 999              	.set Pin_29__PRTDSI__OE_SEL0, CYREG_PRT3_OE_SEL0
+ 1000              	.set Pin_29__PRTDSI__OE_SEL1, CYREG_PRT3_OE_SEL1
+ 1001              	.set Pin_29__PRTDSI__OUT_SEL0, CYREG_PRT3_OUT_SEL0
+ 1002              	.set Pin_29__PRTDSI__OUT_SEL1, CYREG_PRT3_OUT_SEL1
+ 1003              	.set Pin_29__PRTDSI__SYNC_OUT, CYREG_PRT3_SYNC_OUT
+ 1004              	.set Pin_29__PS, CYREG_PRT3_PS
+ 1005              	.set Pin_29__SHIFT, 4
+ 1006              	.set Pin_29__SLW, CYREG_PRT3_SLW
  1007              	
  1008              	/* Pin_30 */
- 1009              	.set Pin_30__0__INTTYPE, CYREG_PICU3_INTTYPE0
+ 1009              	.set Pin_30__0__INTTYPE, CYREG_PICU2_INTTYPE0
  1010              	.set Pin_30__0__MASK, 0x01
- 1011              	.set Pin_30__0__PC, CYREG_PRT3_PC0
- 1012              	.set Pin_30__0__PORT, 3
+ 1011              	.set Pin_30__0__PC, CYREG_PRT2_PC0
+ 1012              	.set Pin_30__0__PORT, 2
 ARM GAS  Generated_Source\PSoC5\CyBootAsmGnu.s 			page 207
 
 
  1013              	.set Pin_30__0__SHIFT, 0
- 1014              	.set Pin_30__AG, CYREG_PRT3_AG
- 1015              	.set Pin_30__AMUX, CYREG_PRT3_AMUX
- 1016              	.set Pin_30__BIE, CYREG_PRT3_BIE
- 1017              	.set Pin_30__BIT_MASK, CYREG_PRT3_BIT_MASK
- 1018              	.set Pin_30__BYP, CYREG_PRT3_BYP
- 1019              	.set Pin_30__CTL, CYREG_PRT3_CTL
- 1020              	.set Pin_30__DM0, CYREG_PRT3_DM0
- 1021              	.set Pin_30__DM1, CYREG_PRT3_DM1
- 1022              	.set Pin_30__DM2, CYREG_PRT3_DM2
- 1023              	.set Pin_30__DR, CYREG_PRT3_DR
- 1024              	.set Pin_30__INP_DIS, CYREG_PRT3_INP_DIS
- 1025              	.set Pin_30__INTTYPE_BASE, CYDEV_PICU_INTTYPE_PICU3_BASE
- 1026              	.set Pin_30__LCD_COM_SEG, CYREG_PRT3_LCD_COM_SEG
- 1027              	.set Pin_30__LCD_EN, CYREG_PRT3_LCD_EN
+ 1014              	.set Pin_30__AG, CYREG_PRT2_AG
+ 1015              	.set Pin_30__AMUX, CYREG_PRT2_AMUX
+ 1016              	.set Pin_30__BIE, CYREG_PRT2_BIE
+ 1017              	.set Pin_30__BIT_MASK, CYREG_PRT2_BIT_MASK
+ 1018              	.set Pin_30__BYP, CYREG_PRT2_BYP
+ 1019              	.set Pin_30__CTL, CYREG_PRT2_CTL
+ 1020              	.set Pin_30__DM0, CYREG_PRT2_DM0
+ 1021              	.set Pin_30__DM1, CYREG_PRT2_DM1
+ 1022              	.set Pin_30__DM2, CYREG_PRT2_DM2
+ 1023              	.set Pin_30__DR, CYREG_PRT2_DR
+ 1024              	.set Pin_30__INP_DIS, CYREG_PRT2_INP_DIS
+ 1025              	.set Pin_30__INTTYPE_BASE, CYDEV_PICU_INTTYPE_PICU2_BASE
+ 1026              	.set Pin_30__LCD_COM_SEG, CYREG_PRT2_LCD_COM_SEG
+ 1027              	.set Pin_30__LCD_EN, CYREG_PRT2_LCD_EN
  1028              	.set Pin_30__MASK, 0x01
- 1029              	.set Pin_30__PORT, 3
- 1030              	.set Pin_30__PRT, CYREG_PRT3_PRT
- 1031              	.set Pin_30__PRTDSI__CAPS_SEL, CYREG_PRT3_CAPS_SEL
- 1032              	.set Pin_30__PRTDSI__DBL_SYNC_IN, CYREG_PRT3_DBL_SYNC_IN
- 1033              	.set Pin_30__PRTDSI__OE_SEL0, CYREG_PRT3_OE_SEL0
- 1034              	.set Pin_30__PRTDSI__OE_SEL1, CYREG_PRT3_OE_SEL1
- 1035              	.set Pin_30__PRTDSI__OUT_SEL0, CYREG_PRT3_OUT_SEL0
- 1036              	.set Pin_30__PRTDSI__OUT_SEL1, CYREG_PRT3_OUT_SEL1
- 1037              	.set Pin_30__PRTDSI__SYNC_OUT, CYREG_PRT3_SYNC_OUT
- 1038              	.set Pin_30__PS, CYREG_PRT3_PS
+ 1029              	.set Pin_30__PORT, 2
+ 1030              	.set Pin_30__PRT, CYREG_PRT2_PRT
+ 1031              	.set Pin_30__PRTDSI__CAPS_SEL, CYREG_PRT2_CAPS_SEL
+ 1032              	.set Pin_30__PRTDSI__DBL_SYNC_IN, CYREG_PRT2_DBL_SYNC_IN
+ 1033              	.set Pin_30__PRTDSI__OE_SEL0, CYREG_PRT2_OE_SEL0
+ 1034              	.set Pin_30__PRTDSI__OE_SEL1, CYREG_PRT2_OE_SEL1
+ 1035              	.set Pin_30__PRTDSI__OUT_SEL0, CYREG_PRT2_OUT_SEL0
+ 1036              	.set Pin_30__PRTDSI__OUT_SEL1, CYREG_PRT2_OUT_SEL1
+ 1037              	.set Pin_30__PRTDSI__SYNC_OUT, CYREG_PRT2_SYNC_OUT
+ 1038              	.set Pin_30__PS, CYREG_PRT2_PS
  1039              	.set Pin_30__SHIFT, 0
- 1040              	.set Pin_30__SLW, CYREG_PRT3_SLW
+ 1040              	.set Pin_30__SLW, CYREG_PRT2_SLW
  1041              	
  1042              	/* Pin_31 */
- 1043              	.set Pin_31__0__INTTYPE, CYREG_PICU3_INTTYPE1
- 1044              	.set Pin_31__0__MASK, 0x02
- 1045              	.set Pin_31__0__PC, CYREG_PRT3_PC1
- 1046              	.set Pin_31__0__PORT, 3
- 1047              	.set Pin_31__0__SHIFT, 1
- 1048              	.set Pin_31__AG, CYREG_PRT3_AG
- 1049              	.set Pin_31__AMUX, CYREG_PRT3_AMUX
- 1050              	.set Pin_31__BIE, CYREG_PRT3_BIE
- 1051              	.set Pin_31__BIT_MASK, CYREG_PRT3_BIT_MASK
- 1052              	.set Pin_31__BYP, CYREG_PRT3_BYP
- 1053              	.set Pin_31__CTL, CYREG_PRT3_CTL
- 1054              	.set Pin_31__DM0, CYREG_PRT3_DM0
- 1055              	.set Pin_31__DM1, CYREG_PRT3_DM1
- 1056              	.set Pin_31__DM2, CYREG_PRT3_DM2
- 1057              	.set Pin_31__DR, CYREG_PRT3_DR
- 1058              	.set Pin_31__INP_DIS, CYREG_PRT3_INP_DIS
- 1059              	.set Pin_31__INTTYPE_BASE, CYDEV_PICU_INTTYPE_PICU3_BASE
- 1060              	.set Pin_31__LCD_COM_SEG, CYREG_PRT3_LCD_COM_SEG
- 1061              	.set Pin_31__LCD_EN, CYREG_PRT3_LCD_EN
- 1062              	.set Pin_31__MASK, 0x02
- 1063              	.set Pin_31__PORT, 3
- 1064              	.set Pin_31__PRT, CYREG_PRT3_PRT
- 1065              	.set Pin_31__PRTDSI__CAPS_SEL, CYREG_PRT3_CAPS_SEL
- 1066              	.set Pin_31__PRTDSI__DBL_SYNC_IN, CYREG_PRT3_DBL_SYNC_IN
- 1067              	.set Pin_31__PRTDSI__OE_SEL0, CYREG_PRT3_OE_SEL0
- 1068              	.set Pin_31__PRTDSI__OE_SEL1, CYREG_PRT3_OE_SEL1
- 1069              	.set Pin_31__PRTDSI__OUT_SEL0, CYREG_PRT3_OUT_SEL0
+ 1043              	.set Pin_31__0__INTTYPE, CYREG_PICU0_INTTYPE0
+ 1044              	.set Pin_31__0__MASK, 0x01
+ 1045              	.set Pin_31__0__PC, CYREG_PRT0_PC0
+ 1046              	.set Pin_31__0__PORT, 0
+ 1047              	.set Pin_31__0__SHIFT, 0
+ 1048              	.set Pin_31__AG, CYREG_PRT0_AG
+ 1049              	.set Pin_31__AMUX, CYREG_PRT0_AMUX
+ 1050              	.set Pin_31__BIE, CYREG_PRT0_BIE
+ 1051              	.set Pin_31__BIT_MASK, CYREG_PRT0_BIT_MASK
+ 1052              	.set Pin_31__BYP, CYREG_PRT0_BYP
+ 1053              	.set Pin_31__CTL, CYREG_PRT0_CTL
+ 1054              	.set Pin_31__DM0, CYREG_PRT0_DM0
+ 1055              	.set Pin_31__DM1, CYREG_PRT0_DM1
+ 1056              	.set Pin_31__DM2, CYREG_PRT0_DM2
+ 1057              	.set Pin_31__DR, CYREG_PRT0_DR
+ 1058              	.set Pin_31__INP_DIS, CYREG_PRT0_INP_DIS
+ 1059              	.set Pin_31__INTTYPE_BASE, CYDEV_PICU_INTTYPE_PICU0_BASE
+ 1060              	.set Pin_31__LCD_COM_SEG, CYREG_PRT0_LCD_COM_SEG
+ 1061              	.set Pin_31__LCD_EN, CYREG_PRT0_LCD_EN
+ 1062              	.set Pin_31__MASK, 0x01
+ 1063              	.set Pin_31__PORT, 0
+ 1064              	.set Pin_31__PRT, CYREG_PRT0_PRT
+ 1065              	.set Pin_31__PRTDSI__CAPS_SEL, CYREG_PRT0_CAPS_SEL
+ 1066              	.set Pin_31__PRTDSI__DBL_SYNC_IN, CYREG_PRT0_DBL_SYNC_IN
+ 1067              	.set Pin_31__PRTDSI__OE_SEL0, CYREG_PRT0_OE_SEL0
+ 1068              	.set Pin_31__PRTDSI__OE_SEL1, CYREG_PRT0_OE_SEL1
+ 1069              	.set Pin_31__PRTDSI__OUT_SEL0, CYREG_PRT0_OUT_SEL0
 ARM GAS  Generated_Source\PSoC5\CyBootAsmGnu.s 			page 208
 
 
- 1070              	.set Pin_31__PRTDSI__OUT_SEL1, CYREG_PRT3_OUT_SEL1
- 1071              	.set Pin_31__PRTDSI__SYNC_OUT, CYREG_PRT3_SYNC_OUT
- 1072              	.set Pin_31__PS, CYREG_PRT3_PS
- 1073              	.set Pin_31__SHIFT, 1
- 1074              	.set Pin_31__SLW, CYREG_PRT3_SLW
+ 1070              	.set Pin_31__PRTDSI__OUT_SEL1, CYREG_PRT0_OUT_SEL1
+ 1071              	.set Pin_31__PRTDSI__SYNC_OUT, CYREG_PRT0_SYNC_OUT
+ 1072              	.set Pin_31__PS, CYREG_PRT0_PS
+ 1073              	.set Pin_31__SHIFT, 0
+ 1074              	.set Pin_31__SLW, CYREG_PRT0_SLW
  1075              	
  1076              	/* Pin_32 */
- 1077              	.set Pin_32__0__INTTYPE, CYREG_PICU15_INTTYPE2
- 1078              	.set Pin_32__0__MASK, 0x04
- 1079              	.set Pin_32__0__PC, CYREG_IO_PC_PRT15_PC2
- 1080              	.set Pin_32__0__PORT, 15
- 1081              	.set Pin_32__0__SHIFT, 2
- 1082              	.set Pin_32__AG, CYREG_PRT15_AG
- 1083              	.set Pin_32__AMUX, CYREG_PRT15_AMUX
- 1084              	.set Pin_32__BIE, CYREG_PRT15_BIE
- 1085              	.set Pin_32__BIT_MASK, CYREG_PRT15_BIT_MASK
- 1086              	.set Pin_32__BYP, CYREG_PRT15_BYP
- 1087              	.set Pin_32__CTL, CYREG_PRT15_CTL
- 1088              	.set Pin_32__DM0, CYREG_PRT15_DM0
- 1089              	.set Pin_32__DM1, CYREG_PRT15_DM1
- 1090              	.set Pin_32__DM2, CYREG_PRT15_DM2
- 1091              	.set Pin_32__DR, CYREG_PRT15_DR
- 1092              	.set Pin_32__INP_DIS, CYREG_PRT15_INP_DIS
- 1093              	.set Pin_32__INTTYPE_BASE, CYDEV_PICU_INTTYPE_PICU15_BASE
- 1094              	.set Pin_32__LCD_COM_SEG, CYREG_PRT15_LCD_COM_SEG
- 1095              	.set Pin_32__LCD_EN, CYREG_PRT15_LCD_EN
- 1096              	.set Pin_32__MASK, 0x04
- 1097              	.set Pin_32__PORT, 15
- 1098              	.set Pin_32__PRT, CYREG_PRT15_PRT
- 1099              	.set Pin_32__PRTDSI__CAPS_SEL, CYREG_PRT15_CAPS_SEL
- 1100              	.set Pin_32__PRTDSI__DBL_SYNC_IN, CYREG_PRT15_DBL_SYNC_IN
- 1101              	.set Pin_32__PRTDSI__OE_SEL0, CYREG_PRT15_OE_SEL0
- 1102              	.set Pin_32__PRTDSI__OE_SEL1, CYREG_PRT15_OE_SEL1
- 1103              	.set Pin_32__PRTDSI__OUT_SEL0, CYREG_PRT15_OUT_SEL0
- 1104              	.set Pin_32__PRTDSI__OUT_SEL1, CYREG_PRT15_OUT_SEL1
- 1105              	.set Pin_32__PRTDSI__SYNC_OUT, CYREG_PRT15_SYNC_OUT
- 1106              	.set Pin_32__PS, CYREG_PRT15_PS
- 1107              	.set Pin_32__SHIFT, 2
- 1108              	.set Pin_32__SLW, CYREG_PRT15_SLW
+ 1077              	.set Pin_32__0__INTTYPE, CYREG_PICU1_INTTYPE3
+ 1078              	.set Pin_32__0__MASK, 0x08
+ 1079              	.set Pin_32__0__PC, CYREG_PRT1_PC3
+ 1080              	.set Pin_32__0__PORT, 1
+ 1081              	.set Pin_32__0__SHIFT, 3
+ 1082              	.set Pin_32__AG, CYREG_PRT1_AG
+ 1083              	.set Pin_32__AMUX, CYREG_PRT1_AMUX
+ 1084              	.set Pin_32__BIE, CYREG_PRT1_BIE
+ 1085              	.set Pin_32__BIT_MASK, CYREG_PRT1_BIT_MASK
+ 1086              	.set Pin_32__BYP, CYREG_PRT1_BYP
+ 1087              	.set Pin_32__CTL, CYREG_PRT1_CTL
+ 1088              	.set Pin_32__DM0, CYREG_PRT1_DM0
+ 1089              	.set Pin_32__DM1, CYREG_PRT1_DM1
+ 1090              	.set Pin_32__DM2, CYREG_PRT1_DM2
+ 1091              	.set Pin_32__DR, CYREG_PRT1_DR
+ 1092              	.set Pin_32__INP_DIS, CYREG_PRT1_INP_DIS
+ 1093              	.set Pin_32__INTTYPE_BASE, CYDEV_PICU_INTTYPE_PICU1_BASE
+ 1094              	.set Pin_32__LCD_COM_SEG, CYREG_PRT1_LCD_COM_SEG
+ 1095              	.set Pin_32__LCD_EN, CYREG_PRT1_LCD_EN
+ 1096              	.set Pin_32__MASK, 0x08
+ 1097              	.set Pin_32__PORT, 1
+ 1098              	.set Pin_32__PRT, CYREG_PRT1_PRT
+ 1099              	.set Pin_32__PRTDSI__CAPS_SEL, CYREG_PRT1_CAPS_SEL
+ 1100              	.set Pin_32__PRTDSI__DBL_SYNC_IN, CYREG_PRT1_DBL_SYNC_IN
+ 1101              	.set Pin_32__PRTDSI__OE_SEL0, CYREG_PRT1_OE_SEL0
+ 1102              	.set Pin_32__PRTDSI__OE_SEL1, CYREG_PRT1_OE_SEL1
+ 1103              	.set Pin_32__PRTDSI__OUT_SEL0, CYREG_PRT1_OUT_SEL0
+ 1104              	.set Pin_32__PRTDSI__OUT_SEL1, CYREG_PRT1_OUT_SEL1
+ 1105              	.set Pin_32__PRTDSI__SYNC_OUT, CYREG_PRT1_SYNC_OUT
+ 1106              	.set Pin_32__PS, CYREG_PRT1_PS
+ 1107              	.set Pin_32__SHIFT, 3
+ 1108              	.set Pin_32__SLW, CYREG_PRT1_SLW
  1109              	
  1110              	/* USBFS_1 */
  1111              	.set USBFS_1_arb_int__INTC_CLR_EN_REG, CYREG_NVIC_CLRENA0
@@ -12864,11 +12864,11 @@ ARM GAS  Generated_Source\PSoC5\CyBootAsmGnu.s 			page 1
  1489              	.set CYDEV_DEBUG_ENABLE_MASK, 0x20
  1490              	.set CYDEV_DEBUG_ENABLE_REGISTER, CYREG_MLOGIC_DEBUG
  1491              	.set CYDEV_DEBUGGING_DPS_Disable, 3
- 1492              	.set CYDEV_DEBUGGING_DPS_JTAG_4, 1
- 1493              	.set CYDEV_DEBUGGING_DPS_JTAG_5, 0
- 1494              	.set CYDEV_DEBUGGING_DPS_SWD, 2
- 1495              	.set CYDEV_DEBUGGING_DPS_SWD_SWV, 6
- 1496              	.set CYDEV_DEBUGGING_DPS, CYDEV_DEBUGGING_DPS_SWD_SWV
+ 1492              	.set CYDEV_DEBUGGING_DPS, CYDEV_DEBUGGING_DPS_Disable
+ 1493              	.set CYDEV_DEBUGGING_DPS_JTAG_4, 1
+ 1494              	.set CYDEV_DEBUGGING_DPS_JTAG_5, 0
+ 1495              	.set CYDEV_DEBUGGING_DPS_SWD, 2
+ 1496              	.set CYDEV_DEBUGGING_DPS_SWD_SWV, 6
  1497              	.set CYDEV_DEBUGGING_ENABLE, 1
  1498              	.set CYDEV_DEBUGGING_XRES, 0
  1499              	.set CYDEV_DMA_CHANNELS_AVAILABLE, 24

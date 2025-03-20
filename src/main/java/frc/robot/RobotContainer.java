@@ -200,8 +200,8 @@ public class RobotContainer {
     // algae.setDefaultCommand(new InstantCommand(() -> algae.setPosition(36.6), algae));
     // // // Lock to 0° when triangle button is held
 
-    elevator.setDefaultCommand(
-        Commands.runOnce(() -> elevator.setPosition(Constants.Elevator.intake), elevator));
+    // elevator.setDefaultCommand(
+    //     Commands.runOnce(() -> elevator.setPosition(Constants.Elevator.intake), elevator));
 
     controller
         .triangle()
@@ -275,14 +275,14 @@ public class RobotContainer {
     jimmy
         .button(20)
         .whileTrue(
-            Commands.runEnd(() -> coral.setSpeed(-0.15), () -> coral.setSpeed(0), coral)
+            Commands.runEnd(() -> coral.setSpeed(-0.4), () -> coral.setSpeed(0), coral)
                 .alongWith(mled.runPattern(LEDPattern.solid(Color.kGreen))));
 
     // Outtake the coral
     jimmy
         .button(21)
         .whileTrue(
-            Commands.runEnd(() -> coral.setSpeed(0.15), () -> coral.setSpeed(0), coral)
+            Commands.runEnd(() -> coral.setSpeed(0.3), () -> coral.setSpeed(0), coral)
                 .alongWith(mled.runPattern(LEDPattern.solid(Color.kRed))));
 
     // Intake the coral with higher speed and score L1

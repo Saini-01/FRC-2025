@@ -22,7 +22,7 @@ public class led extends SubsystemBase {
 
     setDefaultCommand(
         runPattern(
-            LEDPattern.gradient(GradientType.kContinuous, Color.kPurple, Color.kGold)
+            LEDPattern.gradient(GradientType.kContinuous, Color.kGreen, Color.kGold)
                 .breathe(Seconds.of(2))));
   }
 

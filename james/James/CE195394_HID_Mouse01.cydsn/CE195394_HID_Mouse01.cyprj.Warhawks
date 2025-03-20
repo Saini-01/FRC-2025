@@ -1083,202 +1083,6 @@
 </dependency_info>
 <dependency_info name="c9323d49-d323-40b8-9b59-cc008d68a989@Release@CortexM3" xml_contents_version="2">
 <CyGuid_1173175f-1b9b-4ad4-a065-754a48a27021 type_name="CyDesigner.Common.Base.CyFileDeps" version="1">
-<file name=".\ARM_GCC_541\Release\main.o">
-<dep name=".\Generated_Source\PSoC5\CyDmac.h" />
-<dep name=".\Generated_Source\PSoC5\CyFlash.h" />
-<dep name=".\Generated_Source\PSoC5\CyLib.h" />
-<dep name=".\Generated_Source\PSoC5\CySpc.h" />
-<dep name=".\Generated_Source\PSoC5\Pin_1.h" />
-<dep name=".\Generated_Source\PSoC5\Pin_10.h" />
-<dep name=".\Generated_Source\PSoC5\Pin_10_aliases.h" />
-<dep name=".\Generated_Source\PSoC5\Pin_11.h" />
-<dep name=".\Generated_Source\PSoC5\Pin_11_aliases.h" />
-<dep name=".\Generated_Source\PSoC5\Pin_12.h" />
-<dep name=".\Generated_Source\PSoC5\Pin_12_aliases.h" />
-<dep name=".\Generated_Source\PSoC5\Pin_13.h" />
-<dep name=".\Generated_Source\PSoC5\Pin_13_aliases.h" />
-<dep name=".\Generated_Source\PSoC5\Pin_14.h" />
-<dep name=".\Generated_Source\PSoC5\Pin_14_aliases.h" />
-<dep name=".\Generated_Source\PSoC5\Pin_15.h" />
-<dep name=".\Generated_Source\PSoC5\Pin_15_aliases.h" />
-<dep name=".\Generated_Source\PSoC5\Pin_16.h" />
-<dep name=".\Generated_Source\PSoC5\Pin_16_aliases.h" />
-<dep name=".\Generated_Source\PSoC5\Pin_17.h" />
-<dep name=".\Generated_Source\PSoC5\Pin_17_aliases.h" />
-<dep name=".\Generated_Source\PSoC5\Pin_18.h" />
-<dep name=".\Generated_Source\PSoC5\Pin_18_aliases.h" />
-<dep name=".\Generated_Source\PSoC5\Pin_19.h" />
-<dep name=".\Generated_Source\PSoC5\Pin_19_aliases.h" />
-<dep name=".\Generated_Source\PSoC5\Pin_1_aliases.h" />
-<dep name=".\Generated_Source\PSoC5\Pin_2.h" />
-<dep name=".\Generated_Source\PSoC5\Pin_20.h" />
-<dep name=".\Generated_Source\PSoC5\Pin_20_aliases.h" />
-<dep name=".\Generated_Source\PSoC5\Pin_21.h" />
-<dep name=".\Generated_Source\PSoC5\Pin_21_aliases.h" />
-<dep name=".\Generated_Source\PSoC5\Pin_22.h" />
-<dep name=".\Generated_Source\PSoC5\Pin_22_aliases.h" />
-<dep name=".\Generated_Source\PSoC5\Pin_23.h" />
-<dep name=".\Generated_Source\PSoC5\Pin_23_aliases.h" />
-<dep name=".\Generated_Source\PSoC5\Pin_24.h" />
-<dep name=".\Generated_Source\PSoC5\Pin_24_aliases.h" />
-<dep name=".\Generated_Source\PSoC5\Pin_25.h" />
-<dep name=".\Generated_Source\PSoC5\Pin_25_aliases.h" />
-<dep name=".\Generated_Source\PSoC5\Pin_26.h" />
-<dep name=".\Generated_Source\PSoC5\Pin_26_aliases.h" />
-<dep name=".\Generated_Source\PSoC5\Pin_27.h" />
-<dep name=".\Generated_Source\PSoC5\Pin_27_aliases.h" />
-<dep name=".\Generated_Source\PSoC5\Pin_28.h" />
-<dep name=".\Generated_Source\PSoC5\Pin_28_aliases.h" />
-<dep name=".\Generated_Source\PSoC5\Pin_29.h" />
-<dep name=".\Generated_Source\PSoC5\Pin_29_aliases.h" />
-<dep name=".\Generated_Source\PSoC5\Pin_2_aliases.h" />
-<dep name=".\Generated_Source\PSoC5\Pin_3.h" />
-<dep name=".\Generated_Source\PSoC5\Pin_30.h" />
-<dep name=".\Generated_Source\PSoC5\Pin_30_aliases.h" />
-<dep name=".\Generated_Source\PSoC5\Pin_31.h" />
-<dep name=".\Generated_Source\PSoC5\Pin_31_aliases.h" />
-<dep name=".\Generated_Source\PSoC5\Pin_32.h" />
-<dep name=".\Generated_Source\PSoC5\Pin_32_aliases.h" />
-<dep name=".\Generated_Source\PSoC5\Pin_3_aliases.h" />
-<dep name=".\Generated_Source\PSoC5\Pin_4.h" />
-<dep name=".\Generated_Source\PSoC5\Pin_4_aliases.h" />
-<dep name=".\Generated_Source\PSoC5\Pin_5.h" />
-<dep name=".\Generated_Source\PSoC5\Pin_5_aliases.h" />
-<dep name=".\Generated_Source\PSoC5\Pin_6.h" />
-<dep name=".\Generated_Source\PSoC5\Pin_6_aliases.h" />
-<dep name=".\Generated_Source\PSoC5\Pin_7.h" />
-<dep name=".\Generated_Source\PSoC5\Pin_7_aliases.h" />
-<dep name=".\Generated_Source\PSoC5\Pin_8.h" />
-<dep name=".\Generated_Source\PSoC5\Pin_8_aliases.h" />
-<dep name=".\Generated_Source\PSoC5\Pin_9.h" />
-<dep name=".\Generated_Source\PSoC5\Pin_9_aliases.h" />
-<dep name=".\Generated_Source\PSoC5\USBFS_1.h" />
-<dep name=".\Generated_Source\PSoC5\USBFS_1_Dm.h" />
-<dep name=".\Generated_Source\PSoC5\USBFS_1_Dm_aliases.h" />
-<dep name=".\Generated_Source\PSoC5\USBFS_1_Dp.h" />
-<dep name=".\Generated_Source\PSoC5\USBFS_1_Dp_aliases.h" />
-<dep name=".\Generated_Source\PSoC5\USBFS_1_audio.h" />
-<dep name=".\Generated_Source\PSoC5\USBFS_1_cdc.h" />
-<dep name=".\Generated_Source\PSoC5\USBFS_1_cydmac.h" />
-<dep name=".\Generated_Source\PSoC5\USBFS_1_hid.h" />
-<dep name=".\Generated_Source\PSoC5\USBFS_1_midi.h" />
-<dep name=".\Generated_Source\PSoC5\USBFS_1_msc.h" />
-<dep name=".\Generated_Source\PSoC5\USBFS_1_pvt.h" />
-<dep name=".\Generated_Source\PSoC5\cmsis_armcc.h" />
-<dep name=".\Generated_Source\PSoC5\cmsis_compiler.h" />
-<dep name=".\Generated_Source\PSoC5\cmsis_gcc.h" />
-<dep name=".\Generated_Source\PSoC5\core_cm3.h" />
-<dep name=".\Generated_Source\PSoC5\core_cm3_psoc5.h" />
-<dep name=".\Generated_Source\PSoC5\cyPm.h" />
-<dep name=".\Generated_Source\PSoC5\cy_em_eeprom.h" />
-<dep name=".\Generated_Source\PSoC5\cydevice.h" />
-<dep name=".\Generated_Source\PSoC5\cydevice_trm.h" />
-<dep name=".\Generated_Source\PSoC5\cydisabledsheets.h" />
-<dep name=".\Generated_Source\PSoC5\cyfitter.h" />
-<dep name=".\Generated_Source\PSoC5\cyfitter_cfg.h" />
-<dep name=".\Generated_Source\PSoC5\cypins.h" />
-<dep name=".\Generated_Source\PSoC5\cytypes.h" />
-<dep name=".\Generated_Source\PSoC5\project.h" />
-<dep name=".\cyapicallbacks.h" />
-<dep name=".\main.c" />
-</file>
-<file name=".\Generated_Source\PSoC5\CyDmac.h" />
-<file name=".\Generated_Source\PSoC5\CyFlash.h" />
-<file name=".\Generated_Source\PSoC5\CyLib.h" />
-<file name=".\Generated_Source\PSoC5\CySpc.h" />
-<file name=".\Generated_Source\PSoC5\Pin_1.h" />
-<file name=".\Generated_Source\PSoC5\Pin_10.h" />
-<file name=".\Generated_Source\PSoC5\Pin_10_aliases.h" />
-<file name=".\Generated_Source\PSoC5\Pin_11.h" />
-<file name=".\Generated_Source\PSoC5\Pin_11_aliases.h" />
-<file name=".\Generated_Source\PSoC5\Pin_12.h" />
-<file name=".\Generated_Source\PSoC5\Pin_12_aliases.h" />
-<file name=".\Generated_Source\PSoC5\Pin_13.h" />
-<file name=".\Generated_Source\PSoC5\Pin_13_aliases.h" />
-<file name=".\Generated_Source\PSoC5\Pin_14.h" />
-<file name=".\Generated_Source\PSoC5\Pin_14_aliases.h" />
-<file name=".\Generated_Source\PSoC5\Pin_15.h" />
-<file name=".\Generated_Source\PSoC5\Pin_15_aliases.h" />
-<file name=".\Generated_Source\PSoC5\Pin_16.h" />
-<file name=".\Generated_Source\PSoC5\Pin_16_aliases.h" />
-<file name=".\Generated_Source\PSoC5\Pin_17.h" />
-<file name=".\Generated_Source\PSoC5\Pin_17_aliases.h" />
-<file name=".\Generated_Source\PSoC5\Pin_18.h" />
-<file name=".\Generated_Source\PSoC5\Pin_18_aliases.h" />
-<file name=".\Generated_Source\PSoC5\Pin_19.h" />
-<file name=".\Generated_Source\PSoC5\Pin_19_aliases.h" />
-<file name=".\Generated_Source\PSoC5\Pin_1_aliases.h" />
-<file name=".\Generated_Source\PSoC5\Pin_2.h" />
-<file name=".\Generated_Source\PSoC5\Pin_20.h" />
-<file name=".\Generated_Source\PSoC5\Pin_20_aliases.h" />
-<file name=".\Generated_Source\PSoC5\Pin_21.h" />
-<file name=".\Generated_Source\PSoC5\Pin_21_aliases.h" />
-<file name=".\Generated_Source\PSoC5\Pin_22.h" />
-<file name=".\Generated_Source\PSoC5\Pin_22_aliases.h" />
-<file name=".\Generated_Source\PSoC5\Pin_23.h" />
-<file name=".\Generated_Source\PSoC5\Pin_23_aliases.h" />
-<file name=".\Generated_Source\PSoC5\Pin_24.h" />
-<file name=".\Generated_Source\PSoC5\Pin_24_aliases.h" />
-<file name=".\Generated_Source\PSoC5\Pin_25.h" />
-<file name=".\Generated_Source\PSoC5\Pin_25_aliases.h" />
-<file name=".\Generated_Source\PSoC5\Pin_26.h" />
-<file name=".\Generated_Source\PSoC5\Pin_26_aliases.h" />
-<file name=".\Generated_Source\PSoC5\Pin_27.h" />
-<file name=".\Generated_Source\PSoC5\Pin_27_aliases.h" />
-<file name=".\Generated_Source\PSoC5\Pin_28.h" />
-<file name=".\Generated_Source\PSoC5\Pin_28_aliases.h" />
-<file name=".\Generated_Source\PSoC5\Pin_29.h" />
-<file name=".\Generated_Source\PSoC5\Pin_29_aliases.h" />
-<file name=".\Generated_Source\PSoC5\Pin_2_aliases.h" />
-<file name=".\Generated_Source\PSoC5\Pin_3.h" />
-<file name=".\Generated_Source\PSoC5\Pin_30.h" />
-<file name=".\Generated_Source\PSoC5\Pin_30_aliases.h" />
-<file name=".\Generated_Source\PSoC5\Pin_31.h" />
-<file name=".\Generated_Source\PSoC5\Pin_31_aliases.h" />
-<file name=".\Generated_Source\PSoC5\Pin_32.h" />
-<file name=".\Generated_Source\PSoC5\Pin_32_aliases.h" />
-<file name=".\Generated_Source\PSoC5\Pin_3_aliases.h" />
-<file name=".\Generated_Source\PSoC5\Pin_4.h" />
-<file name=".\Generated_Source\PSoC5\Pin_4_aliases.h" />
-<file name=".\Generated_Source\PSoC5\Pin_5.h" />
-<file name=".\Generated_Source\PSoC5\Pin_5_aliases.h" />
-<file name=".\Generated_Source\PSoC5\Pin_6.h" />
-<file name=".\Generated_Source\PSoC5\Pin_6_aliases.h" />
-<file name=".\Generated_Source\PSoC5\Pin_7.h" />
-<file name=".\Generated_Source\PSoC5\Pin_7_aliases.h" />
-<file name=".\Generated_Source\PSoC5\Pin_8.h" />
-<file name=".\Generated_Source\PSoC5\Pin_8_aliases.h" />
-<file name=".\Generated_Source\PSoC5\Pin_9.h" />
-<file name=".\Generated_Source\PSoC5\Pin_9_aliases.h" />
-<file name=".\Generated_Source\PSoC5\USBFS_1.h" />
-<file name=".\Generated_Source\PSoC5\USBFS_1_Dm.h" />
-<file name=".\Generated_Source\PSoC5\USBFS_1_Dm_aliases.h" />
-<file name=".\Generated_Source\PSoC5\USBFS_1_Dp.h" />
-<file name=".\Generated_Source\PSoC5\USBFS_1_Dp_aliases.h" />
-<file name=".\Generated_Source\PSoC5\USBFS_1_audio.h" />
-<file name=".\Generated_Source\PSoC5\USBFS_1_cdc.h" />
-<file name=".\Generated_Source\PSoC5\USBFS_1_cydmac.h" />
-<file name=".\Generated_Source\PSoC5\USBFS_1_hid.h" />
-<file name=".\Generated_Source\PSoC5\USBFS_1_midi.h" />
-<file name=".\Generated_Source\PSoC5\USBFS_1_msc.h" />
-<file name=".\Generated_Source\PSoC5\USBFS_1_pvt.h" />
-<file name=".\Generated_Source\PSoC5\cmsis_armcc.h" />
-<file name=".\Generated_Source\PSoC5\cmsis_compiler.h" />
-<file name=".\Generated_Source\PSoC5\cmsis_gcc.h" />
-<file name=".\Generated_Source\PSoC5\core_cm3.h" />
-<file name=".\Generated_Source\PSoC5\core_cm3_psoc5.h" />
-<file name=".\Generated_Source\PSoC5\cyPm.h" />
-<file name=".\Generated_Source\PSoC5\cy_em_eeprom.h" />
-<file name=".\Generated_Source\PSoC5\cydevice.h" />
-<file name=".\Generated_Source\PSoC5\cydevice_trm.h" />
-<file name=".\Generated_Source\PSoC5\cydisabledsheets.h" />
-<file name=".\Generated_Source\PSoC5\cyfitter.h" />
-<file name=".\Generated_Source\PSoC5\cyfitter_cfg.h" />
-<file name=".\Generated_Source\PSoC5\cypins.h" />
-<file name=".\Generated_Source\PSoC5\cytypes.h" />
-<file name=".\Generated_Source\PSoC5\project.h" />
-<file name=".\cyapicallbacks.h" />
-<file name=".\main.c" />
 <file name=".\ARM_GCC_541\Release\Cm3Start.o">
 <dep name=".\Generated_Source\PSoC5\Cm3Start.c" />
 <dep name=".\Generated_Source\PSoC5\CyDmac.h" />
@@ -1294,6 +1098,17 @@
 <dep name=".\cyapicallbacks.h" />
 </file>
 <file name=".\Generated_Source\PSoC5\Cm3Start.c" />
+<file name=".\Generated_Source\PSoC5\CyDmac.h" />
+<file name=".\Generated_Source\PSoC5\CyFlash.h" />
+<file name=".\Generated_Source\PSoC5\CyLib.h" />
+<file name=".\Generated_Source\PSoC5\CySpc.h" />
+<file name=".\Generated_Source\PSoC5\cyPm.h" />
+<file name=".\Generated_Source\PSoC5\cydevice.h" />
+<file name=".\Generated_Source\PSoC5\cydevice_trm.h" />
+<file name=".\Generated_Source\PSoC5\cyfitter.h" />
+<file name=".\Generated_Source\PSoC5\cyfitter_cfg.h" />
+<file name=".\Generated_Source\PSoC5\cytypes.h" />
+<file name=".\cyapicallbacks.h" />
 <file name=".\ARM_GCC_541\Release\CyDmac.o">
 <dep name=".\Generated_Source\PSoC5\CyDmac.c" />
 <dep name=".\Generated_Source\PSoC5\CyDmac.h" />
@@ -1354,6 +1169,9 @@
 <dep name=".\Generated_Source\PSoC5\cytypes.h" />
 </file>
 <file name=".\Generated_Source\PSoC5\Pin_1.c" />
+<file name=".\Generated_Source\PSoC5\Pin_1.h" />
+<file name=".\Generated_Source\PSoC5\Pin_1_aliases.h" />
+<file name=".\Generated_Source\PSoC5\cypins.h" />
 <file name=".\ARM_GCC_541\Release\Pin_10.o">
 <dep name=".\Generated_Source\PSoC5\Pin_10.c" />
 <dep name=".\Generated_Source\PSoC5\Pin_10.h" />
@@ -1365,6 +1183,8 @@
 <dep name=".\Generated_Source\PSoC5\cytypes.h" />
 </file>
 <file name=".\Generated_Source\PSoC5\Pin_10.c" />
+<file name=".\Generated_Source\PSoC5\Pin_10.h" />
+<file name=".\Generated_Source\PSoC5\Pin_10_aliases.h" />
 <file name=".\ARM_GCC_541\Release\Pin_11.o">
 <dep name=".\Generated_Source\PSoC5\Pin_11.c" />
 <dep name=".\Generated_Source\PSoC5\Pin_11.h" />
@@ -1376,6 +1196,8 @@
 <dep name=".\Generated_Source\PSoC5\cytypes.h" />
 </file>
 <file name=".\Generated_Source\PSoC5\Pin_11.c" />
+<file name=".\Generated_Source\PSoC5\Pin_11.h" />
+<file name=".\Generated_Source\PSoC5\Pin_11_aliases.h" />
 <file name=".\ARM_GCC_541\Release\Pin_12.o">
 <dep name=".\Generated_Source\PSoC5\Pin_12.c" />
 <dep name=".\Generated_Source\PSoC5\Pin_12.h" />
@@ -1387,6 +1209,8 @@
 <dep name=".\Generated_Source\PSoC5\cytypes.h" />
 </file>
 <file name=".\Generated_Source\PSoC5\Pin_12.c" />
+<file name=".\Generated_Source\PSoC5\Pin_12.h" />
+<file name=".\Generated_Source\PSoC5\Pin_12_aliases.h" />
 <file name=".\ARM_GCC_541\Release\Pin_13.o">
 <dep name=".\Generated_Source\PSoC5\Pin_13.c" />
 <dep name=".\Generated_Source\PSoC5\Pin_13.h" />
@@ -1398,6 +1222,8 @@
 <dep name=".\Generated_Source\PSoC5\cytypes.h" />
 </file>
 <file name=".\Generated_Source\PSoC5\Pin_13.c" />
+<file name=".\Generated_Source\PSoC5\Pin_13.h" />
+<file name=".\Generated_Source\PSoC5\Pin_13_aliases.h" />
 <file name=".\ARM_GCC_541\Release\Pin_14.o">
 <dep name=".\Generated_Source\PSoC5\Pin_14.c" />
 <dep name=".\Generated_Source\PSoC5\Pin_14.h" />
@@ -1409,6 +1235,8 @@
 <dep name=".\Generated_Source\PSoC5\cytypes.h" />
 </file>
 <file name=".\Generated_Source\PSoC5\Pin_14.c" />
+<file name=".\Generated_Source\PSoC5\Pin_14.h" />
+<file name=".\Generated_Source\PSoC5\Pin_14_aliases.h" />
 <file name=".\ARM_GCC_541\Release\Pin_15.o">
 <dep name=".\Generated_Source\PSoC5\Pin_15.c" />
 <dep name=".\Generated_Source\PSoC5\Pin_15.h" />
@@ -1420,6 +1248,8 @@
 <dep name=".\Generated_Source\PSoC5\cytypes.h" />
 </file>
 <file name=".\Generated_Source\PSoC5\Pin_15.c" />
+<file name=".\Generated_Source\PSoC5\Pin_15.h" />
+<file name=".\Generated_Source\PSoC5\Pin_15_aliases.h" />
 <file name=".\ARM_GCC_541\Release\Pin_16.o">
 <dep name=".\Generated_Source\PSoC5\Pin_16.c" />
 <dep name=".\Generated_Source\PSoC5\Pin_16.h" />
@@ -1431,6 +1261,8 @@
 <dep name=".\Generated_Source\PSoC5\cytypes.h" />
 </file>
 <file name=".\Generated_Source\PSoC5\Pin_16.c" />
+<file name=".\Generated_Source\PSoC5\Pin_16.h" />
+<file name=".\Generated_Source\PSoC5\Pin_16_aliases.h" />
 <file name=".\ARM_GCC_541\Release\Pin_17.o">
 <dep name=".\Generated_Source\PSoC5\Pin_17.c" />
 <dep name=".\Generated_Source\PSoC5\Pin_17.h" />
@@ -1442,6 +1274,8 @@
 <dep name=".\Generated_Source\PSoC5\cytypes.h" />
 </file>
 <file name=".\Generated_Source\PSoC5\Pin_17.c" />
+<file name=".\Generated_Source\PSoC5\Pin_17.h" />
+<file name=".\Generated_Source\PSoC5\Pin_17_aliases.h" />
 <file name=".\ARM_GCC_541\Release\Pin_18.o">
 <dep name=".\Generated_Source\PSoC5\Pin_18.c" />
 <dep name=".\Generated_Source\PSoC5\Pin_18.h" />
@@ -1453,6 +1287,8 @@
 <dep name=".\Generated_Source\PSoC5\cytypes.h" />
 </file>
 <file name=".\Generated_Source\PSoC5\Pin_18.c" />
+<file name=".\Generated_Source\PSoC5\Pin_18.h" />
+<file name=".\Generated_Source\PSoC5\Pin_18_aliases.h" />
 <file name=".\ARM_GCC_541\Release\Pin_19.o">
 <dep name=".\Generated_Source\PSoC5\Pin_19.c" />
 <dep name=".\Generated_Source\PSoC5\Pin_19.h" />
@@ -1464,6 +1300,8 @@
 <dep name=".\Generated_Source\PSoC5\cytypes.h" />
 </file>
 <file name=".\Generated_Source\PSoC5\Pin_19.c" />
+<file name=".\Generated_Source\PSoC5\Pin_19.h" />
+<file name=".\Generated_Source\PSoC5\Pin_19_aliases.h" />
 <file name=".\ARM_GCC_541\Release\Pin_2.o">
 <dep name=".\Generated_Source\PSoC5\Pin_2.c" />
 <dep name=".\Generated_Source\PSoC5\Pin_2.h" />
@@ -1475,6 +1313,8 @@
 <dep name=".\Generated_Source\PSoC5\cytypes.h" />
 </file>
 <file name=".\Generated_Source\PSoC5\Pin_2.c" />
+<file name=".\Generated_Source\PSoC5\Pin_2.h" />
+<file name=".\Generated_Source\PSoC5\Pin_2_aliases.h" />
 <file name=".\ARM_GCC_541\Release\Pin_20.o">
 <dep name=".\Generated_Source\PSoC5\Pin_20.c" />
 <dep name=".\Generated_Source\PSoC5\Pin_20.h" />
@@ -1486,6 +1326,8 @@
 <dep name=".\Generated_Source\PSoC5\cytypes.h" />
 </file>
 <file name=".\Generated_Source\PSoC5\Pin_20.c" />
+<file name=".\Generated_Source\PSoC5\Pin_20.h" />
+<file name=".\Generated_Source\PSoC5\Pin_20_aliases.h" />
 <file name=".\ARM_GCC_541\Release\Pin_21.o">
 <dep name=".\Generated_Source\PSoC5\Pin_21.c" />
 <dep name=".\Generated_Source\PSoC5\Pin_21.h" />
@@ -1497,6 +1339,8 @@
 <dep name=".\Generated_Source\PSoC5\cytypes.h" />
 </file>
 <file name=".\Generated_Source\PSoC5\Pin_21.c" />
+<file name=".\Generated_Source\PSoC5\Pin_21.h" />
+<file name=".\Generated_Source\PSoC5\Pin_21_aliases.h" />
 <file name=".\ARM_GCC_541\Release\Pin_22.o">
 <dep name=".\Generated_Source\PSoC5\Pin_22.c" />
 <dep name=".\Generated_Source\PSoC5\Pin_22.h" />
@@ -1508,6 +1352,8 @@
 <dep name=".\Generated_Source\PSoC5\cytypes.h" />
 </file>
 <file name=".\Generated_Source\PSoC5\Pin_22.c" />
+<file name=".\Generated_Source\PSoC5\Pin_22.h" />
+<file name=".\Generated_Source\PSoC5\Pin_22_aliases.h" />
 <file name=".\ARM_GCC_541\Release\Pin_23.o">
 <dep name=".\Generated_Source\PSoC5\Pin_23.c" />
 <dep name=".\Generated_Source\PSoC5\Pin_23.h" />
@@ -1519,6 +1365,8 @@
 <dep name=".\Generated_Source\PSoC5\cytypes.h" />
 </file>
 <file name=".\Generated_Source\PSoC5\Pin_23.c" />
+<file name=".\Generated_Source\PSoC5\Pin_23.h" />
+<file name=".\Generated_Source\PSoC5\Pin_23_aliases.h" />
 <file name=".\ARM_GCC_541\Release\Pin_24.o">
 <dep name=".\Generated_Source\PSoC5\Pin_24.c" />
 <dep name=".\Generated_Source\PSoC5\Pin_24.h" />
@@ -1530,6 +1378,8 @@
 <dep name=".\Generated_Source\PSoC5\cytypes.h" />
 </file>
 <file name=".\Generated_Source\PSoC5\Pin_24.c" />
+<file name=".\Generated_Source\PSoC5\Pin_24.h" />
+<file name=".\Generated_Source\PSoC5\Pin_24_aliases.h" />
 <file name=".\ARM_GCC_541\Release\Pin_25.o">
 <dep name=".\Generated_Source\PSoC5\Pin_25.c" />
 <dep name=".\Generated_Source\PSoC5\Pin_25.h" />
@@ -1541,6 +1391,8 @@
 <dep name=".\Generated_Source\PSoC5\cytypes.h" />
 </file>
 <file name=".\Generated_Source\PSoC5\Pin_25.c" />
+<file name=".\Generated_Source\PSoC5\Pin_25.h" />
+<file name=".\Generated_Source\PSoC5\Pin_25_aliases.h" />
 <file name=".\ARM_GCC_541\Release\Pin_26.o">
 <dep name=".\Generated_Source\PSoC5\Pin_26.c" />
 <dep name=".\Generated_Source\PSoC5\Pin_26.h" />
@@ -1552,6 +1404,8 @@
 <dep name=".\Generated_Source\PSoC5\cytypes.h" />
 </file>
 <file name=".\Generated_Source\PSoC5\Pin_26.c" />
+<file name=".\Generated_Source\PSoC5\Pin_26.h" />
+<file name=".\Generated_Source\PSoC5\Pin_26_aliases.h" />
 <file name=".\ARM_GCC_541\Release\Pin_27.o">
 <dep name=".\Generated_Source\PSoC5\Pin_27.c" />
 <dep name=".\Generated_Source\PSoC5\Pin_27.h" />
@@ -1563,6 +1417,8 @@
 <dep name=".\Generated_Source\PSoC5\cytypes.h" />
 </file>
 <file name=".\Generated_Source\PSoC5\Pin_27.c" />
+<file name=".\Generated_Source\PSoC5\Pin_27.h" />
+<file name=".\Generated_Source\PSoC5\Pin_27_aliases.h" />
 <file name=".\ARM_GCC_541\Release\Pin_28.o">
 <dep name=".\Generated_Source\PSoC5\Pin_28.c" />
 <dep name=".\Generated_Source\PSoC5\Pin_28.h" />
@@ -1574,6 +1430,8 @@
 <dep name=".\Generated_Source\PSoC5\cytypes.h" />
 </file>
 <file name=".\Generated_Source\PSoC5\Pin_28.c" />
+<file name=".\Generated_Source\PSoC5\Pin_28.h" />
+<file name=".\Generated_Source\PSoC5\Pin_28_aliases.h" />
 <file name=".\ARM_GCC_541\Release\Pin_29.o">
 <dep name=".\Generated_Source\PSoC5\Pin_29.c" />
 <dep name=".\Generated_Source\PSoC5\Pin_29.h" />
@@ -1585,6 +1443,8 @@
 <dep name=".\Generated_Source\PSoC5\cytypes.h" />
 </file>
 <file name=".\Generated_Source\PSoC5\Pin_29.c" />
+<file name=".\Generated_Source\PSoC5\Pin_29.h" />
+<file name=".\Generated_Source\PSoC5\Pin_29_aliases.h" />
 <file name=".\ARM_GCC_541\Release\Pin_3.o">
 <dep name=".\Generated_Source\PSoC5\Pin_3.c" />
 <dep name=".\Generated_Source\PSoC5\Pin_3.h" />
@@ -1596,6 +1456,8 @@
 <dep name=".\Generated_Source\PSoC5\cytypes.h" />
 </file>
 <file name=".\Generated_Source\PSoC5\Pin_3.c" />
+<file name=".\Generated_Source\PSoC5\Pin_3.h" />
+<file name=".\Generated_Source\PSoC5\Pin_3_aliases.h" />
 <file name=".\ARM_GCC_541\Release\Pin_30.o">
 <dep name=".\Generated_Source\PSoC5\Pin_30.c" />
 <dep name=".\Generated_Source\PSoC5\Pin_30.h" />
@@ -1607,6 +1469,8 @@
 <dep name=".\Generated_Source\PSoC5\cytypes.h" />
 </file>
 <file name=".\Generated_Source\PSoC5\Pin_30.c" />
+<file name=".\Generated_Source\PSoC5\Pin_30.h" />
+<file name=".\Generated_Source\PSoC5\Pin_30_aliases.h" />
 <file name=".\ARM_GCC_541\Release\Pin_31.o">
 <dep name=".\Generated_Source\PSoC5\Pin_31.c" />
 <dep name=".\Generated_Source\PSoC5\Pin_31.h" />
@@ -1618,6 +1482,8 @@
 <dep name=".\Generated_Source\PSoC5\cytypes.h" />
 </file>
 <file name=".\Generated_Source\PSoC5\Pin_31.c" />
+<file name=".\Generated_Source\PSoC5\Pin_31.h" />
+<file name=".\Generated_Source\PSoC5\Pin_31_aliases.h" />
 <file name=".\ARM_GCC_541\Release\Pin_32.o">
 <dep name=".\Generated_Source\PSoC5\Pin_32.c" />
 <dep name=".\Generated_Source\PSoC5\Pin_32.h" />
@@ -1629,6 +1495,8 @@
 <dep name=".\Generated_Source\PSoC5\cytypes.h" />
 </file>
 <file name=".\Generated_Source\PSoC5\Pin_32.c" />
+<file name=".\Generated_Source\PSoC5\Pin_32.h" />
+<file name=".\Generated_Source\PSoC5\Pin_32_aliases.h" />
 <file name=".\ARM_GCC_541\Release\Pin_4.o">
 <dep name=".\Generated_Source\PSoC5\Pin_4.c" />
 <dep name=".\Generated_Source\PSoC5\Pin_4.h" />
@@ -1640,6 +1508,8 @@
 <dep name=".\Generated_Source\PSoC5\cytypes.h" />
 </file>
 <file name=".\Generated_Source\PSoC5\Pin_4.c" />
+<file name=".\Generated_Source\PSoC5\Pin_4.h" />
+<file name=".\Generated_Source\PSoC5\Pin_4_aliases.h" />
 <file name=".\ARM_GCC_541\Release\Pin_5.o">
 <dep name=".\Generated_Source\PSoC5\Pin_5.c" />
 <dep name=".\Generated_Source\PSoC5\Pin_5.h" />
@@ -1651,6 +1521,8 @@
 <dep name=".\Generated_Source\PSoC5\cytypes.h" />
 </file>
 <file name=".\Generated_Source\PSoC5\Pin_5.c" />
+<file name=".\Generated_Source\PSoC5\Pin_5.h" />
+<file name=".\Generated_Source\PSoC5\Pin_5_aliases.h" />
 <file name=".\ARM_GCC_541\Release\Pin_6.o">
 <dep name=".\Generated_Source\PSoC5\Pin_6.c" />
 <dep name=".\Generated_Source\PSoC5\Pin_6.h" />
@@ -1662,6 +1534,8 @@
 <dep name=".\Generated_Source\PSoC5\cytypes.h" />
 </file>
 <file name=".\Generated_Source\PSoC5\Pin_6.c" />
+<file name=".\Generated_Source\PSoC5\Pin_6.h" />
+<file name=".\Generated_Source\PSoC5\Pin_6_aliases.h" />
 <file name=".\ARM_GCC_541\Release\Pin_7.o">
 <dep name=".\Generated_Source\PSoC5\Pin_7.c" />
 <dep name=".\Generated_Source\PSoC5\Pin_7.h" />
@@ -1673,6 +1547,8 @@
 <dep name=".\Generated_Source\PSoC5\cytypes.h" />
 </file>
 <file name=".\Generated_Source\PSoC5\Pin_7.c" />
+<file name=".\Generated_Source\PSoC5\Pin_7.h" />
+<file name=".\Generated_Source\PSoC5\Pin_7_aliases.h" />
 <file name=".\ARM_GCC_541\Release\Pin_8.o">
 <dep name=".\Generated_Source\PSoC5\Pin_8.c" />
 <dep name=".\Generated_Source\PSoC5\Pin_8.h" />
@@ -1684,6 +1560,8 @@
 <dep name=".\Generated_Source\PSoC5\cytypes.h" />
 </file>
 <file name=".\Generated_Source\PSoC5\Pin_8.c" />
+<file name=".\Generated_Source\PSoC5\Pin_8.h" />
+<file name=".\Generated_Source\PSoC5\Pin_8_aliases.h" />
 <file name=".\ARM_GCC_541\Release\Pin_9.o">
 <dep name=".\Generated_Source\PSoC5\Pin_9.c" />
 <dep name=".\Generated_Source\PSoC5\Pin_9.h" />
@@ -1695,6 +1573,8 @@
 <dep name=".\Generated_Source\PSoC5\cytypes.h" />
 </file>
 <file name=".\Generated_Source\PSoC5\Pin_9.c" />
+<file name=".\Generated_Source\PSoC5\Pin_9.h" />
+<file name=".\Generated_Source\PSoC5\Pin_9_aliases.h" />
 <file name=".\ARM_GCC_541\Release\USBFS_1.o">
 <dep name=".\Generated_Source\PSoC5\CyDmac.h" />
 <dep name=".\Generated_Source\PSoC5\CyFlash.h" />
@@ -1720,6 +1600,16 @@
 <dep name=".\cyapicallbacks.h" />
 </file>
 <file name=".\Generated_Source\PSoC5\USBFS_1.c" />
+<file name=".\Generated_Source\PSoC5\USBFS_1.h" />
+<file name=".\Generated_Source\PSoC5\USBFS_1_Dp.h" />
+<file name=".\Generated_Source\PSoC5\USBFS_1_Dp_aliases.h" />
+<file name=".\Generated_Source\PSoC5\USBFS_1_audio.h" />
+<file name=".\Generated_Source\PSoC5\USBFS_1_cdc.h" />
+<file name=".\Generated_Source\PSoC5\USBFS_1_cydmac.h" />
+<file name=".\Generated_Source\PSoC5\USBFS_1_hid.h" />
+<file name=".\Generated_Source\PSoC5\USBFS_1_midi.h" />
+<file name=".\Generated_Source\PSoC5\USBFS_1_msc.h" />
+<file name=".\Generated_Source\PSoC5\USBFS_1_pvt.h" />
 <file name=".\ARM_GCC_541\Release\USBFS_1_Dm.o">
 <dep name=".\Generated_Source\PSoC5\USBFS_1_Dm.c" />
 <dep name=".\Generated_Source\PSoC5\USBFS_1_Dm.h" />
@@ -1731,6 +1621,8 @@
 <dep name=".\Generated_Source\PSoC5\cytypes.h" />
 </file>
 <file name=".\Generated_Source\PSoC5\USBFS_1_Dm.c" />
+<file name=".\Generated_Source\PSoC5\USBFS_1_Dm.h" />
+<file name=".\Generated_Source\PSoC5\USBFS_1_Dm_aliases.h" />
 <file name=".\ARM_GCC_541\Release\USBFS_1_Dp.o">
 <dep name=".\Generated_Source\PSoC5\USBFS_1_Dp.c" />
 <dep name=".\Generated_Source\PSoC5\USBFS_1_Dp.h" />
@@ -2033,6 +1925,7 @@
 <dep name=".\Generated_Source\PSoC5\cytypes.h" />
 </file>
 <file name=".\Generated_Source\PSoC5\cy_em_eeprom.c" />
+<file name=".\Generated_Source\PSoC5\cy_em_eeprom.h" />
 <file name=".\ARM_GCC_541\Release\cyfitter_cfg.o">
 <dep name=".\Generated_Source\PSoC5\CyFlash.h" />
 <dep name=".\Generated_Source\PSoC5\CyLib.h" />
@@ -2047,10 +1940,6 @@
 <dep name=".\cyapicallbacks.h" />
 </file>
 <file name=".\Generated_Source\PSoC5\cyfitter_cfg.c" />
-<file name=".\ARM_GCC_541\Release\cymetadata.o">
-<dep name=".\Generated_Source\PSoC5\cymetadata.c" />
-</file>
-<file name=".\Generated_Source\PSoC5\cymetadata.c" />
 <file name=".\ARM_GCC_541\Release\cyutils.o">
 <dep name=".\Generated_Source\PSoC5\cydevice.h" />
 <dep name=".\Generated_Source\PSoC5\cydevice_trm.h" />
@@ -2059,6 +1948,113 @@
 <dep name=".\Generated_Source\PSoC5\cyutils.c" />
 </file>
 <file name=".\Generated_Source\PSoC5\cyutils.c" />
+<file name=".\ARM_GCC_541\Release\main.o">
+<dep name=".\Generated_Source\PSoC5\cmsis_armcc.h" />
+<dep name=".\Generated_Source\PSoC5\cmsis_compiler.h" />
+<dep name=".\Generated_Source\PSoC5\cmsis_gcc.h" />
+<dep name=".\Generated_Source\PSoC5\core_cm3.h" />
+<dep name=".\Generated_Source\PSoC5\core_cm3_psoc5.h" />
+<dep name=".\Generated_Source\PSoC5\cydisabledsheets.h" />
+<dep name=".\Generated_Source\PSoC5\project.h" />
+<dep name=".\Generated_Source\PSoC5\CyDmac.h" />
+<dep name=".\Generated_Source\PSoC5\CyFlash.h" />
+<dep name=".\Generated_Source\PSoC5\CyLib.h" />
+<dep name=".\Generated_Source\PSoC5\CySpc.h" />
+<dep name=".\Generated_Source\PSoC5\Pin_1.h" />
+<dep name=".\Generated_Source\PSoC5\Pin_10.h" />
+<dep name=".\Generated_Source\PSoC5\Pin_10_aliases.h" />
+<dep name=".\Generated_Source\PSoC5\Pin_11.h" />
+<dep name=".\Generated_Source\PSoC5\Pin_11_aliases.h" />
+<dep name=".\Generated_Source\PSoC5\Pin_12.h" />
+<dep name=".\Generated_Source\PSoC5\Pin_12_aliases.h" />
+<dep name=".\Generated_Source\PSoC5\Pin_13.h" />
+<dep name=".\Generated_Source\PSoC5\Pin_13_aliases.h" />
+<dep name=".\Generated_Source\PSoC5\Pin_14.h" />
+<dep name=".\Generated_Source\PSoC5\Pin_14_aliases.h" />
+<dep name=".\Generated_Source\PSoC5\Pin_15.h" />
+<dep name=".\Generated_Source\PSoC5\Pin_15_aliases.h" />
+<dep name=".\Generated_Source\PSoC5\Pin_16.h" />
+<dep name=".\Generated_Source\PSoC5\Pin_16_aliases.h" />
+<dep name=".\Generated_Source\PSoC5\Pin_17.h" />
+<dep name=".\Generated_Source\PSoC5\Pin_17_aliases.h" />
+<dep name=".\Generated_Source\PSoC5\Pin_18.h" />
+<dep name=".\Generated_Source\PSoC5\Pin_18_aliases.h" />
+<dep name=".\Generated_Source\PSoC5\Pin_19.h" />
+<dep name=".\Generated_Source\PSoC5\Pin_19_aliases.h" />
+<dep name=".\Generated_Source\PSoC5\Pin_1_aliases.h" />
+<dep name=".\Generated_Source\PSoC5\Pin_2.h" />
+<dep name=".\Generated_Source\PSoC5\Pin_20.h" />
+<dep name=".\Generated_Source\PSoC5\Pin_20_aliases.h" />
+<dep name=".\Generated_Source\PSoC5\Pin_21.h" />
+<dep name=".\Generated_Source\PSoC5\Pin_21_aliases.h" />
+<dep name=".\Generated_Source\PSoC5\Pin_22.h" />
+<dep name=".\Generated_Source\PSoC5\Pin_22_aliases.h" />
+<dep name=".\Generated_Source\PSoC5\Pin_23.h" />
+<dep name=".\Generated_Source\PSoC5\Pin_23_aliases.h" />
+<dep name=".\Generated_Source\PSoC5\Pin_24.h" />
+<dep name=".\Generated_Source\PSoC5\Pin_24_aliases.h" />
+<dep name=".\Generated_Source\PSoC5\Pin_25.h" />
+<dep name=".\Generated_Source\PSoC5\Pin_25_aliases.h" />
+<dep name=".\Generated_Source\PSoC5\Pin_26.h" />
+<dep name=".\Generated_Source\PSoC5\Pin_26_aliases.h" />
+<dep name=".\Generated_Source\PSoC5\Pin_27.h" />
+<dep name=".\Generated_Source\PSoC5\Pin_27_aliases.h" />
+<dep name=".\Generated_Source\PSoC5\Pin_28.h" />
+<dep name=".\Generated_Source\PSoC5\Pin_28_aliases.h" />
+<dep name=".\Generated_Source\PSoC5\Pin_29.h" />
+<dep name=".\Generated_Source\PSoC5\Pin_29_aliases.h" />
+<dep name=".\Generated_Source\PSoC5\Pin_2_aliases.h" />
+<dep name=".\Generated_Source\PSoC5\Pin_3.h" />
+<dep name=".\Generated_Source\PSoC5\Pin_30.h" />
+<dep name=".\Generated_Source\PSoC5\Pin_30_aliases.h" />
+<dep name=".\Generated_Source\PSoC5\Pin_31.h" />
+<dep name=".\Generated_Source\PSoC5\Pin_31_aliases.h" />
+<dep name=".\Generated_Source\PSoC5\Pin_32.h" />
+<dep name=".\Generated_Source\PSoC5\Pin_32_aliases.h" />
+<dep name=".\Generated_Source\PSoC5\Pin_3_aliases.h" />
+<dep name=".\Generated_Source\PSoC5\Pin_4.h" />
+<dep name=".\Generated_Source\PSoC5\Pin_4_aliases.h" />
+<dep name=".\Generated_Source\PSoC5\Pin_5.h" />
+<dep name=".\Generated_Source\PSoC5\Pin_5_aliases.h" />
+<dep name=".\Generated_Source\PSoC5\Pin_6.h" />
+<dep name=".\Generated_Source\PSoC5\Pin_6_aliases.h" />
+<dep name=".\Generated_Source\PSoC5\Pin_7.h" />
+<dep name=".\Generated_Source\PSoC5\Pin_7_aliases.h" />
+<dep name=".\Generated_Source\PSoC5\Pin_8.h" />
+<dep name=".\Generated_Source\PSoC5\Pin_8_aliases.h" />
+<dep name=".\Generated_Source\PSoC5\Pin_9.h" />
+<dep name=".\Generated_Source\PSoC5\Pin_9_aliases.h" />
+<dep name=".\Generated_Source\PSoC5\USBFS_1.h" />
+<dep name=".\Generated_Source\PSoC5\USBFS_1_Dm.h" />
+<dep name=".\Generated_Source\PSoC5\USBFS_1_Dm_aliases.h" />
+<dep name=".\Generated_Source\PSoC5\USBFS_1_Dp.h" />
+<dep name=".\Generated_Source\PSoC5\USBFS_1_Dp_aliases.h" />
+<dep name=".\Generated_Source\PSoC5\USBFS_1_audio.h" />
+<dep name=".\Generated_Source\PSoC5\USBFS_1_cdc.h" />
+<dep name=".\Generated_Source\PSoC5\USBFS_1_cydmac.h" />
+<dep name=".\Generated_Source\PSoC5\USBFS_1_hid.h" />
+<dep name=".\Generated_Source\PSoC5\USBFS_1_midi.h" />
+<dep name=".\Generated_Source\PSoC5\USBFS_1_msc.h" />
+<dep name=".\Generated_Source\PSoC5\USBFS_1_pvt.h" />
+<dep name=".\Generated_Source\PSoC5\cyPm.h" />
+<dep name=".\Generated_Source\PSoC5\cy_em_eeprom.h" />
+<dep name=".\Generated_Source\PSoC5\cydevice.h" />
+<dep name=".\Generated_Source\PSoC5\cydevice_trm.h" />
+<dep name=".\Generated_Source\PSoC5\cyfitter.h" />
+<dep name=".\Generated_Source\PSoC5\cyfitter_cfg.h" />
+<dep name=".\Generated_Source\PSoC5\cypins.h" />
+<dep name=".\Generated_Source\PSoC5\cytypes.h" />
+<dep name=".\cyapicallbacks.h" />
+<dep name=".\main.c" />
+</file>
+<file name=".\Generated_Source\PSoC5\cmsis_armcc.h" />
+<file name=".\Generated_Source\PSoC5\cmsis_compiler.h" />
+<file name=".\Generated_Source\PSoC5\cmsis_gcc.h" />
+<file name=".\Generated_Source\PSoC5\core_cm3.h" />
+<file name=".\Generated_Source\PSoC5\core_cm3_psoc5.h" />
+<file name=".\Generated_Source\PSoC5\cydisabledsheets.h" />
+<file name=".\Generated_Source\PSoC5\project.h" />
+<file name=".\main.c" />
 <file name=".\ARM_GCC_541\Release\CyBootAsmGnu.o">
 <dep name=".\Generated_Source\PSoC5\CyBootAsmGnu.s" />
 <dep name=".\Generated_Source\PSoC5\cydevicegnu.inc" />
@@ -2069,6 +2065,10 @@
 <file name=".\Generated_Source\PSoC5\cydevicegnu.inc" />
 <file name=".\Generated_Source\PSoC5\cydevicegnu_trm.inc" />
 <file name=".\Generated_Source\PSoC5\cyfittergnu.inc" />
+<file name=".\ARM_GCC_541\Release\cymetadata.o">
+<dep name=".\Generated_Source\PSoC5\cymetadata.c" />
+</file>
+<file name=".\Generated_Source\PSoC5\cymetadata.c" />
 <file name=".\ARM_GCC_541\Release\ADC_SAR_1.o">
 <dep name=".\Generated_Source\PSoC5\ADC_SAR_1.c" />
 <dep name=".\Generated_Source\PSoC5\ADC_SAR_1.h" />
@@ -2458,12 +2458,16 @@
 <name_val_pair name="C:\Users\Warhawks\2025-season\james\James\CE195394_HID_Mouse01.cydsn\ARM_GCC_541\Release\CE195394_HID_Mouse01.hex" v="-mcpu=cortex-m3 -mthumb -L Generated_Source\PSoC5 -Wl,-Map,${OutputDir}/${ProjectShortName}.map -T Generated_Source\PSoC5\cm3gcc.ld -specs=nano.specs -Wl,--gc-sections -g -ffunction-sections -Os -ffat-lto-objects" />
 </name>
 </genericCmdLineData>
-<codeGenCmdLineTag v="-.appdatapath &quot;C:\Users\Warhawks\AppData\Local\Cypress Semiconductor\PSoC Creator\4.2&quot; -.fdsnotice -.fdswarpdepfile=warp_dependencies.txt -.fdselabdepfile=elab_dependencies.txt -.fdsbldfile=generated_files.txt -.fdsreffile=referenced_files.txt -p C:\Users\Warhawks\2025-season\james\James\CE195394_HID_Mouse01.cydsn\CE195394_HID_Mouse01.cyprj -d CY8C5888LTI-LP097 -s C:\Users\Warhawks\2025-season\james\James\CE195394_HID_Mouse01.cydsn\Generated_Source\PSoC5 -- -yv2 -q10 -ygs -o2 -v3 -.fftcfgtype=LE" />
+<codeGenCmdLineTag v="-.appdatapath &quot;C:\Users\Warhawks\AppData\Local\Cypress Semiconductor\PSoC Creator\4.2&quot; -.fdsnotice -.fdswarpdepfile=warp_dependencies.txt -.fdselabdepfile=elab_dependencies.txt -.fdsbldfile=generated_files.txt -.fdsreffile=referenced_files.txt -p C:\Users\Warhawks\2025-season\james\James\CE195394_HID_Mouse01.cydsn\CE195394_HID_Mouse01.cyprj -d CY8C5888LTQ-LP097 -s C:\Users\Warhawks\2025-season\james\James\CE195394_HID_Mouse01.cydsn\Generated_Source\PSoC5 -- -yv2 -q10 -ygs -o2 -v3 -.fftcfgtype=LE" />
 </CyGuid_b0374e30-ce3a-47f2-ad85-821643292c68>
 </dataGuid>
 <dataGuid v="597c5b74-0c46-4204-8b7f-96f3570671dc">
 <CyGuid_597c5b74-0c46-4204-8b7f-96f3570671dc type_name="CyDesigner.Common.ProjMgmt.DeviceSelector.CyDeviceSelectorState" version="1">
+<name_val_pair name="Dialog Bounds" v="240, 36, 800, 599" />
+<name_val_pair name="Column Order" v="PartNumber;CPU;Family;Series;PACKAGE;SPEED_MHZ;FLASH_KB;SRAM_KB;EEPROM_KB;IO_COUNT;CAPSENSE;INDSENSE;BLUETOOTH;DIRDRIVELCD;I2S;SMIF;TIMERCOUNTERPWM_COUNT;BT_COUNT;I2C_COUNT;UDB_COUNT;PRECONFIGURED_BLOCKS;USB_TYPE;CAN20B_COUNT;PVT_COMPLEX_ADC;DAC8_COUNT;DAC12_COUNT;SAMPLEHOLD_COUNT;OPAMP_COUNT;ANALOGBLOCKS_COUNT;ADCCHANNEL_COUNT;LPCOMP_COUNT;DFB_COUNT;DMACHANNELS_COUNT;DSTCCHANNELS_COUNT;PLL_COUNT;BOOSTCONVERTER_VOLTS;MFT_COUNT;MFS_COUNT;CRYPTO;POWER_MODES;PVT_DIGITAL_IN_VOLT_RANGE;PVT_ANALOG_IN_VOLT_RANGE;TEMPMIN_CELSIUS;TEMPMAX_CELSIUS;AUTOMOTIVE_QUALIFIED;TRACEBUFF_KB;SILICONID;DesignFits;" />
 <name_val_pair name="Filter Options" v="Series:CY8C58LP;" />
+<name_val_pair name="Visible Columns" v="PartNumber;CPU;Family;Series;PACKAGE;SPEED_MHZ;FLASH_KB;SRAM_KB;EEPROM_KB;IO_COUNT;CAPSENSE;INDSENSE;BLUETOOTH;DIRDRIVELCD;I2S;SMIF;TIMERCOUNTERPWM_COUNT;BT_COUNT;I2C_COUNT;UDB_COUNT;PRECONFIGURED_BLOCKS;USB_TYPE;CAN20B_COUNT;PVT_COMPLEX_ADC;DAC8_COUNT;DAC12_COUNT;SAMPLEHOLD_COUNT;OPAMP_COUNT;ANALOGBLOCKS_COUNT;ADCCHANNEL_COUNT;LPCOMP_COUNT;DFB_COUNT;DMACHANNELS_COUNT;DSTCCHANNELS_COUNT;PLL_COUNT;BOOSTCONVERTER_VOLTS;MFT_COUNT;MFS_COUNT;CRYPTO;POWER_MODES;PVT_DIGITAL_IN_VOLT_RANGE;PVT_ANALOG_IN_VOLT_RANGE;TEMPMIN_CELSIUS;TEMPMAX_CELSIUS;AUTOMOTIVE_QUALIFIED;TRACEBUFF_KB;SILICONID;" />
+<name_val_pair name="Sort" v="" />
 </CyGuid_597c5b74-0c46-4204-8b7f-96f3570671dc>
 </dataGuid>
 <dataGuid v="925cc1e1-309e-4e08-b0a1-09a83c35b157">
@@ -2903,7 +2907,7 @@
 <v>C:\Program Files (x86)\Cypress\PSoC Creator\4.2\PSoC Creator\warp\lib\common\stdlogic\mod_genv.vif</v>
 <v>C:\Program Files (x86)\Cypress\PSoC Creator\4.2\PSoC Creator\warp\lib\common\stdlogic\rtlpkg.vif</v>
 </warp_dep>
-<deps_time v="133865284608744339" />
+<deps_time v="133868916835388129" />
 <top_block v="TopDesign" />
 <last_generation v="2" />
 <pdl_path v="" />
@@ -2914,7 +2918,7 @@
 <CyGuid_769d31ea-68b1-4f0c-b90a-7c10a43ee563 type_name="CyDesigner.Common.ProjMgmt.Model.CyLinkCustomData" version="1">
 <link_deps_times>
 <name_val_pair name="c9323d49-d323-40b8-9b59-cc008d68a989@Debug@CortexM3" v="133525899250657572" />
-<name_val_pair name="c9323d49-d323-40b8-9b59-cc008d68a989@Release@CortexM3" v="133868023512725129" />
+<name_val_pair name="c9323d49-d323-40b8-9b59-cc008d68a989@Release@CortexM3" v="133868912308177833" />
 </link_deps_times>
 </CyGuid_769d31ea-68b1-4f0c-b90a-7c10a43ee563>
 </dataGuid>

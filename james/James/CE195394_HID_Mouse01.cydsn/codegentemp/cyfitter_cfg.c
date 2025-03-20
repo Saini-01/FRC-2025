@@ -332,15 +332,15 @@ void cyfitter_cfg(void)
 {
 	/* IOPINS0_0 Address: CYREG_PRT0_DR Size (bytes): 10 */
 	static const uint8 CYCODE BS_IOPINS0_0_VAL[] = {
-		0xBFu, 0x00u, 0x00u, 0xFFu, 0x00u, 0x00u, 0x00u, 0x00u, 0x00u, 0x00u};
+		0xFFu, 0x00u, 0x00u, 0xFFu, 0x00u, 0x00u, 0x00u, 0x00u, 0x00u, 0x00u};
 
 	/* IOPINS0_8 Address: CYREG_PRT15_DR Size (bytes): 10 */
 	static const uint8 CYCODE BS_IOPINS0_8_VAL[] = {
-		0x47u, 0x00u, 0x00u, 0x07u, 0x00u, 0x00u, 0x00u, 0x00u, 0xC0u, 0x00u};
+		0x40u, 0x00u, 0x00u, 0x00u, 0x00u, 0x00u, 0x00u, 0x00u, 0xC0u, 0x00u};
 
 	/* IOPINS0_1 Address: CYREG_PRT1_DR Size (bytes): 10 */
 	static const uint8 CYCODE BS_IOPINS0_1_VAL[] = {
-		0xF4u, 0x00u, 0x00u, 0xFFu, 0x0Bu, 0x00u, 0x00u, 0x00u, 0x00u, 0x00u};
+		0xFFu, 0x00u, 0x00u, 0xFFu, 0x00u, 0x00u, 0x00u, 0x00u, 0x00u, 0x00u};
 
 	/* IOPINS0_2 Address: CYREG_PRT2_DR Size (bytes): 10 */
 	static const uint8 CYCODE BS_IOPINS0_2_VAL[] = {
@@ -348,15 +348,12 @@ void cyfitter_cfg(void)
 
 	/* IOPINS0_3 Address: CYREG_PRT3_DR Size (bytes): 10 */
 	static const uint8 CYCODE BS_IOPINS0_3_VAL[] = {
-		0xFFu, 0x00u, 0x00u, 0xFFu, 0x00u, 0x00u, 0x00u, 0x00u, 0x00u, 0x00u};
+		0xFDu, 0x00u, 0x00u, 0xFFu, 0x00u, 0x00u, 0x00u, 0x00u, 0x00u, 0x00u};
 
 #ifdef CYGlobalIntDisable
 	/* Disable interrupts by default. Let user enable if/when they want. */
 	CYGlobalIntDisable
 #endif
-
-	/* Enable/Disable Debug functionality based on settings from System DWR */
-	CY_SET_XTND_REG8((void CYFAR *)CYREG_MLOGIC_DEBUG, (CY_GET_XTND_REG8((void CYFAR *)CYREG_MLOGIC_DEBUG) | 0x04u));
 
 	{
 		static const uint32 CYCODE cy_cfg_addr_table[] = {

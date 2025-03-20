@@ -19,14 +19,12 @@ public class UtilCommands {
   }
 
   public static Command runToSetpoint(Elevator elevator, Coral coral, double setpoint) {
-    if (coral.getLimitState()) {
-      return Commands.runOnce(() -> elevator.setPosition(setpoint), elevator);
-    } else {
-      return Commands.runOnce(() -> elevator.setPosition(Constants.Elevator.intake), elevator);
-    }
+    return new LimitSwitchCommand(coral)
+        .andThen(new WaitCommand(0.1))
+        .andThen(Commands.runOnce(() -> elevator.setPosition(setpoint), elevator));
   }
 
-  //Has to end so next command can run
+  // Has to end so next command can run
   public static Command intakeCoralAuto(Coral coral) {
     return Commands.runEnd(() -> coral.setSpeed(-0.15), () -> coral.stop(), coral)
         .raceWith(new LimitSwitchCommand(coral))
