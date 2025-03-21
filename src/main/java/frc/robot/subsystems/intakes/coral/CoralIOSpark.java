@@ -65,7 +65,7 @@ public class CoralIOSpark implements CoralIO {
   }
 
   public void limitCoral() {
-    runTo(-3.14);
+    runTo(Constants.limitSwitchValue);
   }
 
   public void resetEncoder() {

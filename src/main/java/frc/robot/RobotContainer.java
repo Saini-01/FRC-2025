@@ -350,73 +350,73 @@ public class RobotContainer {
     //     .whileTrue(
     //         drive
     //             .goToPosAlliance(Constants.Poses.AB)
-    //             .andThen(Commands.run(() -> getPath("AutoBuilder AB - Reef A.path"))));
+    //             .andThen(getPath("AutoBuilder AB - Reef A.path")));
     // james
     //     .button(1)
     //     .whileTrue(
     //         drive
     //             .goToPosAlliance(Constants.Poses.AB)
-    //             .andThen(Commands.run(() -> getPath("AutoBuilder AB - Reef B.path"))));
+    //             .andThen(getPath("AutoBuilder AB - Reef B.path")));
     // james
     //     .button(2)
     //     .whileTrue(
     //         drive
     //             .goToPosAlliance(Constants.Poses.CD)
-    //             .andThen(Commands.run(() -> getPath("AutoBuilder CD - Reef C.path"))));
+    //             .andThen(getPath("AutoBuilder CD - Reef C.path")));
     // james
     //     .button(3)
     //     .whileTrue(
     //         drive
     //             .goToPosAlliance(Constants.Poses.CD)
-    //             .andThen(Commands.run(() -> getPath("AutoBuilder CD - Reef D.path"))));
+    //             .andThen(getPath("AutoBuilder CD - Reef D.path")));
     // james
     //     .button(4)
     //     .whileTrue(
     //         drive
     //             .goToPosAlliance(Constants.Poses.EF)
-    //             .andThen(Commands.run(() -> getPath("AutoBuilder EF - Reef E.path"))));
+    //             .andThen(getPath("AutoBuilder EF - Reef E.path")));
     // james
     //     .button(5)
     //     .whileTrue(
     //         drive
     //             .goToPosAlliance(Constants.Poses.EF)
-    //             .andThen(Commands.run(() -> getPath("AutoBuilder EF - Reef F.path"))));
+    //             .andThen(getPath("AutoBuilder EF - Reef F.path")));
     // james
     //     .button(6)
     //     .whileTrue(
     //         drive
     //             .goToPosAlliance(Constants.Poses.GH)
-    //             .andThen(Commands.run(() -> getPath("AutoBuilder GH - Reef G.path"))));
+    //             .andThen(getPath("AutoBuilder GH - Reef G.path")));
     // james
     //     .button(7)
     //     .whileTrue(
     //         drive
     //             .goToPosAlliance(Constants.Poses.GH)
-    //             .andThen(Commands.run(() -> getPath("AutoBuilder GH - Reef H.path"))));
+    //             .andThen(getPath("AutoBuilder GH - Reef H.path")));
     // james
     //     .button(8)
     //     .whileTrue(
     //         drive
     //             .goToPosAlliance(Constants.Poses.IJ)
-    //             .andThen(Commands.run(() -> getPath("AutoBuilder IJ - Reef I.path"))));
+    //             .andThen(getPath("AutoBuilder IJ - Reef I.path")));
     // james
     //     .button(9)
     //     .whileTrue(
     //         drive
     //             .goToPosAlliance(Constants.Poses.IJ)
-    //             .andThen(Commands.run(() -> getPath("AutoBuilder IJ - Reef J.path"))));
+    //             .andThen(getPath("AutoBuilder IJ - Reef J.path")));
     // james
     //     .button(10)
     //     .whileTrue(
     //         drive
     //             .goToPosAlliance(Constants.Poses.KL)
-    //             .andThen(Commands.run(() -> getPath("AutoBuilder KL- Reef K.path"))));
+    //             .andThen(getPath("AutoBuilder KL- Reef K.path")));
     // james
     //     .button(11)
     //     .whileTrue(
     //         drive
     //             .goToPosAlliance(Constants.Poses.KL)
-    //             .andThen(Commands.run(() -> getPath("AutoBuilder KL- Reef L.path"))));
+    //             .andThen(getPath("AutoBuilder KL- Reef L.path")));
 
     // james.button(12).whileTrue(drive.goToPosAlliance(Constants.Poses.LCS));
     // james.button(13).whileTrue(drive.goToPosAlliance(Constants.Poses.RCS));
