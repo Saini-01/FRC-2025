@@ -55,12 +55,12 @@ public final class Constants {
     public static final double L4 = 76.7;
     public static final double algae2 = 55.0;
     public static final double algae1 = 35.0;
-    public static final double intake = 3.3;
+    public static final double intake = 3.2;
   }
 
   public static final class Poses {
-    public static final Pose2d A = new Pose2d(3.134, 4.120, new Rotation2d(0)); // A
-    public static final Pose2d B = new Pose2d(3.131, 3.788, new Rotation2d(0)); // B
+    public static final Pose2d A = new Pose2d(3.134, 4.120, Rotation2d.kZero); // A
+    public static final Pose2d B = new Pose2d(3.131, 3.788, Rotation2d.kZero); // B
     public static final Pose2d C = new Pose2d(3.718, 2.887, new Rotation2d(Math.PI / 3)); // C
     public static final Pose2d D = new Pose2d(4.011, 2.726, new Rotation2d(Math.PI / 3)); // D
     public static final Pose2d E = new Pose2d(5.080, 2.799, new Rotation2d(2 * Math.PI / 3)); // E
@@ -72,7 +72,7 @@ public final class Constants {
     public static final Pose2d K = new Pose2d(3.902, 5.264, new Rotation2d(-Math.PI / 3)); // K
     public static final Pose2d L = new Pose2d(3.628, 5.099, new Rotation2d(-Math.PI / 3)); // L
 
-    public static final Pose2d AB = new Pose2d(2.603, 4.015, new Rotation2d(0));
+    public static final Pose2d AB = new Pose2d(2.603, 4.015, Rotation2d.kZero);
     public static final Pose2d CD = new Pose2d(3.625, 2.394, new Rotation2d(Math.PI / 3));
     public static final Pose2d EF = new Pose2d(5.390, 2.353, new Rotation2d(2 * Math.PI / 3));
     public static final Pose2d GH = new Pose2d(6.267, 4.000, new Rotation2d(Math.PI / 3));
