@@ -21,7 +21,7 @@ import edu.wpi.first.math.system.plant.DCMotor;
 import edu.wpi.first.math.util.Units;
 
 public class DriveConstants {
-  public static final double maxSpeedMetersPerSec = Units.feetToMeters(11);
+  public static final double maxSpeedMetersPerSec = Units.feetToMeters(14);
   public static final double odometryFrequency = 50.0; // Hz
   public static final double trackWidth = Units.inchesToMeters(25);
   public static final double wheelBase = Units.inchesToMeters(25);
@@ -95,9 +95,9 @@ public class DriveConstants {
   public static final double turnPIDMaxInput = 2 * Math.PI; // Radians
 
   // PathPlanner configuration
-  public static final double robotDrivekP = 1.5;
+  public static final double robotDrivekP = 5.0;
   public static final double robotDrivekD = 0.08;
-  public static final double robotTurnkP = 1.5;
+  public static final double robotTurnkP = 2.0;
   public static final double robotTurnkD = 0.07;
   public static final double robotMassKg = 54.4311;
   public static final double robotMOI = 5.2675;
@@ -108,7 +108,7 @@ public class DriveConstants {
           robotMOI,
           new ModuleConfig(
               wheelRadiusMeters,
-              maxSpeedMetersPerSec,
+              4.5,
               wheelCOF,
               driveGearbox.withReduction(driveMotorReduction),
               driveMotorCurrentLimit,

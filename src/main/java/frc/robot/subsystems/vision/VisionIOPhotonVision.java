@@ -1,3 +1,16 @@
+// Copyright 2021-2025 FRC 6328
+// http://github.com/Mechanical-Advantage
+//
+// This program is free software; you can redistribute it and/or
+// modify it under the terms of the GNU General Public License
+// version 3 as published by the Free Software Foundation or
+// available in the root directory of this project.
+//
+// This program is distributed in the hope that it will be useful,
+// but WITHOUT ANY WARRANTY; without even the implied warranty of
+// MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+// GNU General Public License for more details.
+
 package frc.robot.subsystems.vision;
 
 import static frc.robot.subsystems.vision.VisionConstants.*;
@@ -11,85 +24,72 @@ import java.util.List;
 import java.util.Set;
 import org.photonvision.PhotonCamera;
 
-/** IO implementation for real PhotonVision hardware with two cameras. */
+/** IO implementation for real PhotonVision hardware. */
 public class VisionIOPhotonVision implements VisionIO {
-  protected final PhotonCamera camera1;
-  protected final PhotonCamera camera2;
-  protected final Transform3d robotToCamera1;
-  protected final Transform3d robotToCamera2;
+  protected final PhotonCamera camera;
+  protected final Transform3d robotToCamera;
 
   /**
    * Creates a new VisionIOPhotonVision.
    *
-   * @param name1 The configured name of the first camera.
-   * @param name2 The configured name of the second camera.
-   * @param robotToCamera1 The transform from the robot to the first camera.
-   * @param robotToCamera2 The transform from the robot to the second camera.
+   * @param name The configured name of the camera.
+   * @param rotationSupplier The 3D position of the camera relative to the robot.
    */
-  public VisionIOPhotonVision(
-      String name1, String name2, Transform3d robotToCamera1, Transform3d robotToCamera2) {
-    camera1 = new PhotonCamera(name1);
-    camera2 = new PhotonCamera(name2);
-    this.robotToCamera1 = robotToCamera1;
-    this.robotToCamera2 = robotToCamera2;
+  public VisionIOPhotonVision(String name, Transform3d robotToCamera) {
+    camera = new PhotonCamera(name);
+    this.robotToCamera = robotToCamera;
   }
 
   @Override
   public void updateInputs(VisionIOInputs inputs) {
-    inputs.connected = camera1.isConnected() || camera2.isConnected();
+    inputs.connected = camera.isConnected();
 
+    // Read new camera observations
     Set<Short> tagIds = new HashSet<>();
     List<PoseObservation> poseObservations = new LinkedList<>();
-
-    processCameraObservations(camera1, robotToCamera1, tagIds, poseObservations, inputs);
-    processCameraObservations(camera2, robotToCamera2, tagIds, poseObservations, inputs);
-
-    inputs.poseObservations = poseObservations.toArray(new PoseObservation[0]);
-    inputs.tagIds = tagIds.stream().mapToInt(Short::intValue).toArray();
-  }
-
-  private void processCameraObservations(
-      PhotonCamera camera,
-      Transform3d robotToCamera,
-      Set<Short> tagIds,
-      List<PoseObservation> poseObservations,
-      VisionIOInputs inputs) {
-
     for (var result : camera.getAllUnreadResults()) {
+      // Update latest target observation
       if (result.hasTargets()) {
-        // Update latest target observation
         inputs.latestTargetObservation =
             new TargetObservation(
                 Rotation2d.fromDegrees(result.getBestTarget().getYaw()),
                 Rotation2d.fromDegrees(result.getBestTarget().getPitch()));
       } else {
-        inputs.latestTargetObservation = new TargetObservation(Rotation2d.kZero, Rotation2d.kZero);
+        inputs.latestTargetObservation = new TargetObservation(new Rotation2d(), new Rotation2d());
       }
 
+      // Add pose observation
       if (result.multitagResult.isPresent()) { // Multitag result
         var multitagResult = result.multitagResult.get();
 
+        // Calculate robot pose
         Transform3d fieldToCamera = multitagResult.estimatedPose.best;
         Transform3d fieldToRobot = fieldToCamera.plus(robotToCamera.inverse());
         Pose3d robotPose = new Pose3d(fieldToRobot.getTranslation(), fieldToRobot.getRotation());
 
-        double totalTagDistance =
-            result.targets.stream()
-                .mapToDouble(target -> target.bestCameraToTarget.getTranslation().getNorm())
-                .sum();
+        // Calculate average tag distance
+        double totalTagDistance = 0.0;
+        for (var target : result.targets) {
+          totalTagDistance += target.bestCameraToTarget.getTranslation().getNorm();
+        }
 
+        // Add tag IDs
         tagIds.addAll(multitagResult.fiducialIDsUsed);
 
+        // Add observation
         poseObservations.add(
             new PoseObservation(
-                result.getTimestampSeconds(),
-                robotPose,
-                multitagResult.estimatedPose.ambiguity,
-                multitagResult.fiducialIDsUsed.size(),
-                totalTagDistance / result.targets.size(),
-                PoseObservationType.PHOTONVISION));
+                result.getTimestampSeconds(), // Timestamp
+                robotPose, // 3D pose estimate
+                multitagResult.estimatedPose.ambiguity, // Ambiguity
+                multitagResult.fiducialIDsUsed.size(), // Tag count
+                totalTagDistance / result.targets.size(), // Average tag distance
+                PoseObservationType.PHOTONVISION)); // Observation type
+
       } else if (!result.targets.isEmpty()) { // Single tag result
         var target = result.targets.get(0);
+
+        // Calculate robot pose
         var tagPose = aprilTagLayout.getTagPose(target.fiducialId);
         if (tagPose.isPresent()) {
           Transform3d fieldToTarget =
@@ -99,18 +99,33 @@ public class VisionIOPhotonVision implements VisionIO {
           Transform3d fieldToRobot = fieldToCamera.plus(robotToCamera.inverse());
           Pose3d robotPose = new Pose3d(fieldToRobot.getTranslation(), fieldToRobot.getRotation());
 
+          // Add tag ID
           tagIds.add((short) target.fiducialId);
 
+          // Add observation
           poseObservations.add(
               new PoseObservation(
-                  result.getTimestampSeconds(),
-                  robotPose,
-                  target.poseAmbiguity,
-                  1,
-                  cameraToTarget.getTranslation().getNorm(),
-                  PoseObservationType.PHOTONVISION));
+                  result.getTimestampSeconds(), // Timestamp
+                  robotPose, // 3D pose estimate
+                  target.poseAmbiguity, // Ambiguity
+                  1, // Tag count
+                  cameraToTarget.getTranslation().getNorm(), // Average tag distance
+                  PoseObservationType.PHOTONVISION)); // Observation type
         }
       }
+    }
+
+    // Save pose observations to inputs object
+    inputs.poseObservations = new PoseObservation[poseObservations.size()];
+    for (int i = 0; i < poseObservations.size(); i++) {
+      inputs.poseObservations[i] = poseObservations.get(i);
+    }
+
+    // Save tag IDs to inputs objects
+    inputs.tagIds = new int[tagIds.size()];
+    int i = 0;
+    for (int id : tagIds) {
+      inputs.tagIds[i++] = id;
     }
   }
 }

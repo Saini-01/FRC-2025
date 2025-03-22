@@ -25,13 +25,12 @@ public class VisionConstants {
       AprilTagFieldLayout.loadField(AprilTagFields.kDefaultField);
 
   // Camera names, must match names configured on coprocessor
-  public static String camera0Name = "Arducam_OV9281_USB_Camera";
   public static String camera1Name = "Arducam_OV9782_USB_Camera";
 
   // Robot to camera transforms
-  public static Transform3d robotToCamera0 =
-      new Transform3d(
-          -0.1069, -0.2898, 0.396, new Rotation3d(0.0, Units.degreesToRadians(0), Math.PI));
+  //   public static Transform3d robotToCamera0 =
+  //       new Transform3d(
+  //           -0.1069, -0.2898, 0.396, new Rotation3d(0.0, Units.degreesToRadians(0), Math.PI));
   public static Transform3d robotToCamera1 =
       new Transform3d(-0.1971, 0.2954, 0.6502, new Rotation3d(0.0, Units.degreesToRadians(-20), 0));
 

@@ -107,10 +107,7 @@ public class RobotContainer {
             new Vision(
                 drive::addVisionMeasurement,
                 new VisionIOPhotonVision(
-                    VisionConstants.camera0Name,
-                    VisionConstants.camera1Name,
-                    VisionConstants.robotToCamera0,
-                    VisionConstants.robotToCamera1));
+                    VisionConstants.camera1Name, VisionConstants.robotToCamera1));
         break;
 
       case SIM:
@@ -357,75 +354,51 @@ public class RobotContainer {
     james1
         .button(10)
         .whileTrue(
-            drive
-                .goToPosAlliance(Constants.Poses.AB)
-                .andThen(getPath("AutoBuilder AB - Reef A.path")));
+            drive.goToPosAlliance(Constants.Poses.AB).andThen(getPath("AutoBuilder AB - Reef A")));
     james2
         .button(22)
         .whileTrue(
-            drive
-                .goToPosAlliance(Constants.Poses.AB)
-                .andThen(getPath("AutoBuilder AB - Reef B.path")));
+            drive.goToPosAlliance(Constants.Poses.AB).andThen(getPath("AutoBuilder AB - Reef B")));
     james1
         .button(11)
         .whileTrue(
-            drive
-                .goToPosAlliance(Constants.Poses.CD)
-                .andThen(getPath("AutoBuilder CD - Reef C.path")));
+            drive.goToPosAlliance(Constants.Poses.CD).andThen(getPath("AutoBuilder CD - Reef C")));
     james1
         .button(17)
         .whileTrue(
-            drive
-                .goToPosAlliance(Constants.Poses.CD)
-                .andThen(getPath("AutoBuilder CD - Reef D.path")));
+            drive.goToPosAlliance(Constants.Poses.CD).andThen(getPath("AutoBuilder CD - Reef D")));
     james1
         .button(4)
         .whileTrue(
-            drive
-                .goToPosAlliance(Constants.Poses.EF)
-                .andThen(getPath("AutoBuilder EF - Reef E.path")));
+            drive.goToPosAlliance(Constants.Poses.EF).andThen(getPath("AutoBuilder EF - Reef E")));
     james1
         .button(21)
         .whileTrue(
-            drive
-                .goToPosAlliance(Constants.Poses.EF)
-                .andThen(getPath("AutoBuilder EF - Reef F.path")));
+            drive.goToPosAlliance(Constants.Poses.EF).andThen(getPath("AutoBuilder EF - Reef F")));
     james1
         .button(14)
         .whileTrue(
-            drive
-                .goToPosAlliance(Constants.Poses.GH)
-                .andThen(getPath("AutoBuilder GH - Reef G.path")));
+            drive.goToPosAlliance(Constants.Poses.GH).andThen(getPath("AutoBuilder GH - Reef G")));
     james1
         .button(18)
         .whileTrue(
-            drive
-                .goToPosAlliance(Constants.Poses.GH)
-                .andThen(getPath("AutoBuilder GH - Reef H.path")));
+            drive.goToPosAlliance(Constants.Poses.GH).andThen(getPath("AutoBuilder GH - Reef H")));
     james2
         .button(20)
         .whileTrue(
-            drive
-                .goToPosAlliance(Constants.Poses.IJ)
-                .andThen(getPath("AutoBuilder IJ - Reef I.path")));
+            drive.goToPosAlliance(Constants.Poses.IJ).andThen(getPath("AutoBuilder IJ - Reef I")));
     james2
         .button(2)
         .whileTrue(
-            drive
-                .goToPosAlliance(Constants.Poses.IJ)
-                .andThen(getPath("AutoBuilder IJ - Reef J.path")));
+            drive.goToPosAlliance(Constants.Poses.IJ).andThen(getPath("AutoBuilder IJ - Reef J")));
     james2
         .button(13)
         .whileTrue(
-            drive
-                .goToPosAlliance(Constants.Poses.KL)
-                .andThen(getPath("AutoBuilder KL- Reef K.path")));
+            drive.goToPosAlliance(Constants.Poses.KL).andThen(getPath("AutoBuilder KL- Reef K")));
     james1
         .button(5)
         .whileTrue(
-            drive
-                .goToPosAlliance(Constants.Poses.KL)
-                .andThen(getPath("AutoBuilder KL- Reef L.path")));
+            drive.goToPosAlliance(Constants.Poses.KL).andThen(getPath("AutoBuilder KL- Reef L")));
 
     james1.button(20).whileTrue(drive.goToPosAlliance(Constants.Poses.LCS));
     james2.button(10).whileTrue(drive.goToPosAlliance(Constants.Poses.RCS));
@@ -446,14 +419,14 @@ public class RobotContainer {
     //         Commands.runEnd(() -> algae.setPivotSpeed(-0.3), () -> algae.stopPivot(), algae));
 
     james1
-        .button(16)
-        .whileTrue(Commands.runEnd(() -> coral.setSpeed(-0.15), () -> coral.setSpeed(0), coral));
+        .button(15)
+        .whileTrue(Commands.runEnd(() -> coral.setSpeed(0.15), () -> coral.setSpeed(0), coral));
 
     james2
         .button(18)
-        .whileTrue(Commands.runEnd(() -> coral.setSpeed(0.15), () -> coral.setSpeed(0), coral));
+        .whileTrue(Commands.runEnd(() -> coral.setSpeed(-0.4), () -> coral.setSpeed(0), coral));
 
-    james1.button(15).whileTrue(UtilCommands.intakeCoral(coral));
+    james1.button(16).whileTrue(UtilCommands.intakeCoral(coral));
 
     james2
         .button(17)
