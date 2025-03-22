@@ -24,8 +24,6 @@ Archive member included to satisfy reference by file (symbol)
                               .\ARM_GCC_541\Release\main.o (Pin_1_Read)
 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_2.o)
                               .\ARM_GCC_541\Release\main.o (Pin_2_Read)
-.\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_3.o)
-                              .\ARM_GCC_541\Release\main.o (Pin_3_Read)
 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_4.o)
                               .\ARM_GCC_541\Release\main.o (Pin_4_Read)
 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_5.o)
@@ -457,15 +455,6 @@ Discarded input sections
                 0x00000000       0x18 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_2.o)
  .text.Pin_2_ReadDataReg
                 0x00000000       0x10 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_2.o)
- .text          0x00000000        0x0 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_3.o)
- .data          0x00000000        0x0 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_3.o)
- .bss           0x00000000        0x0 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_3.o)
- .text.Pin_3_Write
-                0x00000000       0x18 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_3.o)
- .text.Pin_3_SetDriveMode
-                0x00000000       0x18 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_3.o)
- .text.Pin_3_ReadDataReg
-                0x00000000       0x10 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_3.o)
  .text          0x00000000        0x0 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_4.o)
  .data          0x00000000        0x0 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_4.o)
  .bss           0x00000000        0x0 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_4.o)
@@ -546,7 +535,7 @@ Discarded input sections
  .text.Pin_12_SetDriveMode
                 0x00000000       0x18 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_12.o)
  .text.Pin_12_ReadDataReg
-                0x00000000        0xc .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_12.o)
+                0x00000000       0x10 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_12.o)
  .text          0x00000000        0x0 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_13.o)
  .data          0x00000000        0x0 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_13.o)
  .bss           0x00000000        0x0 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_13.o)
@@ -883,7 +872,7 @@ END GROUP
                 0x00000800                ee_size = (CY_APPL_LOADABLE && ! (CY_EE_IN_BTLDR))?(CY_EE_SIZE / CY_APPL_MAX):CY_EE_SIZE
                 [!provide]                PROVIDE (CY_ECC_OFFSET, ecc_offset)
 
-.text           0x00000000     0x18f0
+.text           0x00000000     0x18d0
  CREATE_OBJECT_SYMBOLS
                 0x00000000                PROVIDE (__cy_interrupt_vector, RomVectors)
  *(.romvectors)
@@ -901,364 +890,361 @@ END GROUP
  *(.text .text.* .gnu.linkonce.t.*)
  .text          0x00000028       0x5c c:/program files (x86)/cypress/psoc creator/4.2/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/crtbegin.o
  .text.startup.main
-                0x00000084      0x2c4 .\ARM_GCC_541\Release\main.o
+                0x00000084      0x2b0 .\ARM_GCC_541\Release\main.o
                 0x00000084                main
  .text.cyfitter_cfg
-                0x00000348      0x1b8 .\ARM_GCC_541\Release\cyfitter_cfg.o
-                0x00000348                cyfitter_cfg
+                0x00000334      0x1b8 .\ARM_GCC_541\Release\cyfitter_cfg.o
+                0x00000334                cyfitter_cfg
  .text.IntDefaultHandler
-                0x00000500       0x10 .\ARM_GCC_541\Release\Cm3Start.o
-                0x00000500                IntDefaultHandler
- .text.Start_c  0x00000510       0x50 .\ARM_GCC_541\Release\Cm3Start.o
-                0x00000510                Start_c
+                0x000004ec       0x10 .\ARM_GCC_541\Release\Cm3Start.o
+                0x000004ec                IntDefaultHandler
+ .text.Start_c  0x000004fc       0x50 .\ARM_GCC_541\Release\Cm3Start.o
+                0x000004fc                Start_c
  .text.startup.initialize_psoc
-                0x00000560       0x68 .\ARM_GCC_541\Release\Cm3Start.o
-                0x00000560                initialize_psoc
+                0x0000054c       0x68 .\ARM_GCC_541\Release\Cm3Start.o
+                0x0000054c                initialize_psoc
  .text.USBFS_1_Init
-                0x000005c8      0x114 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1.o)
-                0x000005c8                USBFS_1_Init
+                0x000005b4      0x114 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1.o)
+                0x000005b4                USBFS_1_Init
  .text.USBFS_1_InitComponent
-                0x000006dc       0xa4 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1.o)
-                0x000006dc                USBFS_1_InitComponent
+                0x000006c8       0xa4 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1.o)
+                0x000006c8                USBFS_1_InitComponent
  .text.USBFS_1_Start
-                0x00000780       0x24 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1.o)
-                0x00000780                USBFS_1_Start
+                0x0000076c       0x24 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1.o)
+                0x0000076c                USBFS_1_Start
  .text.USBFS_1_ReInitComponent
-                0x000007a4       0x58 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1.o)
-                0x000007a4                USBFS_1_ReInitComponent
+                0x00000790       0x58 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1.o)
+                0x00000790                USBFS_1_ReInitComponent
  .text.USBFS_1_GetConfiguration
-                0x000007fc        0xc .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1.o)
-                0x000007fc                USBFS_1_GetConfiguration
+                0x000007e8        0xc .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1.o)
+                0x000007e8                USBFS_1_GetConfiguration
  .text.USBFS_1_LoadInEP
-                0x00000808       0x7c .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1.o)
-                0x00000808                USBFS_1_LoadInEP
+                0x000007f4       0x7c .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1.o)
+                0x000007f4                USBFS_1_LoadInEP
  .text.USBFS_1_GetEPAckState
-                0x00000884       0x1c .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1.o)
-                0x00000884                USBFS_1_GetEPAckState
+                0x00000870       0x1c .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1.o)
+                0x00000870                USBFS_1_GetEPAckState
  .text.USBFS_1_LoadEP0
-                0x000008a0       0x8c .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_drv.o)
-                0x000008a0                USBFS_1_LoadEP0
+                0x0000088c       0x8c .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_drv.o)
+                0x0000088c                USBFS_1_LoadEP0
  .text.USBFS_1_InitZeroLengthControlTransfer
-                0x0000092c       0x34 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_drv.o)
-                0x0000092c                USBFS_1_InitZeroLengthControlTransfer
+                0x00000918       0x34 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_drv.o)
+                0x00000918                USBFS_1_InitZeroLengthControlTransfer
  .text.USBFS_1_ControlWriteDataStage
-                0x00000960       0x78 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_drv.o)
-                0x00000960                USBFS_1_ControlWriteDataStage
+                0x0000094c       0x78 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_drv.o)
+                0x0000094c                USBFS_1_ControlWriteDataStage
  .text.USBFS_1_InitNoDataControlTransfer
-                0x000009d8       0x2c .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_drv.o)
-                0x000009d8                USBFS_1_InitNoDataControlTransfer
+                0x000009c4       0x2c .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_drv.o)
+                0x000009c4                USBFS_1_InitNoDataControlTransfer
  .text.USBFS_1_UpdateStatusBlock
-                0x00000a04       0x20 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_drv.o)
-                0x00000a04                USBFS_1_UpdateStatusBlock
+                0x000009f0       0x20 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_drv.o)
+                0x000009f0                USBFS_1_UpdateStatusBlock
  .text.USBFS_1_HandleSetup
-                0x00000a24       0x58 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_drv.o)
-                0x00000a24                USBFS_1_HandleSetup
+                0x00000a10       0x58 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_drv.o)
+                0x00000a10                USBFS_1_HandleSetup
  .text.USBFS_1_ControlReadStatusStage
-                0x00000a7c       0x34 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_drv.o)
-                0x00000a7c                USBFS_1_ControlReadStatusStage
+                0x00000a68       0x34 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_drv.o)
+                0x00000a68                USBFS_1_ControlReadStatusStage
  .text.USBFS_1_HandleOUT
-                0x00000ab0       0x3c .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_drv.o)
-                0x00000ab0                USBFS_1_HandleOUT
+                0x00000a9c       0x3c .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_drv.o)
+                0x00000a9c                USBFS_1_HandleOUT
  .text.USBFS_1_ControlWriteStatusStage
-                0x00000aec       0x20 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_drv.o)
-                0x00000aec                USBFS_1_ControlWriteStatusStage
+                0x00000ad8       0x20 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_drv.o)
+                0x00000ad8                USBFS_1_ControlWriteStatusStage
  .text.USBFS_1_NoDataControlStatusStage
-                0x00000b0c       0x3c .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_drv.o)
-                0x00000b0c                USBFS_1_NoDataControlStatusStage
+                0x00000af8       0x3c .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_drv.o)
+                0x00000af8                USBFS_1_NoDataControlStatusStage
  .text.USBFS_1_HandleIN
-                0x00000b48       0x24 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_drv.o)
-                0x00000b48                USBFS_1_HandleIN
+                0x00000b34       0x24 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_drv.o)
+                0x00000b34                USBFS_1_HandleIN
  .text.USBFS_1_EP_0_ISR
-                0x00000b6c       0x8c .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_drv.o)
-                0x00000b6c                USBFS_1_EP_0_ISR
+                0x00000b58       0x8c .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_drv.o)
+                0x00000b58                USBFS_1_EP_0_ISR
  .text.USBFS_1_InitializeStatusBlock
-                0x00000bf8       0x20 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_drv.o)
-                0x00000bf8                USBFS_1_InitializeStatusBlock
+                0x00000be4       0x20 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_drv.o)
+                0x00000be4                USBFS_1_InitializeStatusBlock
  .text.USBFS_1_InitControlRead
-                0x00000c18       0x4c .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_drv.o)
-                0x00000c18                USBFS_1_InitControlRead
+                0x00000c04       0x4c .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_drv.o)
+                0x00000c04                USBFS_1_InitControlRead
  .text.USBFS_1_InitControlWrite
-                0x00000c64       0x48 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_drv.o)
-                0x00000c64                USBFS_1_InitControlWrite
+                0x00000c50       0x48 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_drv.o)
+                0x00000c50                USBFS_1_InitControlWrite
  .text.USBFS_1_EP_1_ISR
-                0x00000cac       0x2c .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_episr.o)
-                0x00000cac                USBFS_1_EP_1_ISR
+                0x00000c98       0x2c .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_episr.o)
+                0x00000c98                USBFS_1_EP_1_ISR
  .text.USBFS_1_SOF_ISR
-                0x00000cd8        0x2 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_episr.o)
-                0x00000cd8                USBFS_1_SOF_ISR
+                0x00000cc4        0x2 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_episr.o)
+                0x00000cc4                USBFS_1_SOF_ISR
  .text.USBFS_1_BUS_RESET_ISR
-                0x00000cda        0x4 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_episr.o)
-                0x00000cda                USBFS_1_BUS_RESET_ISR
- *fill*         0x00000cde        0x2 
+                0x00000cc6        0x4 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_episr.o)
+                0x00000cc6                USBFS_1_BUS_RESET_ISR
+ *fill*         0x00000cca        0x2 
  .text.USBFS_1_FindHidClassDecriptor
-                0x00000ce0       0x40 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_hid.o)
-                0x00000ce0                USBFS_1_FindHidClassDecriptor
+                0x00000ccc       0x40 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_hid.o)
+                0x00000ccc                USBFS_1_FindHidClassDecriptor
  .text.USBFS_1_FindReportDescriptor
-                0x00000d20       0x48 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_hid.o)
-                0x00000d20                USBFS_1_FindReportDescriptor
+                0x00000d0c       0x48 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_hid.o)
+                0x00000d0c                USBFS_1_FindReportDescriptor
  .text.USBFS_1_FindReport
-                0x00000d68       0x70 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_hid.o)
-                0x00000d68                USBFS_1_FindReport
+                0x00000d54       0x70 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_hid.o)
+                0x00000d54                USBFS_1_FindReport
  .text.USBFS_1_DispatchHIDClassRqst
-                0x00000dd8       0xfc .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_hid.o)
-                0x00000dd8                USBFS_1_DispatchHIDClassRqst
+                0x00000dc4       0xfc .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_hid.o)
+                0x00000dc4                USBFS_1_DispatchHIDClassRqst
  .text.USBFS_1_DP_ISR
-                0x00000ed4        0x4 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_pm.o)
-                0x00000ed4                USBFS_1_DP_ISR
+                0x00000ec0        0x4 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_pm.o)
+                0x00000ec0                USBFS_1_DP_ISR
  .text.USBFS_1_ConfigReg
-                0x00000ed8       0x80 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_std.o)
-                0x00000ed8                USBFS_1_ConfigReg
+                0x00000ec4       0x80 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_std.o)
+                0x00000ec4                USBFS_1_ConfigReg
  .text.USBFS_1_GetConfigTablePtr
-                0x00000f58       0x24 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_std.o)
-                0x00000f58                USBFS_1_GetConfigTablePtr
+                0x00000f44       0x24 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_std.o)
+                0x00000f44                USBFS_1_GetConfigTablePtr
  .text.USBFS_1_ConfigAltChanged
-                0x00000f7c      0x128 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_std.o)
-                0x00000f7c                USBFS_1_ConfigAltChanged
+                0x00000f68      0x128 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_std.o)
+                0x00000f68                USBFS_1_ConfigAltChanged
  .text.USBFS_1_GetInterfaceClassTablePtr
-                0x000010a4       0x20 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_std.o)
-                0x000010a4                USBFS_1_GetInterfaceClassTablePtr
+                0x00001090       0x20 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_std.o)
+                0x00001090                USBFS_1_GetInterfaceClassTablePtr
  .text.USBFS_1_Config
-                0x000010c4      0x154 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_std.o)
-                0x000010c4                USBFS_1_Config
+                0x000010b0      0x154 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_std.o)
+                0x000010b0                USBFS_1_Config
  .text.USBFS_1_SetEndpointHalt
-                0x00001218       0x54 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_std.o)
-                0x00001218                USBFS_1_SetEndpointHalt
+                0x00001204       0x54 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_std.o)
+                0x00001204                USBFS_1_SetEndpointHalt
  .text.USBFS_1_ClearEndpointHalt
-                0x0000126c       0x74 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_std.o)
-                0x0000126c                USBFS_1_ClearEndpointHalt
+                0x00001258       0x74 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_std.o)
+                0x00001258                USBFS_1_ClearEndpointHalt
  .text.USBFS_1_ValidateAlternateSetting
-                0x000012e0       0x48 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_std.o)
-                0x000012e0                USBFS_1_ValidateAlternateSetting
+                0x000012cc       0x48 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_std.o)
+                0x000012cc                USBFS_1_ValidateAlternateSetting
  .text.USBFS_1_HandleStandardRqst
-                0x00001328      0x240 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_std.o)
-                0x00001328                USBFS_1_HandleStandardRqst
+                0x00001314      0x240 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_std.o)
+                0x00001314                USBFS_1_HandleStandardRqst
  .text.USBFS_1_HandleVendorRqst
-                0x00001568       0x14 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_vnd.o)
-                0x00001568                USBFS_1_HandleVendorRqst
+                0x00001554       0x14 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_vnd.o)
+                0x00001554                USBFS_1_HandleVendorRqst
  .text.USBFS_1_Dp_ClearInterrupt
-                0x0000157c       0x10 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_Dp.o)
-                0x0000157c                USBFS_1_Dp_ClearInterrupt
- .text.CyDelay  0x0000158c       0x2c .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(CyLib.o)
-                0x0000158c                CyDelay
+                0x00001568       0x10 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_Dp.o)
+                0x00001568                USBFS_1_Dp_ClearInterrupt
+ .text.CyDelay  0x00001578       0x2c .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(CyLib.o)
+                0x00001578                CyDelay
  .text.CyDelayUs
-                0x000015b8       0x10 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(CyLib.o)
-                0x000015b8                CyDelayUs
+                0x000015a4       0x10 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(CyLib.o)
+                0x000015a4                CyDelayUs
  .text.CyIntSetVector
-                0x000015c8       0x1c .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(CyLib.o)
-                0x000015c8                CyIntSetVector
+                0x000015b4       0x1c .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(CyLib.o)
+                0x000015b4                CyIntSetVector
  .text.CyIntSetPriority
-                0x000015e4       0x14 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(CyLib.o)
-                0x000015e4                CyIntSetPriority
+                0x000015d0       0x14 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(CyLib.o)
+                0x000015d0                CyIntSetPriority
  .text.Pin_1_Read
-                0x000015f8       0x10 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_1.o)
-                0x000015f8                Pin_1_Read
+                0x000015e4       0x10 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_1.o)
+                0x000015e4                Pin_1_Read
  .text.Pin_2_Read
-                0x00001608       0x10 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_2.o)
-                0x00001608                Pin_2_Read
- .text.Pin_3_Read
-                0x00001618       0x10 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_3.o)
-                0x00001618                Pin_3_Read
+                0x000015f4       0x10 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_2.o)
+                0x000015f4                Pin_2_Read
  .text.Pin_4_Read
-                0x00001628        0xc .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_4.o)
-                0x00001628                Pin_4_Read
+                0x00001604        0xc .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_4.o)
+                0x00001604                Pin_4_Read
  .text.Pin_5_Read
-                0x00001634       0x10 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_5.o)
-                0x00001634                Pin_5_Read
+                0x00001610       0x10 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_5.o)
+                0x00001610                Pin_5_Read
  .text.Pin_6_Read
-                0x00001644       0x10 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_6.o)
-                0x00001644                Pin_6_Read
+                0x00001620       0x10 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_6.o)
+                0x00001620                Pin_6_Read
  .text.Pin_7_Read
-                0x00001654       0x10 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_7.o)
-                0x00001654                Pin_7_Read
+                0x00001630       0x10 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_7.o)
+                0x00001630                Pin_7_Read
  .text.Pin_8_Read
-                0x00001664       0x10 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_8.o)
-                0x00001664                Pin_8_Read
+                0x00001640       0x10 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_8.o)
+                0x00001640                Pin_8_Read
  .text.Pin_9_Read
-                0x00001674       0x10 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_9.o)
-                0x00001674                Pin_9_Read
+                0x00001650       0x10 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_9.o)
+                0x00001650                Pin_9_Read
  .text.Pin_10_Read
-                0x00001684       0x10 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_10.o)
-                0x00001684                Pin_10_Read
+                0x00001660       0x10 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_10.o)
+                0x00001660                Pin_10_Read
  .text.Pin_11_Read
-                0x00001694       0x10 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_11.o)
-                0x00001694                Pin_11_Read
+                0x00001670       0x10 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_11.o)
+                0x00001670                Pin_11_Read
  .text.Pin_12_Read
-                0x000016a4        0xc .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_12.o)
-                0x000016a4                Pin_12_Read
+                0x00001680       0x10 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_12.o)
+                0x00001680                Pin_12_Read
  .text.Pin_13_Read
-                0x000016b0       0x10 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_13.o)
-                0x000016b0                Pin_13_Read
+                0x00001690       0x10 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_13.o)
+                0x00001690                Pin_13_Read
  .text.Pin_14_Read
-                0x000016c0       0x10 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_14.o)
-                0x000016c0                Pin_14_Read
+                0x000016a0       0x10 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_14.o)
+                0x000016a0                Pin_14_Read
  .text.Pin_15_Read
-                0x000016d0       0x10 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_15.o)
-                0x000016d0                Pin_15_Read
+                0x000016b0       0x10 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_15.o)
+                0x000016b0                Pin_15_Read
  .text.Pin_16_Read
-                0x000016e0       0x10 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_16.o)
-                0x000016e0                Pin_16_Read
+                0x000016c0       0x10 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_16.o)
+                0x000016c0                Pin_16_Read
  .text.Pin_17_Read
-                0x000016f0        0xc .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_17.o)
-                0x000016f0                Pin_17_Read
+                0x000016d0        0xc .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_17.o)
+                0x000016d0                Pin_17_Read
  .text.Pin_18_Read
-                0x000016fc       0x10 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_18.o)
-                0x000016fc                Pin_18_Read
+                0x000016dc       0x10 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_18.o)
+                0x000016dc                Pin_18_Read
  .text.Pin_19_Read
-                0x0000170c       0x10 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_19.o)
-                0x0000170c                Pin_19_Read
+                0x000016ec       0x10 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_19.o)
+                0x000016ec                Pin_19_Read
  .text.Pin_20_Read
-                0x0000171c       0x10 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_20.o)
-                0x0000171c                Pin_20_Read
+                0x000016fc       0x10 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_20.o)
+                0x000016fc                Pin_20_Read
  .text.Pin_21_Read
-                0x0000172c       0x10 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_21.o)
-                0x0000172c                Pin_21_Read
+                0x0000170c       0x10 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_21.o)
+                0x0000170c                Pin_21_Read
  .text.Pin_22_Read
-                0x0000173c        0xc .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_22.o)
-                0x0000173c                Pin_22_Read
+                0x0000171c        0xc .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_22.o)
+                0x0000171c                Pin_22_Read
  .text.Pin_23_Read
-                0x00001748       0x10 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_23.o)
-                0x00001748                Pin_23_Read
+                0x00001728       0x10 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_23.o)
+                0x00001728                Pin_23_Read
  .text.Pin_24_Read
-                0x00001758       0x10 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_24.o)
-                0x00001758                Pin_24_Read
+                0x00001738       0x10 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_24.o)
+                0x00001738                Pin_24_Read
  .text.Pin_27_Read
-                0x00001768       0x10 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_27.o)
-                0x00001768                Pin_27_Read
+                0x00001748       0x10 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_27.o)
+                0x00001748                Pin_27_Read
  .text.Pin_26_Read
-                0x00001778       0x10 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_26.o)
-                0x00001778                Pin_26_Read
+                0x00001758       0x10 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_26.o)
+                0x00001758                Pin_26_Read
  .text.Pin_25_Read
-                0x00001788       0x10 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_25.o)
-                0x00001788                Pin_25_Read
+                0x00001768       0x10 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_25.o)
+                0x00001768                Pin_25_Read
  .text.Pin_28_Read
-                0x00001798       0x10 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_28.o)
-                0x00001798                Pin_28_Read
+                0x00001778       0x10 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_28.o)
+                0x00001778                Pin_28_Read
  .text.Pin_29_Read
-                0x000017a8       0x10 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_29.o)
-                0x000017a8                Pin_29_Read
+                0x00001788       0x10 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_29.o)
+                0x00001788                Pin_29_Read
  .text.Pin_30_Read
-                0x000017b8       0x10 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_30.o)
-                0x000017b8                Pin_30_Read
+                0x00001798       0x10 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_30.o)
+                0x00001798                Pin_30_Read
  .text.Pin_31_Read
-                0x000017c8       0x10 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_31.o)
-                0x000017c8                Pin_31_Read
+                0x000017a8       0x10 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_31.o)
+                0x000017a8                Pin_31_Read
  .text.Pin_32_Read
-                0x000017d8       0x10 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_32.o)
-                0x000017d8                Pin_32_Read
- .text          0x000017e8       0x54 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(CyBootAsmGnu.o)
-                0x000017e8                CyDelayCycles
-                0x00001826                CyEnterCriticalSection
-                0x0000182e                CyExitCriticalSection
+                0x000017b8       0x10 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_32.o)
+                0x000017b8                Pin_32_Read
+ .text          0x000017c8       0x54 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(CyBootAsmGnu.o)
+                0x000017c8                CyDelayCycles
+                0x00001806                CyEnterCriticalSection
+                0x0000180e                CyExitCriticalSection
  .text.USBFS_1_DispatchClassRqst
-                0x0000183c       0x4c .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_cls.o)
-                0x0000183c                USBFS_1_DispatchClassRqst
- .text.__errno  0x00001888        0xc c:/program files (x86)/cypress/psoc creator/4.2/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-errno.o)
-                0x00001888                __errno
+                0x0000181c       0x4c .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_cls.o)
+                0x0000181c                USBFS_1_DispatchClassRqst
+ .text.__errno  0x00001868        0xc c:/program files (x86)/cypress/psoc creator/4.2/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-errno.o)
+                0x00001868                __errno
  .text.__libc_init_array
-                0x00001894       0x4c c:/program files (x86)/cypress/psoc creator/4.2/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-init.o)
-                0x00001894                __libc_init_array
- .text.memset   0x000018e0       0x10 c:/program files (x86)/cypress/psoc creator/4.2/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-memset.o)
-                0x000018e0                memset
+                0x00001874       0x4c c:/program files (x86)/cypress/psoc creator/4.2/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-init.o)
+                0x00001874                __libc_init_array
+ .text.memset   0x000018c0       0x10 c:/program files (x86)/cypress/psoc creator/4.2/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-memset.o)
+                0x000018c0                memset
  *(.plt)
  *(.gnu.warning)
  *(.glue_7t)
- .glue_7t       0x000018f0        0x0 linker stubs
+ .glue_7t       0x000018d0        0x0 linker stubs
  *(.glue_7)
- .glue_7        0x000018f0        0x0 linker stubs
+ .glue_7        0x000018d0        0x0 linker stubs
  *(.vfp11_veneer)
- .vfp11_veneer  0x000018f0        0x0 linker stubs
+ .vfp11_veneer  0x000018d0        0x0 linker stubs
  *(.bootloader)
  *(.ARM.extab* .gnu.linkonce.armextab.*)
  *(.gcc_except_table)
 
-.v4_bx          0x000018f0        0x0
- .v4_bx         0x000018f0        0x0 linker stubs
+.v4_bx          0x000018d0        0x0
+ .v4_bx         0x000018d0        0x0 linker stubs
 
-.iplt           0x000018f0        0x0
- .iplt          0x000018f0        0x0 c:/program files (x86)/cypress/psoc creator/4.2/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/crtbegin.o
+.iplt           0x000018d0        0x0
+ .iplt          0x000018d0        0x0 c:/program files (x86)/cypress/psoc creator/4.2/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/crtbegin.o
 
 .eh_frame_hdr
  *(.eh_frame_hdr)
 
-.eh_frame       0x000018f0        0x4
+.eh_frame       0x000018d0        0x4
  *(.eh_frame)
- .eh_frame      0x000018f0        0x0 c:/program files (x86)/cypress/psoc creator/4.2/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/crtbegin.o
- .eh_frame      0x000018f0        0x4 c:/program files (x86)/cypress/psoc creator/4.2/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/crtend.o
+ .eh_frame      0x000018d0        0x0 c:/program files (x86)/cypress/psoc creator/4.2/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/crtbegin.o
+ .eh_frame      0x000018d0        0x4 c:/program files (x86)/cypress/psoc creator/4.2/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/crtend.o
                 [!provide]                PROVIDE (__exidx_start, .)
 
 .ARM.exidx
  *(.ARM.exidx* .gnu.linkonce.armexidx.*)
-                0x000018f4                __exidx_end = .
+                0x000018d4                __exidx_end = .
 
-.rodata         0x000018f4      0x22c
+.rodata         0x000018d4      0x22c
  *(.rodata .rodata.* .gnu.linkonce.r.*)
- .rodata        0x000018f4       0x98 .\ARM_GCC_541\Release\cyfitter_cfg.o
- .rodata        0x0000198c      0x157 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_descr.o)
-                0x0000198c                USBFS_1_TABLE
-                0x00001994                USBFS_1_DEVICE0_TABLE
-                0x000019ac                USBFS_1_DEVICE0_CONFIGURATION0_TABLE
-                0x000019cc                USBFS_1_DEVICE0_CONFIGURATION0_INTERFACE_CLASS
-                0x000019ce                USBFS_1_DEVICE0_CONFIGURATION0_EP_SETTINGS_TABLE
-                0x000019d8                USBFS_1_DEVICE0_CONFIGURATION0_INTERFACE0_TABLE
-                0x000019e0                USBFS_1_DEVICE0_CONFIGURATION0_INTERFACE0_ALTERNATE0_HID_TABLE
-                0x00001a08                USBFS_1_DEVICE0_CONFIGURATION0_INTERFACE0_ALTERNATE0_HID_IN_RPT_TABLE
-                0x00001a14                USBFS_1_HIDREPORT_DESCRIPTOR1
-                0x00001a62                USBFS_1_STRING_DESCRIPTORS
-                0x00001aaf                USBFS_1_DEVICE0_CONFIGURATION0_DESCR
-                0x00001ad1                USBFS_1_DEVICE0_DESCR
+ .rodata        0x000018d4       0x98 .\ARM_GCC_541\Release\cyfitter_cfg.o
+ .rodata        0x0000196c      0x157 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_descr.o)
+                0x0000196c                USBFS_1_TABLE
+                0x00001974                USBFS_1_DEVICE0_TABLE
+                0x0000198c                USBFS_1_DEVICE0_CONFIGURATION0_TABLE
+                0x000019ac                USBFS_1_DEVICE0_CONFIGURATION0_INTERFACE_CLASS
+                0x000019ae                USBFS_1_DEVICE0_CONFIGURATION0_EP_SETTINGS_TABLE
+                0x000019b8                USBFS_1_DEVICE0_CONFIGURATION0_INTERFACE0_TABLE
+                0x000019c0                USBFS_1_DEVICE0_CONFIGURATION0_INTERFACE0_ALTERNATE0_HID_TABLE
+                0x000019e8                USBFS_1_DEVICE0_CONFIGURATION0_INTERFACE0_ALTERNATE0_HID_IN_RPT_TABLE
+                0x000019f4                USBFS_1_HIDREPORT_DESCRIPTOR1
+                0x00001a42                USBFS_1_STRING_DESCRIPTORS
+                0x00001a8f                USBFS_1_DEVICE0_CONFIGURATION0_DESCR
+                0x00001ab1                USBFS_1_DEVICE0_DESCR
  .rodata.str1.1
-                0x00001ae3        0x2 c:/program files (x86)/cypress/psoc creator/4.2/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-impure.o)
-                0x00001ae8                . = ALIGN (0x4)
- *fill*         0x00001ae5        0x3 
+                0x00001ac3        0x2 c:/program files (x86)/cypress/psoc creator/4.2/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-impure.o)
+                0x00001ac8                . = ALIGN (0x4)
+ *fill*         0x00001ac5        0x3 
  *(.init)
- .init          0x00001ae8        0x4 c:/program files (x86)/cypress/psoc creator/4.2/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/crti.o
-                0x00001ae8                _init
- .init          0x00001aec        0x8 c:/program files (x86)/cypress/psoc creator/4.2/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/crtn.o
-                0x00001af4                . = ALIGN (0x4)
-                0x00001af4                __preinit_array_start = .
+ .init          0x00001ac8        0x4 c:/program files (x86)/cypress/psoc creator/4.2/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/crti.o
+                0x00001ac8                _init
+ .init          0x00001acc        0x8 c:/program files (x86)/cypress/psoc creator/4.2/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/crtn.o
+                0x00001ad4                . = ALIGN (0x4)
+                0x00001ad4                __preinit_array_start = .
  *(.preinit_array)
-                0x00001af4                __preinit_array_end = .
-                0x00001af4                . = ALIGN (0x4)
-                0x00001af4                __init_array_start = .
+                0x00001ad4                __preinit_array_end = .
+                0x00001ad4                . = ALIGN (0x4)
+                0x00001ad4                __init_array_start = .
  *(SORT(.init_array.*))
  *(.init_array)
- .init_array    0x00001af4        0x4 c:/program files (x86)/cypress/psoc creator/4.2/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/crtbegin.o
- .init_array    0x00001af8        0x4 .\ARM_GCC_541\Release\Cm3Start.o
-                0x00001afc                __init_array_end = .
-                0x00001afc                . = ALIGN (0x4)
+ .init_array    0x00001ad4        0x4 c:/program files (x86)/cypress/psoc creator/4.2/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/crtbegin.o
+ .init_array    0x00001ad8        0x4 .\ARM_GCC_541\Release\Cm3Start.o
+                0x00001adc                __init_array_end = .
+                0x00001adc                . = ALIGN (0x4)
  *(.fini)
- .fini          0x00001afc        0x4 c:/program files (x86)/cypress/psoc creator/4.2/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/crti.o
-                0x00001afc                _fini
- .fini          0x00001b00        0x8 c:/program files (x86)/cypress/psoc creator/4.2/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/crtn.o
-                0x00001b08                . = ALIGN (0x4)
-                0x00001b08                __fini_array_start = .
+ .fini          0x00001adc        0x4 c:/program files (x86)/cypress/psoc creator/4.2/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/crti.o
+                0x00001adc                _fini
+ .fini          0x00001ae0        0x8 c:/program files (x86)/cypress/psoc creator/4.2/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/crtn.o
+                0x00001ae8                . = ALIGN (0x4)
+                0x00001ae8                __fini_array_start = .
  *(.fini_array)
- .fini_array    0x00001b08        0x4 c:/program files (x86)/cypress/psoc creator/4.2/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/crtbegin.o
+ .fini_array    0x00001ae8        0x4 c:/program files (x86)/cypress/psoc creator/4.2/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/crtbegin.o
  *(SORT(.fini_array.*))
-                0x00001b0c                __fini_array_end = .
-                0x00001b0c                . = ALIGN (0x4)
+                0x00001aec                __fini_array_end = .
+                0x00001aec                . = ALIGN (0x4)
  *crtbegin.o(.ctors)
  *(EXCLUDE_FILE(*crtend.o) .ctors)
  *(SORT(.ctors.*))
  *crtend.o(.ctors)
-                0x00001b0c                . = ALIGN (0x4)
+                0x00001aec                . = ALIGN (0x4)
  *crtbegin.o(.dtors)
  *(EXCLUDE_FILE(*crtend.o) .dtors)
  *(SORT(.dtors.*))
  *crtend.o(.dtors)
-                0x00001b0c                . = ALIGN (0x4)
-                0x00001b0c                __cy_regions = .
-                0x00001b0c        0x4 LONG 0x1b20 __cy_region_init_ram
-                0x00001b10        0x4 LONG 0x1fff80c8 __cy_region_start_data
-                0x00001b14        0x4 LONG 0x78 __cy_region_init_size_ram
-                0x00001b18        0x4 LONG 0xc8 __cy_region_zero_size_ram
-                0x00001b1c                __cy_regions_end = .
-                0x00001b20                . = ALIGN (0x8)
- *fill*         0x00001b1c        0x4 
-                0x00001b20                _etext = .
+                0x00001aec                . = ALIGN (0x4)
+                0x00001aec                __cy_regions = .
+                0x00001aec        0x4 LONG 0x1b00 __cy_region_init_ram
+                0x00001af0        0x4 LONG 0x1fff80c8 __cy_region_start_data
+                0x00001af4        0x4 LONG 0x78 __cy_region_init_size_ram
+                0x00001af8        0x4 LONG 0xc8 __cy_region_zero_size_ram
+                0x00001afc                __cy_regions_end = .
+                0x00001b00                . = ALIGN (0x8)
+ *fill*         0x00001afc        0x4 
+                0x00001b00                _etext = .
 
 .cy_checksum_exclude
-                0x00001b20        0x0
+                0x00001b00        0x0
  *(.cy_checksum_exclude)
 
 .ramvectors     0x1fff8000       0xc0
@@ -1272,7 +1258,7 @@ END GROUP
  .noinit        0x1fff80c0        0x1 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(CyLib.o)
                 0x1fff80c0                CyResetStatus
 
-.data           0x1fff80c8       0x78 load address 0x00001b20
+.data           0x1fff80c8       0x78 load address 0x00001b00
                 0x1fff80c8                __cy_region_start_data = .
  *(.jcr)
  .jcr           0x1fff80c8        0x0 c:/program files (x86)/cypress/psoc creator/4.2/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/crtbegin.o
@@ -1295,10 +1281,10 @@ END GROUP
  *(.ram)
                 0x1fff8140                _edata = .
 
-.igot.plt       0x1fff8140        0x0 load address 0x00001b98
+.igot.plt       0x1fff8140        0x0 load address 0x00001b78
  .igot.plt      0x1fff8140        0x0 c:/program files (x86)/cypress/psoc creator/4.2/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/crtbegin.o
 
-.bss            0x1fff8140       0xc8 load address 0x00001b98
+.bss            0x1fff8140       0xc8 load address 0x00001b78
                 0x1fff8140                PROVIDE (__bss_start__, .)
  *(.shbss)
  *(.bss .bss.* .gnu.linkonce.b.*)
@@ -1342,11 +1328,11 @@ END GROUP
                 0x1fff8208                __end = .
                 0x1fff8208                PROVIDE (end, .)
                 0x1fff8208                PROVIDE (__bss_end__, .)
-                0x00001b20                __cy_region_init_ram = LOADADDR (.data)
+                0x00001b00                __cy_region_init_ram = LOADADDR (.data)
                 0x00000078                __cy_region_init_size_ram = (_edata - ADDR (.data))
                 0x000000c8                __cy_region_zero_size_ram = (_end - _edata)
 
-.heap           0x1fff8208       0x80 load address 0x00001b98
+.heap           0x1fff8208       0x80 load address 0x00001b78
                 0x1fff8208                . = _end
                 0x1fff8288                . = (. + 0x80)
  *fill*         0x1fff8208       0x80 
@@ -1397,8 +1383,8 @@ END GROUP
  .cymeta        0x90500000        0xc .\ARM_GCC_541\Release\cymetadata.o
                 0x90500000                cy_metadata
 
-.rel.dyn        0x00001b98        0x0 load address 0x9050000c
- .rel.iplt      0x00001b98        0x0 c:/program files (x86)/cypress/psoc creator/4.2/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/crtbegin.o
+.rel.dyn        0x00001b78        0x0 load address 0x9050000c
+ .rel.iplt      0x00001b78        0x0 c:/program files (x86)/cypress/psoc creator/4.2/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/crtbegin.o
 
 .stab
  *(.stab)
@@ -1418,7 +1404,7 @@ END GROUP
 .debug_sfnames
  *(.debug_sfnames)
 
-.debug_aranges  0x00000000      0xf10
+.debug_aranges  0x00000000      0xed8
  *(.debug_aranges)
  .debug_aranges
                 0x00000000       0x20 .\ARM_GCC_541\Release\main.o
@@ -1453,134 +1439,131 @@ END GROUP
  .debug_aranges
                 0x000006e8       0x38 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_2.o)
  .debug_aranges
-                0x00000720       0x38 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_3.o)
+                0x00000720       0x38 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_4.o)
  .debug_aranges
-                0x00000758       0x38 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_4.o)
+                0x00000758       0x38 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_5.o)
  .debug_aranges
-                0x00000790       0x38 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_5.o)
+                0x00000790       0x38 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_6.o)
  .debug_aranges
-                0x000007c8       0x38 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_6.o)
+                0x000007c8       0x38 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_7.o)
  .debug_aranges
-                0x00000800       0x38 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_7.o)
+                0x00000800       0x38 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_8.o)
  .debug_aranges
-                0x00000838       0x38 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_8.o)
+                0x00000838       0x38 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_9.o)
  .debug_aranges
-                0x00000870       0x38 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_9.o)
+                0x00000870       0x38 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_10.o)
  .debug_aranges
-                0x000008a8       0x38 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_10.o)
+                0x000008a8       0x38 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_11.o)
  .debug_aranges
-                0x000008e0       0x38 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_11.o)
+                0x000008e0       0x38 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_12.o)
  .debug_aranges
-                0x00000918       0x38 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_12.o)
+                0x00000918       0x38 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_13.o)
  .debug_aranges
-                0x00000950       0x38 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_13.o)
+                0x00000950       0x38 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_14.o)
  .debug_aranges
-                0x00000988       0x38 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_14.o)
+                0x00000988       0x38 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_15.o)
  .debug_aranges
-                0x000009c0       0x38 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_15.o)
+                0x000009c0       0x38 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_16.o)
  .debug_aranges
-                0x000009f8       0x38 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_16.o)
+                0x000009f8       0x38 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_17.o)
  .debug_aranges
-                0x00000a30       0x38 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_17.o)
+                0x00000a30       0x38 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_18.o)
  .debug_aranges
-                0x00000a68       0x38 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_18.o)
+                0x00000a68       0x38 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_19.o)
  .debug_aranges
-                0x00000aa0       0x38 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_19.o)
+                0x00000aa0       0x38 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_20.o)
  .debug_aranges
-                0x00000ad8       0x38 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_20.o)
+                0x00000ad8       0x38 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_21.o)
  .debug_aranges
-                0x00000b10       0x38 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_21.o)
+                0x00000b10       0x38 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_22.o)
  .debug_aranges
-                0x00000b48       0x38 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_22.o)
+                0x00000b48       0x38 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_23.o)
  .debug_aranges
-                0x00000b80       0x38 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_23.o)
+                0x00000b80       0x38 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_24.o)
  .debug_aranges
-                0x00000bb8       0x38 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_24.o)
+                0x00000bb8       0x38 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_27.o)
  .debug_aranges
-                0x00000bf0       0x38 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_27.o)
+                0x00000bf0       0x38 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_26.o)
  .debug_aranges
-                0x00000c28       0x38 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_26.o)
+                0x00000c28       0x38 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_25.o)
  .debug_aranges
-                0x00000c60       0x38 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_25.o)
+                0x00000c60       0x38 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_28.o)
  .debug_aranges
-                0x00000c98       0x38 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_28.o)
+                0x00000c98       0x38 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_29.o)
  .debug_aranges
-                0x00000cd0       0x38 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_29.o)
+                0x00000cd0       0x38 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_30.o)
  .debug_aranges
-                0x00000d08       0x38 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_30.o)
+                0x00000d08       0x38 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_31.o)
  .debug_aranges
-                0x00000d40       0x38 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_31.o)
+                0x00000d40       0x38 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_32.o)
  .debug_aranges
-                0x00000d78       0x38 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_32.o)
+                0x00000d78       0x20 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(CyBootAsmGnu.o)
  .debug_aranges
-                0x00000db0       0x20 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(CyBootAsmGnu.o)
+                0x00000d98       0x20 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_cls.o)
  .debug_aranges
-                0x00000dd0       0x20 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_cls.o)
+                0x00000db8       0x18 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_descr.o)
  .debug_aranges
-                0x00000df0       0x18 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_descr.o)
+                0x00000dd0       0x88 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(CyFlash.o)
  .debug_aranges
-                0x00000e08       0x88 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(CyFlash.o)
- .debug_aranges
-                0x00000e90       0x80 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(CySpc.o)
+                0x00000e58       0x80 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(CySpc.o)
 
 .debug_pubnames
  *(.debug_pubnames)
 
-.debug_info     0x00000000     0x88ba
+.debug_info     0x00000000     0x8785
  *(.debug_info .gnu.linkonce.wi.*)
- .debug_info    0x00000000      0x44a .\ARM_GCC_541\Release\main.o
- .debug_info    0x0000044a      0x60e .\ARM_GCC_541\Release\cyfitter_cfg.o
- .debug_info    0x00000a58      0x134 .\ARM_GCC_541\Release\cymetadata.o
- .debug_info    0x00000b8c      0x3b7 .\ARM_GCC_541\Release\Cm3Start.o
- .debug_info    0x00000f43      0x99f .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1.o)
- .debug_info    0x000018e2      0x699 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_drv.o)
- .debug_info    0x00001f7b      0x232 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_episr.o)
- .debug_info    0x000021ad      0x40e .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_hid.o)
- .debug_info    0x000025bb      0x2dd .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_pm.o)
- .debug_info    0x00002898      0xa53 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_std.o)
- .debug_info    0x000032eb       0xed .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_vnd.o)
- .debug_info    0x000033d8      0x174 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_Dp.o)
- .debug_info    0x0000354c     0x1343 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(CyLib.o)
- .debug_info    0x0000488f      0x97e .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(cyPm.o)
- .debug_info    0x0000520d      0x121 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_1.o)
- .debug_info    0x0000532e      0x121 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_2.o)
- .debug_info    0x0000544f      0x121 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_3.o)
- .debug_info    0x00005570      0x121 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_4.o)
- .debug_info    0x00005691      0x121 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_5.o)
- .debug_info    0x000057b2      0x121 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_6.o)
- .debug_info    0x000058d3      0x121 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_7.o)
- .debug_info    0x000059f4      0x121 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_8.o)
- .debug_info    0x00005b15      0x121 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_9.o)
- .debug_info    0x00005c36      0x121 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_10.o)
- .debug_info    0x00005d57      0x121 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_11.o)
- .debug_info    0x00005e78      0x121 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_12.o)
- .debug_info    0x00005f99      0x121 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_13.o)
- .debug_info    0x000060ba      0x121 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_14.o)
- .debug_info    0x000061db      0x121 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_15.o)
- .debug_info    0x000062fc      0x121 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_16.o)
- .debug_info    0x0000641d      0x121 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_17.o)
- .debug_info    0x0000653e      0x121 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_18.o)
- .debug_info    0x0000665f      0x121 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_19.o)
- .debug_info    0x00006780      0x121 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_20.o)
- .debug_info    0x000068a1      0x121 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_21.o)
- .debug_info    0x000069c2      0x121 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_22.o)
- .debug_info    0x00006ae3      0x121 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_23.o)
- .debug_info    0x00006c04      0x121 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_24.o)
- .debug_info    0x00006d25      0x121 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_27.o)
- .debug_info    0x00006e46      0x121 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_26.o)
- .debug_info    0x00006f67      0x121 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_25.o)
- .debug_info    0x00007088      0x121 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_28.o)
- .debug_info    0x000071a9      0x121 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_29.o)
- .debug_info    0x000072ca      0x121 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_30.o)
- .debug_info    0x000073eb      0x121 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_31.o)
- .debug_info    0x0000750c      0x121 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_32.o)
- .debug_info    0x0000762d       0x93 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(CyBootAsmGnu.o)
- .debug_info    0x000076c0      0x1de .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_cls.o)
- .debug_info    0x0000789e      0x3a0 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_descr.o)
- .debug_info    0x00007c3e      0x72e .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(CyFlash.o)
- .debug_info    0x0000836c      0x54e .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(CySpc.o)
+ .debug_info    0x00000000      0x436 .\ARM_GCC_541\Release\main.o
+ .debug_info    0x00000436      0x60e .\ARM_GCC_541\Release\cyfitter_cfg.o
+ .debug_info    0x00000a44      0x134 .\ARM_GCC_541\Release\cymetadata.o
+ .debug_info    0x00000b78      0x3b7 .\ARM_GCC_541\Release\Cm3Start.o
+ .debug_info    0x00000f2f      0x99f .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1.o)
+ .debug_info    0x000018ce      0x699 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_drv.o)
+ .debug_info    0x00001f67      0x232 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_episr.o)
+ .debug_info    0x00002199      0x40e .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_hid.o)
+ .debug_info    0x000025a7      0x2dd .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_pm.o)
+ .debug_info    0x00002884      0xa53 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_std.o)
+ .debug_info    0x000032d7       0xed .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_vnd.o)
+ .debug_info    0x000033c4      0x174 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_Dp.o)
+ .debug_info    0x00003538     0x1343 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(CyLib.o)
+ .debug_info    0x0000487b      0x97e .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(cyPm.o)
+ .debug_info    0x000051f9      0x121 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_1.o)
+ .debug_info    0x0000531a      0x121 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_2.o)
+ .debug_info    0x0000543b      0x121 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_4.o)
+ .debug_info    0x0000555c      0x121 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_5.o)
+ .debug_info    0x0000567d      0x121 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_6.o)
+ .debug_info    0x0000579e      0x121 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_7.o)
+ .debug_info    0x000058bf      0x121 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_8.o)
+ .debug_info    0x000059e0      0x121 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_9.o)
+ .debug_info    0x00005b01      0x121 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_10.o)
+ .debug_info    0x00005c22      0x121 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_11.o)
+ .debug_info    0x00005d43      0x121 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_12.o)
+ .debug_info    0x00005e64      0x121 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_13.o)
+ .debug_info    0x00005f85      0x121 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_14.o)
+ .debug_info    0x000060a6      0x121 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_15.o)
+ .debug_info    0x000061c7      0x121 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_16.o)
+ .debug_info    0x000062e8      0x121 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_17.o)
+ .debug_info    0x00006409      0x121 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_18.o)
+ .debug_info    0x0000652a      0x121 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_19.o)
+ .debug_info    0x0000664b      0x121 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_20.o)
+ .debug_info    0x0000676c      0x121 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_21.o)
+ .debug_info    0x0000688d      0x121 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_22.o)
+ .debug_info    0x000069ae      0x121 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_23.o)
+ .debug_info    0x00006acf      0x121 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_24.o)
+ .debug_info    0x00006bf0      0x121 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_27.o)
+ .debug_info    0x00006d11      0x121 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_26.o)
+ .debug_info    0x00006e32      0x121 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_25.o)
+ .debug_info    0x00006f53      0x121 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_28.o)
+ .debug_info    0x00007074      0x121 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_29.o)
+ .debug_info    0x00007195      0x121 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_30.o)
+ .debug_info    0x000072b6      0x121 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_31.o)
+ .debug_info    0x000073d7      0x121 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_32.o)
+ .debug_info    0x000074f8       0x93 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(CyBootAsmGnu.o)
+ .debug_info    0x0000758b      0x1de .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_cls.o)
+ .debug_info    0x00007769      0x3a0 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_descr.o)
+ .debug_info    0x00007b09      0x72e .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(CyFlash.o)
+ .debug_info    0x00008237      0x54e .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(CySpc.o)
 
-.debug_abbrev   0x00000000     0x2e22
+.debug_abbrev   0x00000000     0x2d92
  *(.debug_abbrev)
  .debug_abbrev  0x00000000       0xe0 .\ARM_GCC_541\Release\main.o
  .debug_abbrev  0x000000e0      0x207 .\ARM_GCC_541\Release\cyfitter_cfg.o
@@ -1598,97 +1581,95 @@ END GROUP
  .debug_abbrev  0x000014c3      0x1d5 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(cyPm.o)
  .debug_abbrev  0x00001698       0x90 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_1.o)
  .debug_abbrev  0x00001728       0x90 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_2.o)
- .debug_abbrev  0x000017b8       0x90 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_3.o)
- .debug_abbrev  0x00001848       0x90 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_4.o)
- .debug_abbrev  0x000018d8       0x90 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_5.o)
- .debug_abbrev  0x00001968       0x90 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_6.o)
- .debug_abbrev  0x000019f8       0x90 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_7.o)
- .debug_abbrev  0x00001a88       0x90 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_8.o)
- .debug_abbrev  0x00001b18       0x90 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_9.o)
- .debug_abbrev  0x00001ba8       0x90 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_10.o)
- .debug_abbrev  0x00001c38       0x90 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_11.o)
- .debug_abbrev  0x00001cc8       0x90 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_12.o)
- .debug_abbrev  0x00001d58       0x90 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_13.o)
- .debug_abbrev  0x00001de8       0x90 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_14.o)
- .debug_abbrev  0x00001e78       0x90 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_15.o)
- .debug_abbrev  0x00001f08       0x90 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_16.o)
- .debug_abbrev  0x00001f98       0x90 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_17.o)
- .debug_abbrev  0x00002028       0x90 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_18.o)
- .debug_abbrev  0x000020b8       0x90 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_19.o)
- .debug_abbrev  0x00002148       0x90 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_20.o)
- .debug_abbrev  0x000021d8       0x90 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_21.o)
- .debug_abbrev  0x00002268       0x90 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_22.o)
- .debug_abbrev  0x000022f8       0x90 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_23.o)
- .debug_abbrev  0x00002388       0x90 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_24.o)
- .debug_abbrev  0x00002418       0x90 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_27.o)
- .debug_abbrev  0x000024a8       0x90 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_26.o)
- .debug_abbrev  0x00002538       0x90 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_25.o)
- .debug_abbrev  0x000025c8       0x90 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_28.o)
- .debug_abbrev  0x00002658       0x90 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_29.o)
- .debug_abbrev  0x000026e8       0x90 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_30.o)
- .debug_abbrev  0x00002778       0x90 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_31.o)
- .debug_abbrev  0x00002808       0x90 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_32.o)
- .debug_abbrev  0x00002898       0x14 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(CyBootAsmGnu.o)
- .debug_abbrev  0x000028ac       0xe4 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_cls.o)
- .debug_abbrev  0x00002990       0xbb .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_descr.o)
- .debug_abbrev  0x00002a4b      0x235 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(CyFlash.o)
- .debug_abbrev  0x00002c80      0x1a2 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(CySpc.o)
+ .debug_abbrev  0x000017b8       0x90 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_4.o)
+ .debug_abbrev  0x00001848       0x90 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_5.o)
+ .debug_abbrev  0x000018d8       0x90 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_6.o)
+ .debug_abbrev  0x00001968       0x90 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_7.o)
+ .debug_abbrev  0x000019f8       0x90 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_8.o)
+ .debug_abbrev  0x00001a88       0x90 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_9.o)
+ .debug_abbrev  0x00001b18       0x90 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_10.o)
+ .debug_abbrev  0x00001ba8       0x90 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_11.o)
+ .debug_abbrev  0x00001c38       0x90 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_12.o)
+ .debug_abbrev  0x00001cc8       0x90 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_13.o)
+ .debug_abbrev  0x00001d58       0x90 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_14.o)
+ .debug_abbrev  0x00001de8       0x90 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_15.o)
+ .debug_abbrev  0x00001e78       0x90 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_16.o)
+ .debug_abbrev  0x00001f08       0x90 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_17.o)
+ .debug_abbrev  0x00001f98       0x90 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_18.o)
+ .debug_abbrev  0x00002028       0x90 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_19.o)
+ .debug_abbrev  0x000020b8       0x90 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_20.o)
+ .debug_abbrev  0x00002148       0x90 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_21.o)
+ .debug_abbrev  0x000021d8       0x90 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_22.o)
+ .debug_abbrev  0x00002268       0x90 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_23.o)
+ .debug_abbrev  0x000022f8       0x90 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_24.o)
+ .debug_abbrev  0x00002388       0x90 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_27.o)
+ .debug_abbrev  0x00002418       0x90 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_26.o)
+ .debug_abbrev  0x000024a8       0x90 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_25.o)
+ .debug_abbrev  0x00002538       0x90 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_28.o)
+ .debug_abbrev  0x000025c8       0x90 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_29.o)
+ .debug_abbrev  0x00002658       0x90 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_30.o)
+ .debug_abbrev  0x000026e8       0x90 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_31.o)
+ .debug_abbrev  0x00002778       0x90 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_32.o)
+ .debug_abbrev  0x00002808       0x14 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(CyBootAsmGnu.o)
+ .debug_abbrev  0x0000281c       0xe4 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_cls.o)
+ .debug_abbrev  0x00002900       0xbb .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_descr.o)
+ .debug_abbrev  0x000029bb      0x235 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(CyFlash.o)
+ .debug_abbrev  0x00002bf0      0x1a2 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(CySpc.o)
 
-.debug_line     0x00000000     0x39e3
+.debug_line     0x00000000     0x3941
  *(.debug_line)
- .debug_line    0x00000000      0x3a3 .\ARM_GCC_541\Release\main.o
- .debug_line    0x000003a3      0x19e .\ARM_GCC_541\Release\cyfitter_cfg.o
- .debug_line    0x00000541      0x141 .\ARM_GCC_541\Release\cymetadata.o
- .debug_line    0x00000682      0x21f .\ARM_GCC_541\Release\Cm3Start.o
- .debug_line    0x000008a1      0x2f7 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1.o)
- .debug_line    0x00000b98      0x232 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_drv.o)
- .debug_line    0x00000dca       0xaf .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_episr.o)
- .debug_line    0x00000e79      0x176 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_hid.o)
- .debug_line    0x00000fef      0x13f .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_pm.o)
- .debug_line    0x0000112e      0x347 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_std.o)
- .debug_line    0x00001475       0x79 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_vnd.o)
- .debug_line    0x000014ee       0xbd .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_Dp.o)
- .debug_line    0x000015ab      0x7fc .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(CyLib.o)
- .debug_line    0x00001da7      0x3be .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(cyPm.o)
- .debug_line    0x00002165       0x94 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_1.o)
- .debug_line    0x000021f9       0x94 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_2.o)
- .debug_line    0x0000228d       0x94 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_3.o)
- .debug_line    0x00002321       0x92 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_4.o)
- .debug_line    0x000023b3       0x94 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_5.o)
- .debug_line    0x00002447       0x94 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_6.o)
- .debug_line    0x000024db       0x94 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_7.o)
- .debug_line    0x0000256f       0x94 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_8.o)
- .debug_line    0x00002603       0x94 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_9.o)
- .debug_line    0x00002697       0x95 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_10.o)
- .debug_line    0x0000272c       0x95 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_11.o)
- .debug_line    0x000027c1       0x93 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_12.o)
- .debug_line    0x00002854       0x95 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_13.o)
- .debug_line    0x000028e9       0x95 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_14.o)
- .debug_line    0x0000297e       0x95 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_15.o)
- .debug_line    0x00002a13       0x95 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_16.o)
- .debug_line    0x00002aa8       0x93 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_17.o)
- .debug_line    0x00002b3b       0x95 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_18.o)
- .debug_line    0x00002bd0       0x95 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_19.o)
- .debug_line    0x00002c65       0x95 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_20.o)
- .debug_line    0x00002cfa       0x95 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_21.o)
- .debug_line    0x00002d8f       0x93 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_22.o)
- .debug_line    0x00002e22       0x95 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_23.o)
- .debug_line    0x00002eb7       0x95 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_24.o)
- .debug_line    0x00002f4c       0x95 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_27.o)
- .debug_line    0x00002fe1       0x95 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_26.o)
- .debug_line    0x00003076       0x95 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_25.o)
- .debug_line    0x0000310b       0x95 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_28.o)
- .debug_line    0x000031a0       0x95 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_29.o)
- .debug_line    0x00003235       0x95 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_30.o)
- .debug_line    0x000032ca       0x95 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_31.o)
- .debug_line    0x0000335f       0x95 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_32.o)
- .debug_line    0x000033f4       0x7d .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(CyBootAsmGnu.o)
- .debug_line    0x00003471       0x92 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_cls.o)
- .debug_line    0x00003503       0x61 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_descr.o)
- .debug_line    0x00003564      0x215 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(CyFlash.o)
- .debug_line    0x00003779      0x26a .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(CySpc.o)
+ .debug_line    0x00000000      0x393 .\ARM_GCC_541\Release\main.o
+ .debug_line    0x00000393      0x19e .\ARM_GCC_541\Release\cyfitter_cfg.o
+ .debug_line    0x00000531      0x141 .\ARM_GCC_541\Release\cymetadata.o
+ .debug_line    0x00000672      0x21f .\ARM_GCC_541\Release\Cm3Start.o
+ .debug_line    0x00000891      0x2f7 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1.o)
+ .debug_line    0x00000b88      0x232 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_drv.o)
+ .debug_line    0x00000dba       0xaf .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_episr.o)
+ .debug_line    0x00000e69      0x176 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_hid.o)
+ .debug_line    0x00000fdf      0x13f .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_pm.o)
+ .debug_line    0x0000111e      0x347 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_std.o)
+ .debug_line    0x00001465       0x79 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_vnd.o)
+ .debug_line    0x000014de       0xbd .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_Dp.o)
+ .debug_line    0x0000159b      0x7fc .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(CyLib.o)
+ .debug_line    0x00001d97      0x3be .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(cyPm.o)
+ .debug_line    0x00002155       0x94 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_1.o)
+ .debug_line    0x000021e9       0x94 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_2.o)
+ .debug_line    0x0000227d       0x92 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_4.o)
+ .debug_line    0x0000230f       0x94 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_5.o)
+ .debug_line    0x000023a3       0x94 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_6.o)
+ .debug_line    0x00002437       0x94 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_7.o)
+ .debug_line    0x000024cb       0x94 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_8.o)
+ .debug_line    0x0000255f       0x94 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_9.o)
+ .debug_line    0x000025f3       0x95 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_10.o)
+ .debug_line    0x00002688       0x95 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_11.o)
+ .debug_line    0x0000271d       0x95 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_12.o)
+ .debug_line    0x000027b2       0x95 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_13.o)
+ .debug_line    0x00002847       0x95 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_14.o)
+ .debug_line    0x000028dc       0x95 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_15.o)
+ .debug_line    0x00002971       0x95 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_16.o)
+ .debug_line    0x00002a06       0x93 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_17.o)
+ .debug_line    0x00002a99       0x95 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_18.o)
+ .debug_line    0x00002b2e       0x95 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_19.o)
+ .debug_line    0x00002bc3       0x95 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_20.o)
+ .debug_line    0x00002c58       0x95 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_21.o)
+ .debug_line    0x00002ced       0x93 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_22.o)
+ .debug_line    0x00002d80       0x95 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_23.o)
+ .debug_line    0x00002e15       0x95 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_24.o)
+ .debug_line    0x00002eaa       0x95 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_27.o)
+ .debug_line    0x00002f3f       0x95 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_26.o)
+ .debug_line    0x00002fd4       0x95 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_25.o)
+ .debug_line    0x00003069       0x95 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_28.o)
+ .debug_line    0x000030fe       0x95 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_29.o)
+ .debug_line    0x00003193       0x95 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_30.o)
+ .debug_line    0x00003228       0x95 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_31.o)
+ .debug_line    0x000032bd       0x95 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_32.o)
+ .debug_line    0x00003352       0x7d .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(CyBootAsmGnu.o)
+ .debug_line    0x000033cf       0x92 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_cls.o)
+ .debug_line    0x00003461       0x61 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_descr.o)
+ .debug_line    0x000034c2      0x215 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(CyFlash.o)
+ .debug_line    0x000036d7      0x26a .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(CySpc.o)
 
-.debug_frame    0x00000000     0x1f80
+.debug_frame    0x00000000     0x1f30
  *(.debug_frame)
  .debug_frame   0x00000000       0x2c .\ARM_GCC_541\Release\main.o
  .debug_frame   0x0000002c       0x48 .\ARM_GCC_541\Release\cyfitter_cfg.o
@@ -1705,148 +1686,145 @@ END GROUP
  .debug_frame   0x00000fdc      0x1c8 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(cyPm.o)
  .debug_frame   0x000011a4       0x50 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_1.o)
  .debug_frame   0x000011f4       0x50 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_2.o)
- .debug_frame   0x00001244       0x50 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_3.o)
- .debug_frame   0x00001294       0x50 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_4.o)
- .debug_frame   0x000012e4       0x50 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_5.o)
- .debug_frame   0x00001334       0x50 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_6.o)
- .debug_frame   0x00001384       0x50 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_7.o)
- .debug_frame   0x000013d4       0x50 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_8.o)
- .debug_frame   0x00001424       0x50 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_9.o)
- .debug_frame   0x00001474       0x50 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_10.o)
- .debug_frame   0x000014c4       0x50 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_11.o)
- .debug_frame   0x00001514       0x50 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_12.o)
- .debug_frame   0x00001564       0x50 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_13.o)
- .debug_frame   0x000015b4       0x50 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_14.o)
- .debug_frame   0x00001604       0x50 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_15.o)
- .debug_frame   0x00001654       0x50 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_16.o)
- .debug_frame   0x000016a4       0x50 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_17.o)
- .debug_frame   0x000016f4       0x50 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_18.o)
- .debug_frame   0x00001744       0x50 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_19.o)
- .debug_frame   0x00001794       0x50 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_20.o)
- .debug_frame   0x000017e4       0x50 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_21.o)
- .debug_frame   0x00001834       0x50 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_22.o)
- .debug_frame   0x00001884       0x50 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_23.o)
- .debug_frame   0x000018d4       0x50 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_24.o)
- .debug_frame   0x00001924       0x50 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_27.o)
- .debug_frame   0x00001974       0x50 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_26.o)
- .debug_frame   0x000019c4       0x50 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_25.o)
- .debug_frame   0x00001a14       0x50 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_28.o)
- .debug_frame   0x00001a64       0x50 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_29.o)
- .debug_frame   0x00001ab4       0x50 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_30.o)
- .debug_frame   0x00001b04       0x50 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_31.o)
- .debug_frame   0x00001b54       0x50 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_32.o)
- .debug_frame   0x00001ba4       0x20 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_cls.o)
- .debug_frame   0x00001bc4      0x194 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(CyFlash.o)
- .debug_frame   0x00001d58      0x194 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(CySpc.o)
- .debug_frame   0x00001eec       0x20 c:/program files (x86)/cypress/psoc creator/4.2/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-errno.o)
- .debug_frame   0x00001f0c       0x28 c:/program files (x86)/cypress/psoc creator/4.2/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-exit.o)
- .debug_frame   0x00001f34       0x2c c:/program files (x86)/cypress/psoc creator/4.2/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-init.o)
- .debug_frame   0x00001f60       0x20 c:/program files (x86)/cypress/psoc creator/4.2/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-memset.o)
+ .debug_frame   0x00001244       0x50 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_4.o)
+ .debug_frame   0x00001294       0x50 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_5.o)
+ .debug_frame   0x000012e4       0x50 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_6.o)
+ .debug_frame   0x00001334       0x50 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_7.o)
+ .debug_frame   0x00001384       0x50 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_8.o)
+ .debug_frame   0x000013d4       0x50 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_9.o)
+ .debug_frame   0x00001424       0x50 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_10.o)
+ .debug_frame   0x00001474       0x50 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_11.o)
+ .debug_frame   0x000014c4       0x50 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_12.o)
+ .debug_frame   0x00001514       0x50 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_13.o)
+ .debug_frame   0x00001564       0x50 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_14.o)
+ .debug_frame   0x000015b4       0x50 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_15.o)
+ .debug_frame   0x00001604       0x50 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_16.o)
+ .debug_frame   0x00001654       0x50 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_17.o)
+ .debug_frame   0x000016a4       0x50 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_18.o)
+ .debug_frame   0x000016f4       0x50 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_19.o)
+ .debug_frame   0x00001744       0x50 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_20.o)
+ .debug_frame   0x00001794       0x50 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_21.o)
+ .debug_frame   0x000017e4       0x50 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_22.o)
+ .debug_frame   0x00001834       0x50 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_23.o)
+ .debug_frame   0x00001884       0x50 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_24.o)
+ .debug_frame   0x000018d4       0x50 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_27.o)
+ .debug_frame   0x00001924       0x50 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_26.o)
+ .debug_frame   0x00001974       0x50 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_25.o)
+ .debug_frame   0x000019c4       0x50 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_28.o)
+ .debug_frame   0x00001a14       0x50 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_29.o)
+ .debug_frame   0x00001a64       0x50 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_30.o)
+ .debug_frame   0x00001ab4       0x50 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_31.o)
+ .debug_frame   0x00001b04       0x50 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_32.o)
+ .debug_frame   0x00001b54       0x20 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_cls.o)
+ .debug_frame   0x00001b74      0x194 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(CyFlash.o)
+ .debug_frame   0x00001d08      0x194 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(CySpc.o)
+ .debug_frame   0x00001e9c       0x20 c:/program files (x86)/cypress/psoc creator/4.2/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-errno.o)
+ .debug_frame   0x00001ebc       0x28 c:/program files (x86)/cypress/psoc creator/4.2/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-exit.o)
+ .debug_frame   0x00001ee4       0x2c c:/program files (x86)/cypress/psoc creator/4.2/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-init.o)
+ .debug_frame   0x00001f10       0x20 c:/program files (x86)/cypress/psoc creator/4.2/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-memset.o)
 
-.debug_str      0x00000000     0x2e98
+.debug_str      0x00000000     0x2e3d
  *(.debug_str)
- .debug_str     0x00000000      0x33f .\ARM_GCC_541\Release\main.o
-                                0x38c (size before relaxing)
- .debug_str     0x0000033f      0x1ed .\ARM_GCC_541\Release\cyfitter_cfg.o
+ .debug_str     0x00000000      0x334 .\ARM_GCC_541\Release\main.o
+                                0x381 (size before relaxing)
+ .debug_str     0x00000334      0x1ed .\ARM_GCC_541\Release\cyfitter_cfg.o
                                 0x394 (size before relaxing)
- .debug_str     0x0000052c       0x7f .\ARM_GCC_541\Release\cymetadata.o
+ .debug_str     0x00000521       0x7f .\ARM_GCC_541\Release\cymetadata.o
                                 0x1e7 (size before relaxing)
- .debug_str     0x000005ab      0x144 .\ARM_GCC_541\Release\Cm3Start.o
+ .debug_str     0x000005a0      0x144 .\ARM_GCC_541\Release\Cm3Start.o
                                 0x30d (size before relaxing)
- .debug_str     0x000006ef      0x46b .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1.o)
+ .debug_str     0x000006e4      0x46b .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1.o)
                                 0x681 (size before relaxing)
- .debug_str     0x00000b5a      0x35a .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_drv.o)
+ .debug_str     0x00000b4f      0x35a .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_drv.o)
                                 0x64b (size before relaxing)
- .debug_str     0x00000eb4       0x5e .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_episr.o)
+ .debug_str     0x00000ea9       0x5e .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_episr.o)
                                 0x2c0 (size before relaxing)
- .debug_str     0x00000f12      0x13a .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_hid.o)
+ .debug_str     0x00000f07      0x13a .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_hid.o)
                                 0x405 (size before relaxing)
- .debug_str     0x0000104c       0xd2 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_pm.o)
+ .debug_str     0x00001041       0xd2 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_pm.o)
                                 0x2f3 (size before relaxing)
- .debug_str     0x0000111e      0x208 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_std.o)
+ .debug_str     0x00001113      0x208 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_std.o)
                                 0x723 (size before relaxing)
- .debug_str     0x00001326       0x25 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_vnd.o)
+ .debug_str     0x0000131b       0x25 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_vnd.o)
                                 0x1f0 (size before relaxing)
- .debug_str     0x0000134b       0xa4 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_Dp.o)
+ .debug_str     0x00001340       0xa4 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_Dp.o)
                                 0x244 (size before relaxing)
- .debug_str     0x000013ef      0x7f0 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(CyLib.o)
+ .debug_str     0x000013e4      0x7f0 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(CyLib.o)
                                 0xa4a (size before relaxing)
- .debug_str     0x00001bdf      0x365 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(cyPm.o)
+ .debug_str     0x00001bd4      0x365 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(cyPm.o)
                                 0x72f (size before relaxing)
- .debug_str     0x00001f44       0x50 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_1.o)
+ .debug_str     0x00001f39       0x50 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_1.o)
                                 0x1e5 (size before relaxing)
- .debug_str     0x00001f94       0x50 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_2.o)
+ .debug_str     0x00001f89       0x50 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_2.o)
                                 0x1e5 (size before relaxing)
- .debug_str     0x00001fe4       0x50 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_3.o)
+ .debug_str     0x00001fd9       0x50 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_4.o)
                                 0x1e5 (size before relaxing)
- .debug_str     0x00002034       0x50 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_4.o)
+ .debug_str     0x00002029       0x50 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_5.o)
                                 0x1e5 (size before relaxing)
- .debug_str     0x00002084       0x50 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_5.o)
+ .debug_str     0x00002079       0x50 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_6.o)
                                 0x1e5 (size before relaxing)
- .debug_str     0x000020d4       0x50 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_6.o)
+ .debug_str     0x000020c9       0x50 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_7.o)
                                 0x1e5 (size before relaxing)
- .debug_str     0x00002124       0x50 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_7.o)
+ .debug_str     0x00002119       0x50 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_8.o)
                                 0x1e5 (size before relaxing)
- .debug_str     0x00002174       0x50 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_8.o)
+ .debug_str     0x00002169       0x50 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_9.o)
                                 0x1e5 (size before relaxing)
- .debug_str     0x000021c4       0x50 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_9.o)
-                                0x1e5 (size before relaxing)
- .debug_str     0x00002214       0x54 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_10.o)
+ .debug_str     0x000021b9       0x54 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_10.o)
                                 0x1ea (size before relaxing)
- .debug_str     0x00002268       0x54 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_11.o)
+ .debug_str     0x0000220d       0x54 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_11.o)
                                 0x1ea (size before relaxing)
- .debug_str     0x000022bc       0x54 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_12.o)
+ .debug_str     0x00002261       0x54 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_12.o)
                                 0x1ea (size before relaxing)
- .debug_str     0x00002310       0x54 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_13.o)
+ .debug_str     0x000022b5       0x54 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_13.o)
                                 0x1ea (size before relaxing)
- .debug_str     0x00002364       0x54 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_14.o)
+ .debug_str     0x00002309       0x54 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_14.o)
                                 0x1ea (size before relaxing)
- .debug_str     0x000023b8       0x54 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_15.o)
+ .debug_str     0x0000235d       0x54 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_15.o)
                                 0x1ea (size before relaxing)
- .debug_str     0x0000240c       0x54 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_16.o)
+ .debug_str     0x000023b1       0x54 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_16.o)
                                 0x1ea (size before relaxing)
- .debug_str     0x00002460       0x54 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_17.o)
+ .debug_str     0x00002405       0x54 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_17.o)
                                 0x1ea (size before relaxing)
- .debug_str     0x000024b4       0x54 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_18.o)
+ .debug_str     0x00002459       0x54 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_18.o)
                                 0x1ea (size before relaxing)
- .debug_str     0x00002508       0x54 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_19.o)
+ .debug_str     0x000024ad       0x54 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_19.o)
                                 0x1ea (size before relaxing)
- .debug_str     0x0000255c       0x54 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_20.o)
+ .debug_str     0x00002501       0x54 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_20.o)
                                 0x1ea (size before relaxing)
- .debug_str     0x000025b0       0x54 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_21.o)
+ .debug_str     0x00002555       0x54 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_21.o)
                                 0x1ea (size before relaxing)
- .debug_str     0x00002604       0x54 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_22.o)
+ .debug_str     0x000025a9       0x54 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_22.o)
                                 0x1ea (size before relaxing)
- .debug_str     0x00002658       0x54 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_23.o)
+ .debug_str     0x000025fd       0x54 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_23.o)
                                 0x1ea (size before relaxing)
- .debug_str     0x000026ac       0x54 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_24.o)
+ .debug_str     0x00002651       0x54 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_24.o)
                                 0x1ea (size before relaxing)
- .debug_str     0x00002700       0x54 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_27.o)
+ .debug_str     0x000026a5       0x54 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_27.o)
                                 0x1ea (size before relaxing)
- .debug_str     0x00002754       0x54 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_26.o)
+ .debug_str     0x000026f9       0x54 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_26.o)
                                 0x1ea (size before relaxing)
- .debug_str     0x000027a8       0x54 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_25.o)
+ .debug_str     0x0000274d       0x54 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_25.o)
                                 0x1ea (size before relaxing)
- .debug_str     0x000027fc       0x54 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_28.o)
+ .debug_str     0x000027a1       0x54 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_28.o)
                                 0x1ea (size before relaxing)
- .debug_str     0x00002850       0x54 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_29.o)
+ .debug_str     0x000027f5       0x54 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_29.o)
                                 0x1ea (size before relaxing)
- .debug_str     0x000028a4       0x54 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_30.o)
+ .debug_str     0x00002849       0x54 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_30.o)
                                 0x1ea (size before relaxing)
- .debug_str     0x000028f8       0x54 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_31.o)
+ .debug_str     0x0000289d       0x54 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_31.o)
                                 0x1ea (size before relaxing)
- .debug_str     0x0000294c       0x54 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_32.o)
+ .debug_str     0x000028f1       0x54 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_32.o)
                                 0x1ea (size before relaxing)
- .debug_str     0x000029a0       0x25 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_cls.o)
+ .debug_str     0x00002945       0x25 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_cls.o)
                                 0x2af (size before relaxing)
- .debug_str     0x000029c5      0x254 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_descr.o)
+ .debug_str     0x0000296a      0x254 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_descr.o)
                                 0x4bf (size before relaxing)
- .debug_str     0x00002c19      0x1d3 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(CyFlash.o)
+ .debug_str     0x00002bbe      0x1d3 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(CyFlash.o)
                                 0x3d4 (size before relaxing)
- .debug_str     0x00002dec       0xac .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(CySpc.o)
+ .debug_str     0x00002d91       0xac .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(CySpc.o)
                                 0x33b (size before relaxing)
 
-.debug_loc      0x00000000     0x3673
+.debug_loc      0x00000000     0x3619
  *(.debug_loc)
  .debug_loc     0x00000000      0x333 .\ARM_GCC_541\Release\cyfitter_cfg.o
  .debug_loc     0x00000333      0x1af .\ARM_GCC_541\Release\Cm3Start.o
@@ -1860,44 +1838,43 @@ END GROUP
  .debug_loc     0x00001da7      0x1d6 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(cyPm.o)
  .debug_loc     0x00001f7d       0x5a .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_1.o)
  .debug_loc     0x00001fd7       0x5a .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_2.o)
- .debug_loc     0x00002031       0x5a .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_3.o)
- .debug_loc     0x0000208b       0x5a .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_4.o)
- .debug_loc     0x000020e5       0x5a .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_5.o)
- .debug_loc     0x0000213f       0x5a .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_6.o)
- .debug_loc     0x00002199       0x5a .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_7.o)
- .debug_loc     0x000021f3       0x5a .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_8.o)
- .debug_loc     0x0000224d       0x5a .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_9.o)
- .debug_loc     0x000022a7       0x5a .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_10.o)
- .debug_loc     0x00002301       0x5a .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_11.o)
- .debug_loc     0x0000235b       0x5a .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_12.o)
- .debug_loc     0x000023b5       0x5a .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_13.o)
- .debug_loc     0x0000240f       0x5a .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_14.o)
- .debug_loc     0x00002469       0x5a .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_15.o)
- .debug_loc     0x000024c3       0x5a .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_16.o)
- .debug_loc     0x0000251d       0x5a .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_17.o)
- .debug_loc     0x00002577       0x5a .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_18.o)
- .debug_loc     0x000025d1       0x5a .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_19.o)
- .debug_loc     0x0000262b       0x5a .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_20.o)
- .debug_loc     0x00002685       0x5a .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_21.o)
- .debug_loc     0x000026df       0x5a .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_22.o)
- .debug_loc     0x00002739       0x5a .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_23.o)
- .debug_loc     0x00002793       0x5a .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_24.o)
- .debug_loc     0x000027ed       0x5a .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_27.o)
- .debug_loc     0x00002847       0x5a .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_26.o)
- .debug_loc     0x000028a1       0x5a .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_25.o)
- .debug_loc     0x000028fb       0x5a .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_28.o)
- .debug_loc     0x00002955       0x5a .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_29.o)
- .debug_loc     0x000029af       0x5a .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_30.o)
- .debug_loc     0x00002a09       0x5a .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_31.o)
- .debug_loc     0x00002a63       0x5a .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_32.o)
- .debug_loc     0x00002abd       0x32 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_cls.o)
- .debug_loc     0x00002aef      0x51a .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(CyFlash.o)
- .debug_loc     0x00003009      0x66a .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(CySpc.o)
+ .debug_loc     0x00002031       0x5a .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_4.o)
+ .debug_loc     0x0000208b       0x5a .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_5.o)
+ .debug_loc     0x000020e5       0x5a .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_6.o)
+ .debug_loc     0x0000213f       0x5a .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_7.o)
+ .debug_loc     0x00002199       0x5a .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_8.o)
+ .debug_loc     0x000021f3       0x5a .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_9.o)
+ .debug_loc     0x0000224d       0x5a .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_10.o)
+ .debug_loc     0x000022a7       0x5a .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_11.o)
+ .debug_loc     0x00002301       0x5a .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_12.o)
+ .debug_loc     0x0000235b       0x5a .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_13.o)
+ .debug_loc     0x000023b5       0x5a .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_14.o)
+ .debug_loc     0x0000240f       0x5a .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_15.o)
+ .debug_loc     0x00002469       0x5a .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_16.o)
+ .debug_loc     0x000024c3       0x5a .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_17.o)
+ .debug_loc     0x0000251d       0x5a .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_18.o)
+ .debug_loc     0x00002577       0x5a .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_19.o)
+ .debug_loc     0x000025d1       0x5a .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_20.o)
+ .debug_loc     0x0000262b       0x5a .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_21.o)
+ .debug_loc     0x00002685       0x5a .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_22.o)
+ .debug_loc     0x000026df       0x5a .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_23.o)
+ .debug_loc     0x00002739       0x5a .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_24.o)
+ .debug_loc     0x00002793       0x5a .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_27.o)
+ .debug_loc     0x000027ed       0x5a .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_26.o)
+ .debug_loc     0x00002847       0x5a .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_25.o)
+ .debug_loc     0x000028a1       0x5a .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_28.o)
+ .debug_loc     0x000028fb       0x5a .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_29.o)
+ .debug_loc     0x00002955       0x5a .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_30.o)
+ .debug_loc     0x000029af       0x5a .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_31.o)
+ .debug_loc     0x00002a09       0x5a .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_32.o)
+ .debug_loc     0x00002a63       0x32 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_cls.o)
+ .debug_loc     0x00002a95      0x51a .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(CyFlash.o)
+ .debug_loc     0x00002faf      0x66a .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(CySpc.o)
 
 .debug_macinfo
  *(.debug_macinfo)
 
-.debug_ranges   0x00000000      0xd80
+.debug_ranges   0x00000000      0xd58
  *(.debug_ranges)
  .debug_ranges  0x00000000       0x10 .\ARM_GCC_541\Release\main.o
  .debug_ranges  0x00000010      0x138 .\ARM_GCC_541\Release\cyfitter_cfg.o
@@ -1914,39 +1891,38 @@ END GROUP
  .debug_ranges  0x000006e0       0x90 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(cyPm.o)
  .debug_ranges  0x00000770       0x28 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_1.o)
  .debug_ranges  0x00000798       0x28 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_2.o)
- .debug_ranges  0x000007c0       0x28 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_3.o)
- .debug_ranges  0x000007e8       0x28 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_4.o)
- .debug_ranges  0x00000810       0x28 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_5.o)
- .debug_ranges  0x00000838       0x28 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_6.o)
- .debug_ranges  0x00000860       0x28 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_7.o)
- .debug_ranges  0x00000888       0x28 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_8.o)
- .debug_ranges  0x000008b0       0x28 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_9.o)
- .debug_ranges  0x000008d8       0x28 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_10.o)
- .debug_ranges  0x00000900       0x28 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_11.o)
- .debug_ranges  0x00000928       0x28 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_12.o)
- .debug_ranges  0x00000950       0x28 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_13.o)
- .debug_ranges  0x00000978       0x28 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_14.o)
- .debug_ranges  0x000009a0       0x28 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_15.o)
- .debug_ranges  0x000009c8       0x28 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_16.o)
- .debug_ranges  0x000009f0       0x28 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_17.o)
- .debug_ranges  0x00000a18       0x28 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_18.o)
- .debug_ranges  0x00000a40       0x28 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_19.o)
- .debug_ranges  0x00000a68       0x28 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_20.o)
- .debug_ranges  0x00000a90       0x28 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_21.o)
- .debug_ranges  0x00000ab8       0x28 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_22.o)
- .debug_ranges  0x00000ae0       0x28 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_23.o)
- .debug_ranges  0x00000b08       0x28 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_24.o)
- .debug_ranges  0x00000b30       0x28 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_27.o)
- .debug_ranges  0x00000b58       0x28 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_26.o)
- .debug_ranges  0x00000b80       0x28 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_25.o)
- .debug_ranges  0x00000ba8       0x28 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_28.o)
- .debug_ranges  0x00000bd0       0x28 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_29.o)
- .debug_ranges  0x00000bf8       0x28 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_30.o)
- .debug_ranges  0x00000c20       0x28 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_31.o)
- .debug_ranges  0x00000c48       0x28 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_32.o)
- .debug_ranges  0x00000c70       0x10 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_cls.o)
- .debug_ranges  0x00000c80       0x90 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(CyFlash.o)
- .debug_ranges  0x00000d10       0x70 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(CySpc.o)
+ .debug_ranges  0x000007c0       0x28 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_4.o)
+ .debug_ranges  0x000007e8       0x28 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_5.o)
+ .debug_ranges  0x00000810       0x28 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_6.o)
+ .debug_ranges  0x00000838       0x28 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_7.o)
+ .debug_ranges  0x00000860       0x28 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_8.o)
+ .debug_ranges  0x00000888       0x28 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_9.o)
+ .debug_ranges  0x000008b0       0x28 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_10.o)
+ .debug_ranges  0x000008d8       0x28 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_11.o)
+ .debug_ranges  0x00000900       0x28 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_12.o)
+ .debug_ranges  0x00000928       0x28 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_13.o)
+ .debug_ranges  0x00000950       0x28 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_14.o)
+ .debug_ranges  0x00000978       0x28 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_15.o)
+ .debug_ranges  0x000009a0       0x28 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_16.o)
+ .debug_ranges  0x000009c8       0x28 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_17.o)
+ .debug_ranges  0x000009f0       0x28 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_18.o)
+ .debug_ranges  0x00000a18       0x28 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_19.o)
+ .debug_ranges  0x00000a40       0x28 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_20.o)
+ .debug_ranges  0x00000a68       0x28 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_21.o)
+ .debug_ranges  0x00000a90       0x28 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_22.o)
+ .debug_ranges  0x00000ab8       0x28 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_23.o)
+ .debug_ranges  0x00000ae0       0x28 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_24.o)
+ .debug_ranges  0x00000b08       0x28 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_27.o)
+ .debug_ranges  0x00000b30       0x28 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_26.o)
+ .debug_ranges  0x00000b58       0x28 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_25.o)
+ .debug_ranges  0x00000b80       0x28 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_28.o)
+ .debug_ranges  0x00000ba8       0x28 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_29.o)
+ .debug_ranges  0x00000bd0       0x28 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_30.o)
+ .debug_ranges  0x00000bf8       0x28 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_31.o)
+ .debug_ranges  0x00000c20       0x28 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_32.o)
+ .debug_ranges  0x00000c48       0x10 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_cls.o)
+ .debug_ranges  0x00000c58       0x90 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(CyFlash.o)
+ .debug_ranges  0x00000ce8       0x70 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(CySpc.o)
 
 .comment        0x00000000       0x6e
  .comment       0x00000000       0x6e .\ARM_GCC_541\Release\main.o
@@ -1966,7 +1942,6 @@ END GROUP
  .comment       0x0000006e       0x6f .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(cyPm.o)
  .comment       0x0000006e       0x6f .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_1.o)
  .comment       0x0000006e       0x6f .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_2.o)
- .comment       0x0000006e       0x6f .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_3.o)
  .comment       0x0000006e       0x6f .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_4.o)
  .comment       0x0000006e       0x6f .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_5.o)
  .comment       0x0000006e       0x6f .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_6.o)
@@ -2058,89 +2033,87 @@ END GROUP
  .ARM.attributes
                 0x00000362       0x33 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_2.o)
  .ARM.attributes
-                0x00000395       0x33 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_3.o)
+                0x00000395       0x33 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_4.o)
  .ARM.attributes
-                0x000003c8       0x33 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_4.o)
+                0x000003c8       0x33 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_5.o)
  .ARM.attributes
-                0x000003fb       0x33 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_5.o)
+                0x000003fb       0x33 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_6.o)
  .ARM.attributes
-                0x0000042e       0x33 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_6.o)
+                0x0000042e       0x33 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_7.o)
  .ARM.attributes
-                0x00000461       0x33 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_7.o)
+                0x00000461       0x33 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_8.o)
  .ARM.attributes
-                0x00000494       0x33 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_8.o)
+                0x00000494       0x33 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_9.o)
  .ARM.attributes
-                0x000004c7       0x33 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_9.o)
+                0x000004c7       0x33 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_10.o)
  .ARM.attributes
-                0x000004fa       0x33 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_10.o)
+                0x000004fa       0x33 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_11.o)
  .ARM.attributes
-                0x0000052d       0x33 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_11.o)
+                0x0000052d       0x33 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_12.o)
  .ARM.attributes
-                0x00000560       0x33 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_12.o)
+                0x00000560       0x33 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_13.o)
  .ARM.attributes
-                0x00000593       0x33 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_13.o)
+                0x00000593       0x33 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_14.o)
  .ARM.attributes
-                0x000005c6       0x33 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_14.o)
+                0x000005c6       0x33 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_15.o)
  .ARM.attributes
-                0x000005f9       0x33 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_15.o)
+                0x000005f9       0x33 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_16.o)
  .ARM.attributes
-                0x0000062c       0x33 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_16.o)
+                0x0000062c       0x33 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_17.o)
  .ARM.attributes
-                0x0000065f       0x33 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_17.o)
+                0x0000065f       0x33 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_18.o)
  .ARM.attributes
-                0x00000692       0x33 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_18.o)
+                0x00000692       0x33 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_19.o)
  .ARM.attributes
-                0x000006c5       0x33 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_19.o)
+                0x000006c5       0x33 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_20.o)
  .ARM.attributes
-                0x000006f8       0x33 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_20.o)
+                0x000006f8       0x33 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_21.o)
  .ARM.attributes
-                0x0000072b       0x33 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_21.o)
+                0x0000072b       0x33 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_22.o)
  .ARM.attributes
-                0x0000075e       0x33 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_22.o)
+                0x0000075e       0x33 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_23.o)
  .ARM.attributes
-                0x00000791       0x33 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_23.o)
+                0x00000791       0x33 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_24.o)
  .ARM.attributes
-                0x000007c4       0x33 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_24.o)
+                0x000007c4       0x33 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_27.o)
  .ARM.attributes
-                0x000007f7       0x33 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_27.o)
+                0x000007f7       0x33 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_26.o)
  .ARM.attributes
-                0x0000082a       0x33 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_26.o)
+                0x0000082a       0x33 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_25.o)
  .ARM.attributes
-                0x0000085d       0x33 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_25.o)
+                0x0000085d       0x33 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_28.o)
  .ARM.attributes
-                0x00000890       0x33 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_28.o)
+                0x00000890       0x33 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_29.o)
  .ARM.attributes
-                0x000008c3       0x33 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_29.o)
+                0x000008c3       0x33 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_30.o)
  .ARM.attributes
-                0x000008f6       0x33 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_30.o)
+                0x000008f6       0x33 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_31.o)
  .ARM.attributes
-                0x00000929       0x33 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_31.o)
+                0x00000929       0x33 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_32.o)
  .ARM.attributes
-                0x0000095c       0x33 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(Pin_32.o)
+                0x0000095c       0x21 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(CyBootAsmGnu.o)
  .ARM.attributes
-                0x0000098f       0x21 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(CyBootAsmGnu.o)
+                0x0000097d       0x33 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_cls.o)
  .ARM.attributes
-                0x000009b0       0x33 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_cls.o)
+                0x000009b0       0x33 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_descr.o)
  .ARM.attributes
-                0x000009e3       0x33 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(USBFS_1_descr.o)
+                0x000009e3       0x33 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(CyFlash.o)
  .ARM.attributes
-                0x00000a16       0x33 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(CyFlash.o)
+                0x00000a16       0x33 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(CySpc.o)
  .ARM.attributes
-                0x00000a49       0x33 .\ARM_GCC_541\Release\CE195394_HID_Mouse01.a(CySpc.o)
+                0x00000a49       0x2d c:/program files (x86)/cypress/psoc creator/4.2/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-errno.o)
  .ARM.attributes
-                0x00000a7c       0x2d c:/program files (x86)/cypress/psoc creator/4.2/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-errno.o)
+                0x00000a76       0x2d c:/program files (x86)/cypress/psoc creator/4.2/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-exit.o)
  .ARM.attributes
-                0x00000aa9       0x2d c:/program files (x86)/cypress/psoc creator/4.2/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-exit.o)
+                0x00000aa3       0x2d c:/program files (x86)/cypress/psoc creator/4.2/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-impure.o)
  .ARM.attributes
-                0x00000ad6       0x2d c:/program files (x86)/cypress/psoc creator/4.2/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-impure.o)
+                0x00000ad0       0x2d c:/program files (x86)/cypress/psoc creator/4.2/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-init.o)
  .ARM.attributes
-                0x00000b03       0x2d c:/program files (x86)/cypress/psoc creator/4.2/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-init.o)
+                0x00000afd       0x2d c:/program files (x86)/cypress/psoc creator/4.2/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-memset.o)
  .ARM.attributes
-                0x00000b30       0x2d c:/program files (x86)/cypress/psoc creator/4.2/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/../../../../arm-none-eabi/lib/armv7-m\libg_nano.a(lib_a-memset.o)
+                0x00000b2a       0x2d c:/program files (x86)/cypress/psoc creator/4.2/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/crtend.o
  .ARM.attributes
-                0x00000b5d       0x2d c:/program files (x86)/cypress/psoc creator/4.2/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/crtend.o
- .ARM.attributes
-                0x00000b8a       0x1d c:/program files (x86)/cypress/psoc creator/4.2/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/crtn.o
+                0x00000b57       0x1d c:/program files (x86)/cypress/psoc creator/4.2/psoc creator/import/gnu/arm/5.4.1/bin/../lib/gcc/arm-none-eabi/5.4.1/armv7-m/crtn.o
 
 /DISCARD/
  *(.note.GNU-stack)

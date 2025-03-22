@@ -1,13 +1,13 @@
-Loading plugins phase: Elapsed time ==> 0s.109ms
+Loading plugins phase: Elapsed time ==> 0s.117ms
 <CYPRESSTAG name="CyDsfit arguments...">
 cydsfit arguments: -.fdsnotice -.fdswarpdepfile=warp_dependencies.txt -.fdselabdepfile=elab_dependencies.txt -.fdsbldfile=generated_files.txt -.fdsreffile=referenced_files.txt -p C:\Users\Warhawks\2025-season\james\James\CE195394_HID_Mouse01.cydsn\CE195394_HID_Mouse01.cyprj -d CY8C5888LTQ-LP097 -s C:\Users\Warhawks\2025-season\james\James\CE195394_HID_Mouse01.cydsn\Generated_Source\PSoC5 -- -yv2 -q10 -ygs -o2 -v3 -.fftcfgtype=LE
 </CYPRESSTAG>
 <CYPRESSTAG name="Design elaboration results...">
 </CYPRESSTAG>
-Elaboration phase: Elapsed time ==> 1s.140ms
+Elaboration phase: Elapsed time ==> 1s.282ms
 <CYPRESSTAG name="HDL generation results...">
 </CYPRESSTAG>
-HDL generation phase: Elapsed time ==> 0s.039ms
+HDL generation phase: Elapsed time ==> 0s.049ms
 <CYPRESSTAG name="Synthesis results...">
 
      | | | | | | |
@@ -41,7 +41,7 @@ Options  :    -yv2 -q10 -ygs -o2 -v3 -.fftcfgtype=LE -ya -.fftprj=C:\Users\Warha
 ======================================================================
 
 vlogfe V6.3 IR 41:  Verilog parser
-Wed Mar 19 17:01:18 2025
+Sat Mar 22 09:47:43 2025
 
 
 ======================================================================
@@ -51,7 +51,7 @@ Options  :    -yv2 -q10 CE195394_HID_Mouse01.v
 ======================================================================
 
 vpp V6.3 IR 41:  Verilog Pre-Processor
-Wed Mar 19 17:01:18 2025
+Sat Mar 22 09:47:43 2025
 
 Flattening file 'C:\Program Files (x86)\Cypress\PSoC Creator\4.2\PSoC Creator\psoc\content\CyPrimitives\cyprimitives.cylib\cy_virtualmux_v1_0\cy_virtualmux_v1_0.v'
 Flattening file 'C:\Program Files (x86)\Cypress\PSoC Creator\4.2\PSoC Creator\psoc\content\CyPrimitives\cyprimitives.cylib\ZeroTerminal\ZeroTerminal.v'
@@ -82,7 +82,7 @@ Options  :    -yv2 -q10 -ygs -o2 -v3 -.fftcfgtype=LE -ya -.fftprj=C:\Users\Warha
 ======================================================================
 
 tovif V6.3 IR 41:  High-level synthesis
-Wed Mar 19 17:01:18 2025
+Sat Mar 22 09:47:43 2025
 
 Linking 'C:\Program Files (x86)\Cypress\PSoC Creator\4.2\PSoC Creator\warp\lib\common\std.vhd'.
 Linking 'C:\Program Files (x86)\Cypress\PSoC Creator\4.2\PSoC Creator\warp\lib\common\cypress.vhd'.
@@ -108,7 +108,7 @@ Options  :    -yv2 -q10 -ygs -o2 -v3 -.fftcfgtype=LE -ya -.fftprj=C:\Users\Warha
 ======================================================================
 
 topld V6.3 IR 41:  Synthesis and optimization
-Wed Mar 19 17:01:19 2025
+Sat Mar 22 09:47:43 2025
 
 Linking 'C:\Program Files (x86)\Cypress\PSoC Creator\4.2\PSoC Creator\warp\lib\common\std.vhd'.
 Linking 'C:\Program Files (x86)\Cypress\PSoC Creator\4.2\PSoC Creator\warp\lib\common\cypress.vhd'.
@@ -157,7 +157,6 @@ Aliasing one to \USBFS_1:tmpOE__Dm_net_0\
 Aliasing \USBFS_1:tmpOE__Dp_net_0\ to \USBFS_1:tmpOE__Dm_net_0\
 Aliasing tmpOE__Pin_1_net_0 to \USBFS_1:tmpOE__Dm_net_0\
 Aliasing tmpOE__Pin_2_net_0 to \USBFS_1:tmpOE__Dm_net_0\
-Aliasing tmpOE__Pin_3_net_0 to \USBFS_1:tmpOE__Dm_net_0\
 Aliasing tmpOE__Pin_27_net_0 to \USBFS_1:tmpOE__Dm_net_0\
 Aliasing tmpOE__Pin_26_net_0 to \USBFS_1:tmpOE__Dm_net_0\
 Aliasing tmpOE__Pin_23_net_0 to \USBFS_1:tmpOE__Dm_net_0\
@@ -191,39 +190,38 @@ Removing Rhs of wire one[9] = \USBFS_1:tmpOE__Dm_net_0\[3]
 Removing Lhs of wire \USBFS_1:tmpOE__Dp_net_0\[12] = one[9]
 Removing Lhs of wire tmpOE__Pin_1_net_0[63] = one[9]
 Removing Lhs of wire tmpOE__Pin_2_net_0[69] = one[9]
-Removing Lhs of wire tmpOE__Pin_3_net_0[75] = one[9]
-Removing Lhs of wire tmpOE__Pin_27_net_0[81] = one[9]
-Removing Lhs of wire tmpOE__Pin_26_net_0[87] = one[9]
-Removing Lhs of wire tmpOE__Pin_23_net_0[93] = one[9]
-Removing Lhs of wire tmpOE__Pin_4_net_0[99] = one[9]
-Removing Lhs of wire tmpOE__Pin_5_net_0[105] = one[9]
-Removing Lhs of wire tmpOE__Pin_6_net_0[111] = one[9]
-Removing Lhs of wire tmpOE__Pin_7_net_0[117] = one[9]
-Removing Lhs of wire tmpOE__Pin_8_net_0[123] = one[9]
-Removing Lhs of wire tmpOE__Pin_9_net_0[129] = one[9]
-Removing Lhs of wire tmpOE__Pin_10_net_0[135] = one[9]
-Removing Lhs of wire tmpOE__Pin_11_net_0[141] = one[9]
-Removing Lhs of wire tmpOE__Pin_12_net_0[147] = one[9]
-Removing Lhs of wire tmpOE__Pin_13_net_0[153] = one[9]
-Removing Lhs of wire tmpOE__Pin_14_net_0[159] = one[9]
-Removing Lhs of wire tmpOE__Pin_15_net_0[165] = one[9]
-Removing Lhs of wire tmpOE__Pin_16_net_0[171] = one[9]
-Removing Lhs of wire tmpOE__Pin_17_net_0[177] = one[9]
-Removing Lhs of wire tmpOE__Pin_18_net_0[183] = one[9]
-Removing Lhs of wire tmpOE__Pin_19_net_0[189] = one[9]
-Removing Lhs of wire tmpOE__Pin_20_net_0[195] = one[9]
-Removing Lhs of wire tmpOE__Pin_21_net_0[201] = one[9]
-Removing Lhs of wire tmpOE__Pin_22_net_0[207] = one[9]
-Removing Lhs of wire tmpOE__Pin_25_net_0[213] = one[9]
-Removing Lhs of wire tmpOE__Pin_24_net_0[219] = one[9]
-Removing Lhs of wire tmpOE__Pin_28_net_0[225] = one[9]
-Removing Lhs of wire tmpOE__Pin_29_net_0[231] = one[9]
-Removing Lhs of wire tmpOE__Pin_30_net_0[237] = one[9]
-Removing Lhs of wire tmpOE__Pin_31_net_0[243] = one[9]
-Removing Lhs of wire tmpOE__Pin_32_net_0[249] = one[9]
+Removing Lhs of wire tmpOE__Pin_27_net_0[75] = one[9]
+Removing Lhs of wire tmpOE__Pin_26_net_0[81] = one[9]
+Removing Lhs of wire tmpOE__Pin_23_net_0[87] = one[9]
+Removing Lhs of wire tmpOE__Pin_4_net_0[93] = one[9]
+Removing Lhs of wire tmpOE__Pin_5_net_0[99] = one[9]
+Removing Lhs of wire tmpOE__Pin_6_net_0[105] = one[9]
+Removing Lhs of wire tmpOE__Pin_7_net_0[111] = one[9]
+Removing Lhs of wire tmpOE__Pin_8_net_0[117] = one[9]
+Removing Lhs of wire tmpOE__Pin_9_net_0[123] = one[9]
+Removing Lhs of wire tmpOE__Pin_10_net_0[129] = one[9]
+Removing Lhs of wire tmpOE__Pin_11_net_0[135] = one[9]
+Removing Lhs of wire tmpOE__Pin_12_net_0[141] = one[9]
+Removing Lhs of wire tmpOE__Pin_13_net_0[147] = one[9]
+Removing Lhs of wire tmpOE__Pin_14_net_0[153] = one[9]
+Removing Lhs of wire tmpOE__Pin_15_net_0[159] = one[9]
+Removing Lhs of wire tmpOE__Pin_16_net_0[165] = one[9]
+Removing Lhs of wire tmpOE__Pin_17_net_0[171] = one[9]
+Removing Lhs of wire tmpOE__Pin_18_net_0[177] = one[9]
+Removing Lhs of wire tmpOE__Pin_19_net_0[183] = one[9]
+Removing Lhs of wire tmpOE__Pin_20_net_0[189] = one[9]
+Removing Lhs of wire tmpOE__Pin_21_net_0[195] = one[9]
+Removing Lhs of wire tmpOE__Pin_22_net_0[201] = one[9]
+Removing Lhs of wire tmpOE__Pin_25_net_0[207] = one[9]
+Removing Lhs of wire tmpOE__Pin_24_net_0[213] = one[9]
+Removing Lhs of wire tmpOE__Pin_28_net_0[219] = one[9]
+Removing Lhs of wire tmpOE__Pin_29_net_0[225] = one[9]
+Removing Lhs of wire tmpOE__Pin_30_net_0[231] = one[9]
+Removing Lhs of wire tmpOE__Pin_31_net_0[237] = one[9]
+Removing Lhs of wire tmpOE__Pin_32_net_0[243] = one[9]
 
 ------------------------------------------------------
-Aliased 0 equations, 34 wires.
+Aliased 0 equations, 33 wires.
 ------------------------------------------------------
 
 ----------------------------------------------------------
@@ -247,14 +245,14 @@ CYPRESS_DIR    : C:\Program Files (x86)\Cypress\PSoC Creator\4.2\PSoC Creator\wa
 Warp Program   : C:\Program Files (x86)\Cypress\PSoC Creator\4.2\PSoC Creator\warp\bin\warp.exe
 Warp Arguments : -yv2 -q10 -ygs -o2 -v3 -.fftcfgtype=LE -ya -.fftprj=C:\Users\Warhawks\2025-season\james\James\CE195394_HID_Mouse01.cydsn\CE195394_HID_Mouse01.cyprj -dcpsoc3 CE195394_HID_Mouse01.v -verilog
 </CYPRESSTAG>
-Warp synthesis phase: Elapsed time ==> 0s.439ms
+Warp synthesis phase: Elapsed time ==> 0s.453ms
 <CYPRESSTAG name="Fitter results...">
 <CYPRESSTAG name="Fitter startup details...">
-cyp3fit: V4.2.0.641, Family: PSoC3, Started at: Wednesday, 19 March 2025 17:01:19
+cyp3fit: V4.2.0.641, Family: PSoC3, Started at: Saturday, 22 March 2025 09:47:44
 Options: -yv2 -q10 -ygs -o2 -v3 -.fftcfgtype=LE -ya -.fftprj=C:\Users\Warhawks\2025-season\james\James\CE195394_HID_Mouse01.cydsn\CE195394_HID_Mouse01.cyprj -d CY8C5888LTQ-LP097 CE195394_HID_Mouse01.v -verilog
 </CYPRESSTAG>
 <CYPRESSTAG name="Design parsing">
-Design parsing phase: Elapsed time ==> 0s.011ms
+Design parsing phase: Elapsed time ==> 0s.009ms
 </CYPRESSTAG>
 <CYPRESSTAG name="Tech Mapping">
 <CYPRESSTAG name="Initial Mapping" icon="FILE_RPT_TECHM">
@@ -262,7 +260,7 @@ Design parsing phase: Elapsed time ==> 0s.011ms
 </CYPRESSTAG>
 <CYPRESSTAG name="UDB Clock/Enable Remapping Results">
 </CYPRESSTAG>
-ADD: pft.M0040: information: The following 10 pin(s) will be assigned a location by the fitter: Pin_3(0), Pin_6(0), Pin_8(0), Pin_9(0), Pin_10(0), Pin_12(0), Pin_24(0), Pin_25(0), Pin_28(0), Pin_32(0)
+ADD: pft.M0040: information: The following 9 pin(s) will be assigned a location by the fitter: Pin_6(0), Pin_8(0), Pin_9(0), Pin_10(0), Pin_12(0), Pin_24(0), Pin_25(0), Pin_28(0), Pin_32(0)
 
 <CYPRESSTAG name="Duplicate Macrocell detection">
 </CYPRESSTAG>
@@ -437,42 +435,6 @@ Design Equations
         Properties:
         {
         }
-
-    Pin : Name = Pin_3(0)
-        Attributes:
-            In Group/Port: True
-            In Sync Option: NOSYNC
-            Out Sync Option: AUTO
-            Interrupt generated: False
-            Interrupt mode: NONE
-            Drive mode: RES_PULL_UP
-            VTrip: CMOS
-            Slew: FAST
-            Input Sync needed: False
-            Output Sync needed: False
-            SC shield enabled: False
-            POR State: ANY
-            LCD Mode: COMMON
-            Register Mode: RegComb
-            CaSense Mode: NEITHER
-            Treat as pin: True
-            Is OE Registered: False
-            Uses Analog: False
-            Can contain Digital: True
-            Is SIO: False
-            SIO Output Buf: NONREGULATED
-            SIO Input Buf: SINGLE_ENDED
-            SIO HiFreq: LOW
-            SIO Hyst: DISABLED
-            SIO Vtrip: MULTIPLIER_0_5
-            SIO Multiplier Index: 0
-            SIO RefSel: VCC_IO
-            Required Capabilities: DIGITAL
-            Initial Value: 0
-            IO Voltage: 0
-        PORT MAP (
-            pa_out => Pin_3(0)__PA ,
-            pad => Pin_3(0)_PAD );
 
     Pin : Name = Pin_27(0)
         Attributes:
@@ -1677,7 +1639,7 @@ Analog Clocks                 :    0 :    4 :    4 :  0.00 %
 CapSense Buffers              :    0 :    2 :    2 :  0.00 %
 Digital Filter Block          :    0 :    1 :    1 :  0.00 %
 Interrupts                    :    7 :   25 :   32 : 21.88 %
-IO                            :   34 :   14 :   48 : 70.83 %
+IO                            :   33 :   15 :   48 : 68.75 %
 Segment LCD                   :    0 :    1 :    1 :  0.00 %
 CAN 2.0b                      :    0 :    1 :    1 :  0.00 %
 I2C                           :    0 :    1 :    1 :  0.00 %
@@ -1700,8 +1662,8 @@ Analog (SC/CT) Blocks         :    0 :    4 :    4 :  0.00 %
 DAC                           :      :      :      :        
   VIDAC                       :    0 :    4 :    4 :  0.00 %
 </CYPRESSTAG>
-Technology Mapping: Elapsed time ==> 0s.042ms
-Tech Mapping phase: Elapsed time ==> 0s.091ms
+Technology Mapping: Elapsed time ==> 0s.046ms
+Tech Mapping phase: Elapsed time ==> 0s.109ms
 </CYPRESSTAG>
 <CYPRESSTAG name="Analog Placement">
 Initial Analog Placement Results:
@@ -1730,10 +1692,10 @@ IO_5@[IOP=(2)][IoId=(5)] : Pin_7(0) (fixed)
 IO_7@[IOP=(15)][IoId=(7)] : \USBFS_1:Dm(0)\ (fixed)
 IO_6@[IOP=(15)][IoId=(6)] : \USBFS_1:Dp(0)\ (fixed)
 USB[0]@[FFB(USB,0)] : \USBFS_1:USB\
-Analog Placement phase: Elapsed time ==> 0s.029ms
+Analog Placement phase: Elapsed time ==> 0s.013ms
 </CYPRESSTAG>
 <CYPRESSTAG name="Analog Routing">
-Analog Routing phase: Elapsed time ==> 0s.001ms
+Analog Routing phase: Elapsed time ==> 0s.000ms
 </CYPRESSTAG>
 <CYPRESSTAG name="Analog Code Generation">
 ============ Analog Final Answer Routes ============
@@ -1748,12 +1710,12 @@ Dump of CyP35AnalogRoutingResultsDB
 IsVddaHalfUsedForComp = False
 IsVddaHalfUsedForSar0 = False
 IsVddaHalfUsedForSar1 = False
-Analog Code Generation phase: Elapsed time ==> 0s.181ms
+Analog Code Generation phase: Elapsed time ==> 0s.197ms
 </CYPRESSTAG>
 <CYPRESSTAG name="Digital Placement">
 <CYPRESSTAG name="Detailed placement messages">
 I2659: No Constrained paths were found. The placer will run in non-timing driven mode.
-I2076: Total run-time: 0.3 sec.
+I2076: Total run-time: 0.4 sec.
 
 </CYPRESSTAG>
 <CYPRESSTAG name="PLD Packing">
@@ -1767,7 +1729,7 @@ PLD Packing: Elapsed time ==> 0s.000ms
 Initial Partitioning Summary not displayed at this verbose level.</CYPRESSTAG>
 <CYPRESSTAG name="Final Partitioning Summary">
 Final Partitioning Summary not displayed at this verbose level.</CYPRESSTAG>
-Partitioning: Elapsed time ==> 0s.022ms
+Partitioning: Elapsed time ==> 0s.023ms
 </CYPRESSTAG>
 <CYPRESSTAG name="Final Placement Summary">
 
@@ -2878,7 +2840,7 @@ Pin : Name = Pin_28(0)
     }
 
 [IoId=1]: 
-Pin : Name = Pin_3(0)
+Pin : Name = Pin_12(0)
     Attributes:
         In Group/Port: True
         In Sync Option: NOSYNC
@@ -2908,11 +2870,11 @@ Pin : Name = Pin_3(0)
         SIO Multiplier Index: 0
         SIO RefSel: VCC_IO
         Required Capabilities: DIGITAL
-        Initial Value: 0
+        Initial Value: 1
         IO Voltage: 0
     PORT MAP (
-        pa_out => Pin_3(0)__PA ,
-        pad => Pin_3(0)_PAD );
+        pa_out => Pin_12(0)__PA ,
+        pad => Pin_12(0)_PAD );
     Properties:
     {
     }
@@ -3113,46 +3075,6 @@ Pin : Name = Pin_14(0)
     PORT MAP (
         pa_out => Pin_14(0)__PA ,
         pad => Pin_14(0)_PAD );
-    Properties:
-    {
-    }
-
-[IoId=7]: 
-Pin : Name = Pin_12(0)
-    Attributes:
-        In Group/Port: True
-        In Sync Option: NOSYNC
-        Out Sync Option: AUTO
-        Interrupt generated: False
-        Interrupt mode: NONE
-        Drive mode: RES_PULL_UP
-        VTrip: CMOS
-        Slew: FAST
-        Input Sync needed: False
-        Output Sync needed: False
-        SC shield enabled: False
-        POR State: ANY
-        LCD Mode: COMMON
-        Register Mode: RegComb
-        CaSense Mode: NEITHER
-        Treat as pin: True
-        Is OE Registered: False
-        Uses Analog: False
-        Can contain Digital: True
-        Is SIO: False
-        SIO Output Buf: NONREGULATED
-        SIO Input Buf: SINGLE_ENDED
-        SIO HiFreq: LOW
-        SIO Hyst: DISABLED
-        SIO Vtrip: MULTIPLIER_0_5
-        SIO Multiplier Index: 0
-        SIO RefSel: VCC_IO
-        Required Capabilities: DIGITAL
-        Initial Value: 1
-        IO Voltage: 0
-    PORT MAP (
-        pa_out => Pin_12(0)__PA ,
-        pad => Pin_12(0)_PAD );
     Properties:
     {
     }
@@ -3420,13 +3342,12 @@ Port | Pin | Fixed |      Type |       Drive Mode |            Name | Connection
      |   7 |     * |      NONE |      RES_PULL_UP |       Pin_17(0) | 
 -----+-----+-------+-----------+------------------+-----------------+---------------------------
    3 |   0 |       |      NONE |      RES_PULL_UP |       Pin_28(0) | 
-     |   1 |       |      NONE |      RES_PULL_UP |        Pin_3(0) | 
+     |   1 |       |      NONE |      RES_PULL_UP |       Pin_12(0) | 
      |   2 |     * |      NONE |      RES_PULL_UP |        Pin_1(0) | 
      |   3 |     * |      NONE |      RES_PULL_UP |       Pin_23(0) | 
      |   4 |     * |      NONE |      RES_PULL_UP |       Pin_29(0) | 
      |   5 |     * |      NONE |      RES_PULL_UP |       Pin_18(0) | 
      |   6 |     * |      NONE |      RES_PULL_UP |       Pin_14(0) | 
-     |   7 |       |      NONE |      RES_PULL_UP |       Pin_12(0) | 
 -----+-----+-------+-----------+------------------+-----------------+---------------------------
   15 |   6 |     * |   FALLING |      HI_Z_ANALOG | \USBFS_1:Dp(0)\ | Analog(\USBFS_1:Net_1000\)
      |   7 |     * |      NONE |      HI_Z_ANALOG | \USBFS_1:Dm(0)\ | Analog(\USBFS_1:Net_597\)
@@ -3435,32 +3356,32 @@ Port | Pin | Fixed |      Type |       Drive Mode |            Name | Connection
 </CYPRESSTAG>
 </CYPRESSTAG>
 Digital component placer commit/Report: Elapsed time ==> 0s.026ms
-Digital Placement phase: Elapsed time ==> 0s.687ms
+Digital Placement phase: Elapsed time ==> 0s.609ms
 </CYPRESSTAG>
 <CYPRESSTAG name="Digital Routing">
 "C:\Program Files (x86)\Cypress\PSoC Creator\4.2\PSoC Creator\bin/sjrouter.exe" --xml-path "C:\Users\Warhawks\Documents\PSoC Creator\4.2\Devices\psoc5/psoc5lp/route_arch-rrg.cydata" --vh2-path "CE195394_HID_Mouse01_r.vh2" --pcf-path "CE195394_HID_Mouse01.pco" --des-name "CE195394_HID_Mouse01" --dsf-path "CE195394_HID_Mouse01.dsf" --sdc-path "CE195394_HID_Mouse01.sdc" --lib-path "CE195394_HID_Mouse01_r.lib"
 Routing successful.
-Digital Routing phase: Elapsed time ==> 0s.794ms
+Digital Routing phase: Elapsed time ==> 0s.841ms
 </CYPRESSTAG>
 <CYPRESSTAG name="Bitstream Generation">
-Bitstream Generation phase: Elapsed time ==> 0s.143ms
+Bitstream Generation phase: Elapsed time ==> 0s.140ms
 </CYPRESSTAG>
 <CYPRESSTAG name="Bitstream Verification">
-Bitstream Verification phase: Elapsed time ==> 0s.023ms
+Bitstream Verification phase: Elapsed time ==> 0s.026ms
 </CYPRESSTAG>
 <CYPRESSTAG name="Static timing analysis">
 Timing report is in CE195394_HID_Mouse01_timing.html.
-Static timing analysis phase: Elapsed time ==> 0s.151ms
+Static timing analysis phase: Elapsed time ==> 0s.184ms
 </CYPRESSTAG>
 <CYPRESSTAG name="Data reporting">
 Data reporting phase: Elapsed time ==> 0s.000ms
 </CYPRESSTAG>
 <CYPRESSTAG name="Database update...">
-Design database save phase: Elapsed time ==> 0s.174ms
+Design database save phase: Elapsed time ==> 0s.179ms
 </CYPRESSTAG>
-cydsfit: Elapsed time ==> 2s.373ms
+cydsfit: Elapsed time ==> 2s.399ms
 </CYPRESSTAG>
-Fitter phase: Elapsed time ==> 2s.374ms
-API generation phase: Elapsed time ==> 1s.753ms
-Dependency generation phase: Elapsed time ==> 0s.012ms
-Cleanup phase: Elapsed time ==> 0s.001ms
+Fitter phase: Elapsed time ==> 2s.401ms
+API generation phase: Elapsed time ==> 1s.872ms
+Dependency generation phase: Elapsed time ==> 0s.008ms
+Cleanup phase: Elapsed time ==> 0s.000ms

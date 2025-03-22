@@ -87,40 +87,6 @@
 #define Pin_2__SHIFT 4u
 #define Pin_2__SLW CYREG_PRT0_SLW
 
-/* Pin_3 */
-#define Pin_3__0__INTTYPE CYREG_PICU3_INTTYPE1
-#define Pin_3__0__MASK 0x02u
-#define Pin_3__0__PC CYREG_PRT3_PC1
-#define Pin_3__0__PORT 3u
-#define Pin_3__0__SHIFT 1u
-#define Pin_3__AG CYREG_PRT3_AG
-#define Pin_3__AMUX CYREG_PRT3_AMUX
-#define Pin_3__BIE CYREG_PRT3_BIE
-#define Pin_3__BIT_MASK CYREG_PRT3_BIT_MASK
-#define Pin_3__BYP CYREG_PRT3_BYP
-#define Pin_3__CTL CYREG_PRT3_CTL
-#define Pin_3__DM0 CYREG_PRT3_DM0
-#define Pin_3__DM1 CYREG_PRT3_DM1
-#define Pin_3__DM2 CYREG_PRT3_DM2
-#define Pin_3__DR CYREG_PRT3_DR
-#define Pin_3__INP_DIS CYREG_PRT3_INP_DIS
-#define Pin_3__INTTYPE_BASE CYDEV_PICU_INTTYPE_PICU3_BASE
-#define Pin_3__LCD_COM_SEG CYREG_PRT3_LCD_COM_SEG
-#define Pin_3__LCD_EN CYREG_PRT3_LCD_EN
-#define Pin_3__MASK 0x02u
-#define Pin_3__PORT 3u
-#define Pin_3__PRT CYREG_PRT3_PRT
-#define Pin_3__PRTDSI__CAPS_SEL CYREG_PRT3_CAPS_SEL
-#define Pin_3__PRTDSI__DBL_SYNC_IN CYREG_PRT3_DBL_SYNC_IN
-#define Pin_3__PRTDSI__OE_SEL0 CYREG_PRT3_OE_SEL0
-#define Pin_3__PRTDSI__OE_SEL1 CYREG_PRT3_OE_SEL1
-#define Pin_3__PRTDSI__OUT_SEL0 CYREG_PRT3_OUT_SEL0
-#define Pin_3__PRTDSI__OUT_SEL1 CYREG_PRT3_OUT_SEL1
-#define Pin_3__PRTDSI__SYNC_OUT CYREG_PRT3_SYNC_OUT
-#define Pin_3__PS CYREG_PRT3_PS
-#define Pin_3__SHIFT 1u
-#define Pin_3__SLW CYREG_PRT3_SLW
-
 /* Pin_4 */
 #define Pin_4__0__INTTYPE CYREG_PICU1_INTTYPE7
 #define Pin_4__0__MASK 0x80u
@@ -394,11 +360,11 @@
 #define Pin_11__SLW CYREG_PRT2_SLW
 
 /* Pin_12 */
-#define Pin_12__0__INTTYPE CYREG_PICU3_INTTYPE7
-#define Pin_12__0__MASK 0x80u
-#define Pin_12__0__PC CYREG_PRT3_PC7
+#define Pin_12__0__INTTYPE CYREG_PICU3_INTTYPE1
+#define Pin_12__0__MASK 0x02u
+#define Pin_12__0__PC CYREG_PRT3_PC1
 #define Pin_12__0__PORT 3u
-#define Pin_12__0__SHIFT 7u
+#define Pin_12__0__SHIFT 1u
 #define Pin_12__AG CYREG_PRT3_AG
 #define Pin_12__AMUX CYREG_PRT3_AMUX
 #define Pin_12__BIE CYREG_PRT3_BIE
@@ -413,7 +379,7 @@
 #define Pin_12__INTTYPE_BASE CYDEV_PICU_INTTYPE_PICU3_BASE
 #define Pin_12__LCD_COM_SEG CYREG_PRT3_LCD_COM_SEG
 #define Pin_12__LCD_EN CYREG_PRT3_LCD_EN
-#define Pin_12__MASK 0x80u
+#define Pin_12__MASK 0x02u
 #define Pin_12__PORT 3u
 #define Pin_12__PRT CYREG_PRT3_PRT
 #define Pin_12__PRTDSI__CAPS_SEL CYREG_PRT3_CAPS_SEL
@@ -424,7 +390,7 @@
 #define Pin_12__PRTDSI__OUT_SEL1 CYREG_PRT3_OUT_SEL1
 #define Pin_12__PRTDSI__SYNC_OUT CYREG_PRT3_SYNC_OUT
 #define Pin_12__PS CYREG_PRT3_PS
-#define Pin_12__SHIFT 7u
+#define Pin_12__SHIFT 1u
 #define Pin_12__SLW CYREG_PRT3_SLW
 
 /* Pin_13 */

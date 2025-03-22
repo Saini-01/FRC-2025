@@ -1445,19 +1445,6 @@
 <file name=".\Generated_Source\PSoC5\Pin_29.c" />
 <file name=".\Generated_Source\PSoC5\Pin_29.h" />
 <file name=".\Generated_Source\PSoC5\Pin_29_aliases.h" />
-<file name=".\ARM_GCC_541\Release\Pin_3.o">
-<dep name=".\Generated_Source\PSoC5\Pin_3.c" />
-<dep name=".\Generated_Source\PSoC5\Pin_3.h" />
-<dep name=".\Generated_Source\PSoC5\Pin_3_aliases.h" />
-<dep name=".\Generated_Source\PSoC5\cydevice.h" />
-<dep name=".\Generated_Source\PSoC5\cydevice_trm.h" />
-<dep name=".\Generated_Source\PSoC5\cyfitter.h" />
-<dep name=".\Generated_Source\PSoC5\cypins.h" />
-<dep name=".\Generated_Source\PSoC5\cytypes.h" />
-</file>
-<file name=".\Generated_Source\PSoC5\Pin_3.c" />
-<file name=".\Generated_Source\PSoC5\Pin_3.h" />
-<file name=".\Generated_Source\PSoC5\Pin_3_aliases.h" />
 <file name=".\ARM_GCC_541\Release\Pin_30.o">
 <dep name=".\Generated_Source\PSoC5\Pin_30.c" />
 <dep name=".\Generated_Source\PSoC5\Pin_30.h" />
@@ -1940,6 +1927,10 @@
 <dep name=".\cyapicallbacks.h" />
 </file>
 <file name=".\Generated_Source\PSoC5\cyfitter_cfg.c" />
+<file name=".\ARM_GCC_541\Release\cymetadata.o">
+<dep name=".\Generated_Source\PSoC5\cymetadata.c" />
+</file>
+<file name=".\Generated_Source\PSoC5\cymetadata.c" />
 <file name=".\ARM_GCC_541\Release\cyutils.o">
 <dep name=".\Generated_Source\PSoC5\cydevice.h" />
 <dep name=".\Generated_Source\PSoC5\cydevice_trm.h" />
@@ -2004,14 +1995,12 @@
 <dep name=".\Generated_Source\PSoC5\Pin_29.h" />
 <dep name=".\Generated_Source\PSoC5\Pin_29_aliases.h" />
 <dep name=".\Generated_Source\PSoC5\Pin_2_aliases.h" />
-<dep name=".\Generated_Source\PSoC5\Pin_3.h" />
 <dep name=".\Generated_Source\PSoC5\Pin_30.h" />
 <dep name=".\Generated_Source\PSoC5\Pin_30_aliases.h" />
 <dep name=".\Generated_Source\PSoC5\Pin_31.h" />
 <dep name=".\Generated_Source\PSoC5\Pin_31_aliases.h" />
 <dep name=".\Generated_Source\PSoC5\Pin_32.h" />
 <dep name=".\Generated_Source\PSoC5\Pin_32_aliases.h" />
-<dep name=".\Generated_Source\PSoC5\Pin_3_aliases.h" />
 <dep name=".\Generated_Source\PSoC5\Pin_4.h" />
 <dep name=".\Generated_Source\PSoC5\Pin_4_aliases.h" />
 <dep name=".\Generated_Source\PSoC5\Pin_5.h" />
@@ -2065,10 +2054,19 @@
 <file name=".\Generated_Source\PSoC5\cydevicegnu.inc" />
 <file name=".\Generated_Source\PSoC5\cydevicegnu_trm.inc" />
 <file name=".\Generated_Source\PSoC5\cyfittergnu.inc" />
-<file name=".\ARM_GCC_541\Release\cymetadata.o">
-<dep name=".\Generated_Source\PSoC5\cymetadata.c" />
+<file name=".\ARM_GCC_541\Release\Pin_3.o">
+<dep name=".\Generated_Source\PSoC5\Pin_3.c" />
+<dep name=".\Generated_Source\PSoC5\Pin_3.h" />
+<dep name=".\Generated_Source\PSoC5\Pin_3_aliases.h" />
+<dep name=".\Generated_Source\PSoC5\cydevice.h" />
+<dep name=".\Generated_Source\PSoC5\cydevice_trm.h" />
+<dep name=".\Generated_Source\PSoC5\cyfitter.h" />
+<dep name=".\Generated_Source\PSoC5\cypins.h" />
+<dep name=".\Generated_Source\PSoC5\cytypes.h" />
 </file>
-<file name=".\Generated_Source\PSoC5\cymetadata.c" />
+<file name=".\Generated_Source\PSoC5\Pin_3.c" />
+<file name=".\Generated_Source\PSoC5\Pin_3.h" />
+<file name=".\Generated_Source\PSoC5\Pin_3_aliases.h" />
 <file name=".\ARM_GCC_541\Release\ADC_SAR_1.o">
 <dep name=".\Generated_Source\PSoC5\ADC_SAR_1.c" />
 <dep name=".\Generated_Source\PSoC5\ADC_SAR_1.h" />
@@ -2272,7 +2270,6 @@
 <dep name=".\ARM_GCC_541\Release\cy_em_eeprom.o" />
 <dep name=".\ARM_GCC_541\Release\Pin_1.o" />
 <dep name=".\ARM_GCC_541\Release\Pin_2.o" />
-<dep name=".\ARM_GCC_541\Release\Pin_3.o" />
 <dep name=".\ARM_GCC_541\Release\Pin_4.o" />
 <dep name=".\ARM_GCC_541\Release\Pin_5.o" />
 <dep name=".\ARM_GCC_541\Release\Pin_6.o" />
@@ -2907,7 +2904,7 @@
 <v>C:\Program Files (x86)\Cypress\PSoC Creator\4.2\PSoC Creator\warp\lib\common\stdlogic\mod_genv.vif</v>
 <v>C:\Program Files (x86)\Cypress\PSoC Creator\4.2\PSoC Creator\warp\lib\common\stdlogic\rtlpkg.vif</v>
 </warp_dep>
-<deps_time v="133868916835388129" />
+<deps_time v="133871248686210805" />
 <top_block v="TopDesign" />
 <last_generation v="2" />
 <pdl_path v="" />
@@ -2918,7 +2915,7 @@
 <CyGuid_769d31ea-68b1-4f0c-b90a-7c10a43ee563 type_name="CyDesigner.Common.ProjMgmt.Model.CyLinkCustomData" version="1">
 <link_deps_times>
 <name_val_pair name="c9323d49-d323-40b8-9b59-cc008d68a989@Debug@CortexM3" v="133525899250657572" />
-<name_val_pair name="c9323d49-d323-40b8-9b59-cc008d68a989@Release@CortexM3" v="133868912308177833" />
+<name_val_pair name="c9323d49-d323-40b8-9b59-cc008d68a989@Release@CortexM3" v="133871248755076116" />
 </link_deps_times>
 </CyGuid_769d31ea-68b1-4f0c-b90a-7c10a43ee563>
 </dataGuid>

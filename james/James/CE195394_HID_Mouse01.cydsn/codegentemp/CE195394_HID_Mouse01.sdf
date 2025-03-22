@@ -1,6 +1,6 @@
 (DELAYFILE
  (SDFVERSION "IEEE 1497 4.0")
- (DATE "2025-03-19T21:01:21Z")
+ (DATE "2025-03-22T13:47:46Z")
  (DESIGN "CE195394_HID_Mouse01")
  (VENDOR "Cypress Semiconductor")
  (PROGRAM "PSoC Creator")
@@ -29,7 +29,6 @@
     (INTERCONNECT \\USBFS_1\:USB\\.ept_int_1 \\USBFS_1\:ep_1\\.interrupt (9.058:9.058:9.058))
     (INTERCONNECT Pin_1\(0\)_PAD Pin_1\(0\).pad_in (0.000:0.000:0.000))
     (INTERCONNECT Pin_2\(0\)_PAD Pin_2\(0\).pad_in (0.000:0.000:0.000))
-    (INTERCONNECT Pin_3\(0\)_PAD Pin_3\(0\).pad_in (0.000:0.000:0.000))
     (INTERCONNECT Pin_27\(0\)_PAD Pin_27\(0\).pad_in (0.000:0.000:0.000))
     (INTERCONNECT Pin_26\(0\)_PAD Pin_26\(0\).pad_in (0.000:0.000:0.000))
     (INTERCONNECT Pin_23\(0\)_PAD Pin_23\(0\).pad_in (0.000:0.000:0.000))

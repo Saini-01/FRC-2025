@@ -34,7 +34,6 @@ set_io "Pin_28(0)" iocell 3 0
 set_location "\USBFS_1:ord_int\" interrupt -1 -1 25
 set_location "\USBFS_1:ep_1\" interrupt -1 -1 0
 set_location "\USBFS_1:ep_0\" interrupt -1 -1 24
-set_io "Pin_3(0)" iocell 3 1
 set_io "Pin_1(0)" iocell 3 2
 set_location "\USBFS_1:dp_int\" interrupt -1 -1 12
 set_io "Pin_23(0)" iocell 3 3
@@ -43,4 +42,4 @@ set_io "\USBFS_1:Dm(0)\" iocell 15 7
 set_io "Pin_29(0)" iocell 3 4
 set_io "Pin_18(0)" iocell 3 5
 set_io "Pin_14(0)" iocell 3 6
-set_io "Pin_12(0)" iocell 3 7
+set_io "Pin_12(0)" iocell 3 1

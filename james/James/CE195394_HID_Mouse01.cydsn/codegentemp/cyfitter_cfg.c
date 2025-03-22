@@ -348,7 +348,7 @@ void cyfitter_cfg(void)
 
 	/* IOPINS0_3 Address: CYREG_PRT3_DR Size (bytes): 10 */
 	static const uint8 CYCODE BS_IOPINS0_3_VAL[] = {
-		0xFDu, 0x00u, 0x00u, 0xFFu, 0x00u, 0x00u, 0x00u, 0x00u, 0x00u, 0x00u};
+		0x7Fu, 0x00u, 0x00u, 0x7Fu, 0x00u, 0x00u, 0x00u, 0x00u, 0x00u, 0x00u};
 
 #ifdef CYGlobalIntDisable
 	/* Disable interrupts by default. Let user enable if/when they want. */

@@ -1,8 +1,7 @@
-C:\Users\Warhawks\2025-season\james\James\CE195394_HID_Mouse01.cydsn\CE195394_HID_Mouse01.cyprj|c4766d93-fe03-4441-937d-67afcc1f0583
-C:\Program Files (x86)\Cypress\PSoC Creator\4.2\PSoC Creator\psoc\content\default\CyAnnotationLibrary\CyAnnotationLibrary.cylib\CyAnnotationLibrary.cyprj|afba57c5-413d-4787-a5b6-dc1c09ca6b5e
-C:\Users\Warhawks\Documents\PSoC Creator\4.2\Downloads ( 4.2).cylib\Downloads ( 4.2).cyprj|fc3e3e8a-8c49-4fb0-ad55-0e73ce4e614c
-C:\Program Files (x86)\Cypress\PSoC Creator\4.2\PSoC Creator\psoc\content\cycomponentlibraryupdates\CyComponentLibraryUpdates.cylib\CyComponentLibraryUpdates.cyprj|ed1e89d8-5e6a-40d7-86a5-4769b99f384b
-C:\Program Files (x86)\Cypress\PSoC Creator\4.2\PSoC Creator\psoc\content\cycomponentlibrary\CyComponentLibrary.cylib\CyComponentLibrary.cyprj|3b80b55e-7e60-4eb2-a08d-8e9b72233d03
-C:\Program Files (x86)\Cypress\PSoC Creator\4.2\PSoC Creator\psoc\content\cyprimitives\CyPrimitives.cylib\CyPrimitives.cyprj|62f12769-d394-41b2-95ae-83125877385c
-C:\Program Files (x86)\Cypress\PSoC Creator\4.2\PSoC Creator\psoc\content\default\CyReferenceLibrary\CyReferenceLibrary.cylib\CyReferenceLibrary.cyprj|b35d59c2-8ca3-402a-91b1-fb5b035641ae
-C:\Users\Warhawks\Documents\PSoC Creator\4.2\Devices\psoc3\AnalogDevice\PSoC35AnalogDevice.cylib\PSoC35AnalogDevice.cyprj|0347c35d-5162-4ea5-ba56-77ce5c1633f4
+C:\Users\Warhawks\2025-season\james\James\CE195394_HID_Mouse01.cydsn\CE195394_HID_Mouse01.cyprj|c061f4fa-d4b7-4fdd-9051-f760025223a1
+C:\Program Files (x86)\Cypress\PSoC Creator\4.2\PSoC Creator\psoc\content\default\CyAnnotationLibrary\CyAnnotationLibrary.cylib\CyAnnotationLibrary.cyprj|4b0512bb-9b98-415a-b6a2-bc4b4ed070d5
+C:\Users\Warhawks\Documents\PSoC Creator\4.2\Downloads ( 4.2).cylib\Downloads ( 4.2).cyprj|baa3a30c-995f-44f5-b009-18c21d61006a
+C:\Program Files (x86)\Cypress\PSoC Creator\4.2\PSoC Creator\psoc\content\cycomponentlibraryupdates\CyComponentLibraryUpdates.cylib\CyComponentLibraryUpdates.cyprj|073ec213-6b57-4944-ac6e-dc04005dfac1
+C:\Program Files (x86)\Cypress\PSoC Creator\4.2\PSoC Creator\psoc\content\cycomponentlibrary\CyComponentLibrary.cylib\CyComponentLibrary.cyprj|fdf2bafa-74fa-4673-8eac-80adcaa74554
+C:\Program Files (x86)\Cypress\PSoC Creator\4.2\PSoC Creator\psoc\content\cyprimitives\CyPrimitives.cylib\CyPrimitives.cyprj|6fb0eba1-c792-4910-9e7d-4a85201cac4d
+C:\Program Files (x86)\Cypress\PSoC Creator\4.2\PSoC Creator\psoc\content\default\CyReferenceLibrary\CyReferenceLibrary.cylib\CyReferenceLibrary.cyprj|94a021a0-615b-483c-80da-d6a574951719

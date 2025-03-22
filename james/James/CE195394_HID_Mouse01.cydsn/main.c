@@ -89,11 +89,6 @@ int main()
         }else{
             Mouse_Data[2] &= ~0x02;
         }
-        if(Pin_3_Read() ==0) {
-            Mouse_Data[2] |= 0x04;
-        }else{
-            Mouse_Data[2] &= ~0x04;
-        }
         
         if(Pin_4_Read() ==0) {
             Mouse_Data[2] |= 0x08;

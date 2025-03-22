@@ -285,7 +285,8 @@ public class RobotContainer {
                 .alongWith(
                     mled.runPattern(
                         LEDPattern.progressMaskLayer(
-                            () -> elevator.getPosition() / Constants.Elevator.L2))))
+                            () -> elevator.getPosition() / Constants.Elevator.L2)))
+                .andThen(mled.runPattern(LEDPattern.solid(Color.kRed).blink(Seconds.of(0.45)))))
         .whileFalse(
             Commands.runOnce(() -> elevator.setPosition(Constants.Elevator.intake), elevator));
 
@@ -297,7 +298,8 @@ public class RobotContainer {
                 .alongWith(
                     mled.runPattern(
                         LEDPattern.progressMaskLayer(
-                            () -> elevator.getPosition() / Constants.Elevator.L3))))
+                            () -> elevator.getPosition() / Constants.Elevator.L3)))
+                .andThen(mled.runPattern(LEDPattern.solid(Color.kRed).blink(Seconds.of(0.45)))))
         .whileFalse(
             Commands.runOnce(() -> elevator.setPosition(Constants.Elevator.intake), elevator));
 
@@ -308,8 +310,10 @@ public class RobotContainer {
             UtilCommands.runToSetpoint(elevator, coral, Constants.Elevator.L4)
                 .alongWith(
                     mled.runPattern(
-                        LEDPattern.progressMaskLayer(
-                            () -> elevator.getPosition() / Constants.Elevator.L4))))
+                            LEDPattern.progressMaskLayer(
+                                () -> elevator.getPosition() / Constants.Elevator.L4))
+                        .andThen(
+                            mled.runPattern(LEDPattern.solid(Color.kRed).blink(Seconds.of(0.45))))))
         .whileFalse(
             Commands.runOnce(() -> elevator.setPosition(Constants.Elevator.intake), elevator));
 

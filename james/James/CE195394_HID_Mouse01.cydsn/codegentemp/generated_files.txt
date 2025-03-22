@@ -46,9 +46,6 @@
   <file name="C:\Users\Warhawks\2025-season\james\James\CE195394_HID_Mouse01.cydsn\codegentemp\Pin_2_aliases.h" value="HEADER;;;;;Pin_2" />
   <file name="C:\Users\Warhawks\2025-season\james\James\CE195394_HID_Mouse01.cydsn\codegentemp\Pin_2.c" value="SOURCE_C;CortexM3;;;;Pin_2" />
   <file name="C:\Users\Warhawks\2025-season\james\James\CE195394_HID_Mouse01.cydsn\codegentemp\Pin_2.h" value="HEADER;;;;;Pin_2" />
-  <file name="C:\Users\Warhawks\2025-season\james\James\CE195394_HID_Mouse01.cydsn\codegentemp\Pin_3_aliases.h" value="HEADER;;;;;Pin_3" />
-  <file name="C:\Users\Warhawks\2025-season\james\James\CE195394_HID_Mouse01.cydsn\codegentemp\Pin_3.c" value="SOURCE_C;CortexM3;;;;Pin_3" />
-  <file name="C:\Users\Warhawks\2025-season\james\James\CE195394_HID_Mouse01.cydsn\codegentemp\Pin_3.h" value="HEADER;;;;;Pin_3" />
   <file name="C:\Users\Warhawks\2025-season\james\James\CE195394_HID_Mouse01.cydsn\codegentemp\Pin_27_aliases.h" value="HEADER;;;;;Pin_27" />
   <file name="C:\Users\Warhawks\2025-season\james\James\CE195394_HID_Mouse01.cydsn\codegentemp\Pin_27.c" value="SOURCE_C;CortexM3;;;;Pin_27" />
   <file name="C:\Users\Warhawks\2025-season\james\James\CE195394_HID_Mouse01.cydsn\codegentemp\Pin_27.h" value="HEADER;;;;;Pin_27" />
