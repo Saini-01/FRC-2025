@@ -73,8 +73,9 @@ public class RobotContainer {
   private final led mled;
   // Controller
   private final CommandPS5Controller controller = new CommandPS5Controller(0);
-  private final CommandGenericHID jimmy = new CommandGenericHID(1);
-  //   private final CommandGenericHID james = new CommandGenericHID(2);
+  //   private final CommandGenericHID jimmy = new CommandGenericHID(1);
+  private final CommandGenericHID james1 = new CommandGenericHID(1);
+  private final CommandGenericHID james2 = new CommandGenericHID(2);
 
   // Dashboard inputs
   private final LoggedDashboardChooser<Command> autoChooser;
@@ -233,10 +234,6 @@ public class RobotContainer {
     // // Manually bring elevator down
     // controller.povDown().whileTrue(UtilCommands.runDown(elevator));
 
-    jimmy
-        .button(14)
-        .whileTrue(
-            Commands.runOnce(() -> elevator.setPosition(Constants.Elevator.intake), elevator));
     // Manually pivot algae down
     controller
         .L1()
@@ -258,181 +255,185 @@ public class RobotContainer {
     //     .whileTrue(Commands.runEnd(() -> algae.setPosition(16.9), () -> algae.stopPivot(),
     // algae));
 
-    // Intake the coral
-    jimmy
-        .button(20)
-        .whileTrue(
-            Commands.runEnd(() -> coral.setSpeed(-0.4), () -> coral.setSpeed(0), coral)
-                .alongWith(mled.runPattern(LEDPattern.solid(Color.kGreen))));
+    // jimmy
+    // .button(14)
+    // .whileTrue(
+    //     Commands.runOnce(() -> elevator.setPosition(Constants.Elevator.intake), elevator));
 
-    // Outtake the coral
-    jimmy
-        .button(21)
-        .whileTrue(
-            Commands.runEnd(() -> coral.setSpeed(0.3), () -> coral.setSpeed(0), coral)
-                .alongWith(mled.runPattern(LEDPattern.solid(Color.kRed))));
-
-    // Intake the coral with higher speed and score L1
-    jimmy
-        .button(8)
-        .whileTrue(Commands.runEnd(() -> coral.setSpeed(-0.6), () -> coral.setSpeed(0), coral));
-
-    // Score L2
-    jimmy
-        .button(22)
-        .whileTrue(
-            UtilCommands.runToSetpoint(elevator, coral, Constants.Elevator.L2)
-                .alongWith(
-                    mled.runPattern(
-                        LEDPattern.progressMaskLayer(
-                            () -> elevator.getPosition() / Constants.Elevator.L2)))
-                .andThen(mled.runPattern(LEDPattern.solid(Color.kRed).blink(Seconds.of(0.45)))))
-        .whileFalse(
-            Commands.runOnce(() -> elevator.setPosition(Constants.Elevator.intake), elevator));
-
-    // Score L3
-    jimmy
-        .button(13)
-        .whileTrue(
-            UtilCommands.runToSetpoint(elevator, coral, Constants.Elevator.L3)
-                .alongWith(
-                    mled.runPattern(
-                        LEDPattern.progressMaskLayer(
-                            () -> elevator.getPosition() / Constants.Elevator.L3)))
-                .andThen(mled.runPattern(LEDPattern.solid(Color.kRed).blink(Seconds.of(0.45)))))
-        .whileFalse(
-            Commands.runOnce(() -> elevator.setPosition(Constants.Elevator.intake), elevator));
-
-    // Score L4
-    jimmy
-        .button(16)
-        .whileTrue(
-            UtilCommands.runToSetpoint(elevator, coral, Constants.Elevator.L4)
-                .alongWith(
-                    mled.runPattern(
-                            LEDPattern.progressMaskLayer(
-                                () -> elevator.getPosition() / Constants.Elevator.L4))
-                        .andThen(
-                            mled.runPattern(LEDPattern.solid(Color.kRed).blink(Seconds.of(0.45))))))
-        .whileFalse(
-            Commands.runOnce(() -> elevator.setPosition(Constants.Elevator.intake), elevator));
-
-    // Score processor
-    jimmy
-        .button(12)
-        .whileTrue(
-            Commands.runOnce(() -> elevator.setPosition(Constants.Elevator.processor), elevator));
-    // Go to Algae Level 2
-    jimmy
-        .button(18)
-        .whileTrue(
-            Commands.runOnce(() -> elevator.setPosition(Constants.Elevator.algae2), elevator));
-    // Go to Algae Level 1
-    jimmy
-        .button(15)
-        .whileTrue(
-            Commands.runOnce(() -> elevator.setPosition(Constants.Elevator.algae1), elevator));
-    // Intake Algae
-    jimmy
-        .button(1)
-        .whileTrue(Commands.runEnd(() -> algae.runAlgae(0.5), () -> algae.stop(), algae));
-    // Outtake Algae
-    jimmy
-        .button(2)
-        .whileTrue(Commands.runEnd(() -> algae.reverseAlgae(0.5), () -> algae.stop(), algae));
-
-    // Auto intake Coral
-    jimmy
-        .button(3)
-        .whileTrue(
-            UtilCommands.intakeCoral(coral)
-                .alongWith(
-                    mled.runPattern(LEDPattern.solid(Color.kGreenYellow).blink(Seconds.of(0.45)))));
-
-    // james
-    //     .button(0)
+    // // Intake the coral
+    // jimmy
+    //     .button(20)
     //     .whileTrue(
-    //         drive
-    //             .goToPosAlliance(Constants.Poses.AB)
-    //             .andThen(getPath("AutoBuilder AB - Reef A.path")));
-    // james
+    //         Commands.runEnd(() -> coral.setSpeed(-0.4), () -> coral.setSpeed(0), coral)
+    //             .alongWith(mled.runPattern(LEDPattern.solid(Color.kGreen))));
+
+    // // Outtake the coral
+    // jimmy
+    //     .button(21)
+    //     .whileTrue(
+    //         Commands.runEnd(() -> coral.setSpeed(0.3), () -> coral.setSpeed(0), coral)
+    //             .alongWith(mled.runPattern(LEDPattern.solid(Color.kRed))));
+
+    // // Intake the coral with higher speed and score L1
+    // jimmy
+    //     .button(8)
+    //     .whileTrue(Commands.runEnd(() -> coral.setSpeed(-0.6), () -> coral.setSpeed(0), coral));
+
+    // // Score L2
+    // jimmy
+    //     .button(22)
+    //     .whileTrue(
+    //         UtilCommands.runToSetpoint(elevator, coral, Constants.Elevator.L2)
+    //             .alongWith(
+    //                 mled.runPattern(
+    //                     LEDPattern.progressMaskLayer(
+    //                         () -> elevator.getPosition() / Constants.Elevator.L2)))
+    //             .andThen(mled.runPattern(LEDPattern.solid(Color.kRed).blink(Seconds.of(0.45)))))
+    //     .whileFalse(
+    //         Commands.runOnce(() -> elevator.setPosition(Constants.Elevator.intake), elevator));
+
+    // // Score L3
+    // jimmy
+    //     .button(13)
+    //     .whileTrue(
+    //         UtilCommands.runToSetpoint(elevator, coral, Constants.Elevator.L3)
+    //             .alongWith(
+    //                 mled.runPattern(
+    //                     LEDPattern.progressMaskLayer(
+    //                         () -> elevator.getPosition() / Constants.Elevator.L3)))
+    //             .andThen(mled.runPattern(LEDPattern.solid(Color.kRed).blink(Seconds.of(0.45)))))
+    //     .whileFalse(
+    //         Commands.runOnce(() -> elevator.setPosition(Constants.Elevator.intake), elevator));
+
+    // // Score L4
+    // jimmy
+    //     .button(16)
+    //     .whileTrue(
+    //         UtilCommands.runToSetpoint(elevator, coral, Constants.Elevator.L4)
+    //             .alongWith(
+    //                 mled.runPattern(
+    //                         LEDPattern.progressMaskLayer(
+    //                             () -> elevator.getPosition() / Constants.Elevator.L4))
+    //                     .andThen(
+    //
+    // mled.runPattern(LEDPattern.solid(Color.kRed).blink(Seconds.of(0.45))))))
+    //     .whileFalse(
+    //         Commands.runOnce(() -> elevator.setPosition(Constants.Elevator.intake), elevator));
+
+    // // Score processor
+    // jimmy
+    //     .button(12)
+    //     .whileTrue(
+    //         Commands.runOnce(() -> elevator.setPosition(Constants.Elevator.processor),
+    // elevator));
+    // // Go to Algae Level 2
+    // jimmy
+    //     .button(18)
+    //     .whileTrue(
+    //         Commands.runOnce(() -> elevator.setPosition(Constants.Elevator.algae2), elevator));
+    // // Go to Algae Level 1
+    // jimmy
+    //     .button(15)
+    //     .whileTrue(
+    //         Commands.runOnce(() -> elevator.setPosition(Constants.Elevator.algae1), elevator));
+    // // Intake Algae
+    // jimmy
     //     .button(1)
-    //     .whileTrue(
-    //         drive
-    //             .goToPosAlliance(Constants.Poses.AB)
-    //             .andThen(getPath("AutoBuilder AB - Reef B.path")));
-    // james
+    //     .whileTrue(Commands.runEnd(() -> algae.runAlgae(0.5), () -> algae.stop(), algae));
+    // // Outtake Algae
+    // jimmy
     //     .button(2)
-    //     .whileTrue(
-    //         drive
-    //             .goToPosAlliance(Constants.Poses.CD)
-    //             .andThen(getPath("AutoBuilder CD - Reef C.path")));
-    // james
+    //     .whileTrue(Commands.runEnd(() -> algae.reverseAlgae(0.5), () -> algae.stop(), algae));
+
+    // // Auto intake Coral
+    // jimmy
     //     .button(3)
     //     .whileTrue(
-    //         drive
-    //             .goToPosAlliance(Constants.Poses.CD)
-    //             .andThen(getPath("AutoBuilder CD - Reef D.path")));
-    // james
-    //     .button(4)
-    //     .whileTrue(
-    //         drive
-    //             .goToPosAlliance(Constants.Poses.EF)
-    //             .andThen(getPath("AutoBuilder EF - Reef E.path")));
-    // james
-    //     .button(5)
-    //     .whileTrue(
-    //         drive
-    //             .goToPosAlliance(Constants.Poses.EF)
-    //             .andThen(getPath("AutoBuilder EF - Reef F.path")));
-    // james
-    //     .button(6)
-    //     .whileTrue(
-    //         drive
-    //             .goToPosAlliance(Constants.Poses.GH)
-    //             .andThen(getPath("AutoBuilder GH - Reef G.path")));
-    // james
-    //     .button(7)
-    //     .whileTrue(
-    //         drive
-    //             .goToPosAlliance(Constants.Poses.GH)
-    //             .andThen(getPath("AutoBuilder GH - Reef H.path")));
-    // james
-    //     .button(8)
-    //     .whileTrue(
-    //         drive
-    //             .goToPosAlliance(Constants.Poses.IJ)
-    //             .andThen(getPath("AutoBuilder IJ - Reef I.path")));
-    // james
-    //     .button(9)
-    //     .whileTrue(
-    //         drive
-    //             .goToPosAlliance(Constants.Poses.IJ)
-    //             .andThen(getPath("AutoBuilder IJ - Reef J.path")));
-    // james
-    //     .button(10)
-    //     .whileTrue(
-    //         drive
-    //             .goToPosAlliance(Constants.Poses.KL)
-    //             .andThen(getPath("AutoBuilder KL- Reef K.path")));
-    // james
-    //     .button(11)
-    //     .whileTrue(
-    //         drive
-    //             .goToPosAlliance(Constants.Poses.KL)
-    //             .andThen(getPath("AutoBuilder KL- Reef L.path")));
+    //         UtilCommands.intakeCoral(coral)
+    //             .alongWith(
+    //
+    // mled.runPattern(LEDPattern.solid(Color.kGreenYellow).blink(Seconds.of(0.45)))));
 
-    // james.button(12).whileTrue(drive.goToPosAlliance(Constants.Poses.LCS));
-    // james.button(13).whileTrue(drive.goToPosAlliance(Constants.Poses.RCS));
+    james1
+        .button(10)
+        .whileTrue(
+            drive
+                .goToPosAlliance(Constants.Poses.AB)
+                .andThen(getPath("AutoBuilder AB - Reef A.path")));
+    james2
+        .button(22)
+        .whileTrue(
+            drive
+                .goToPosAlliance(Constants.Poses.AB)
+                .andThen(getPath("AutoBuilder AB - Reef B.path")));
+    james1
+        .button(11)
+        .whileTrue(
+            drive
+                .goToPosAlliance(Constants.Poses.CD)
+                .andThen(getPath("AutoBuilder CD - Reef C.path")));
+    james1
+        .button(17)
+        .whileTrue(
+            drive
+                .goToPosAlliance(Constants.Poses.CD)
+                .andThen(getPath("AutoBuilder CD - Reef D.path")));
+    james1
+        .button(4)
+        .whileTrue(
+            drive
+                .goToPosAlliance(Constants.Poses.EF)
+                .andThen(getPath("AutoBuilder EF - Reef E.path")));
+    james1
+        .button(21)
+        .whileTrue(
+            drive
+                .goToPosAlliance(Constants.Poses.EF)
+                .andThen(getPath("AutoBuilder EF - Reef F.path")));
+    james1
+        .button(14)
+        .whileTrue(
+            drive
+                .goToPosAlliance(Constants.Poses.GH)
+                .andThen(getPath("AutoBuilder GH - Reef G.path")));
+    james1
+        .button(18)
+        .whileTrue(
+            drive
+                .goToPosAlliance(Constants.Poses.GH)
+                .andThen(getPath("AutoBuilder GH - Reef H.path")));
+    james2
+        .button(20)
+        .whileTrue(
+            drive
+                .goToPosAlliance(Constants.Poses.IJ)
+                .andThen(getPath("AutoBuilder IJ - Reef I.path")));
+    james2
+        .button(2)
+        .whileTrue(
+            drive
+                .goToPosAlliance(Constants.Poses.IJ)
+                .andThen(getPath("AutoBuilder IJ - Reef J.path")));
+    james2
+        .button(13)
+        .whileTrue(
+            drive
+                .goToPosAlliance(Constants.Poses.KL)
+                .andThen(getPath("AutoBuilder KL- Reef K.path")));
+    james1
+        .button(5)
+        .whileTrue(
+            drive
+                .goToPosAlliance(Constants.Poses.KL)
+                .andThen(getPath("AutoBuilder KL- Reef L.path")));
+
+    james1.button(20).whileTrue(drive.goToPosAlliance(Constants.Poses.LCS));
+    james2.button(10).whileTrue(drive.goToPosAlliance(Constants.Poses.RCS));
     // james.button(14).whileTrue(drive.goToPosAlliance(Constants.Poses.processor));
 
-    // james
-    //     .button(15)
-    //     .whileTrue(Commands.runEnd(() -> algae.runAlgae(0.5), () -> algae.stop(), algae));
+    james2.button(14).whileTrue(Commands.runEnd(() -> algae.runAlgae(0.5), () -> algae.stop()));
 
-    // james
-    //     .button(16)
-    //     .whileTrue(Commands.runEnd(() -> algae.reverseAlgae(0.5), () -> algae.stop(), algae));
+    james2.button(15).whileTrue(Commands.runEnd(() -> algae.reverseAlgae(0.2), () -> algae.stop()));
 
     // james
     //     .button(17)
@@ -444,67 +445,74 @@ public class RobotContainer {
     //     .whileTrue(
     //         Commands.runEnd(() -> algae.setPivotSpeed(-0.3), () -> algae.stopPivot(), algae));
 
-    // james
-    //     .button(19)
-    //     .whileTrue(Commands.runEnd(() -> coral.setSpeed(-0.15), () -> coral.setSpeed(0), coral));
+    james1
+        .button(16)
+        .whileTrue(Commands.runEnd(() -> coral.setSpeed(-0.15), () -> coral.setSpeed(0), coral));
 
-    // james
-    //     .button(20)
-    //     .whileTrue(Commands.runEnd(() -> coral.setSpeed(0.15), () -> coral.setSpeed(0), coral));
+    james2
+        .button(18)
+        .whileTrue(Commands.runEnd(() -> coral.setSpeed(0.15), () -> coral.setSpeed(0), coral));
 
-    // james.button(21).whileTrue(UtilCommands.intakeCoral(coral));
+    james1.button(15).whileTrue(UtilCommands.intakeCoral(coral));
 
-    // james
-    //     .button(22)
-    //     .whileTrue(
-    //         Commands.runEnd(
-    //             () -> elevator.setPosition(Constants.Elevator.L1),
-    //             () -> elevator.stop(),
-    //             elevator));
+    james2
+        .button(17)
+        .whileTrue(
+            Commands.runOnce(() -> elevator.setPosition(Constants.Elevator.intake), elevator));
 
-    // james
-    //     .button(23)
-    //     .whileTrue(
-    //         Commands.runEnd(
-    //             () -> elevator.setPosition(Constants.Elevator.processor),
-    //             () -> elevator.stop(),
-    //             elevator));
-    // james
-    //     .button(24)
-    //     .whileTrue(
-    //         Commands.runEnd(
-    //             () -> elevator.setPosition(Constants.Elevator.L2),
-    //             () -> elevator.stop(),
-    //             elevator));
+    james1
+        .button(7)
+        .whileTrue(
+            Commands.runOnce(() -> elevator.setPosition(Constants.Elevator.processor), elevator))
+        .whileFalse(
+            Commands.runOnce(() -> elevator.setPosition(Constants.Elevator.intake), elevator));
+    james1
+        .button(9)
+        .whileTrue(
+            UtilCommands.runToSetpoint(elevator, coral, Constants.Elevator.L2)
+                .alongWith(
+                    mled.runPattern(
+                        LEDPattern.progressMaskLayer(
+                            () -> elevator.getPosition() / Constants.Elevator.L2)))
+                .andThen(mled.runPattern(LEDPattern.solid(Color.kRed).blink(Seconds.of(0.45)))))
+        .whileFalse(
+            Commands.runOnce(() -> elevator.setPosition(Constants.Elevator.intake), elevator));
 
-    // james
-    //     .button(25)
-    //     .whileTrue(
-    //         Commands.runEnd(
-    //             () -> elevator.setPosition(Constants.Elevator.algae1),
-    //             () -> elevator.stop(),
-    //             elevator));
-    // james
-    //     .button(26)
-    //     .whileTrue(
-    //         Commands.runEnd(
-    //             () -> elevator.setPosition(Constants.Elevator.L3),
-    //             () -> elevator.stop(),
-    //             elevator));
-    // james
-    //     .button(27)
-    //     .whileTrue(
-    //         Commands.runEnd(
-    //             () -> elevator.setPosition(Constants.Elevator.algae2),
-    //             () -> elevator.stop(),
-    //             elevator));
-    // james
-    //     .button(27)
-    //     .whileTrue(
-    //         Commands.runEnd(
-    //             () -> elevator.setPosition(Constants.Elevator.L4),
-    //             () -> elevator.stop(),
-    //             elevator));
+    james2
+        .button(4)
+        .whileTrue(
+            Commands.runOnce(() -> elevator.setPosition(Constants.Elevator.algae1), elevator))
+        .whileFalse(
+            Commands.runOnce(() -> elevator.setPosition(Constants.Elevator.intake), elevator));
+    james1
+        .button(19)
+        .whileTrue(
+            UtilCommands.runToSetpoint(elevator, coral, Constants.Elevator.L3)
+                .alongWith(
+                    mled.runPattern(
+                        LEDPattern.progressMaskLayer(
+                            () -> elevator.getPosition() / Constants.Elevator.L3)))
+                .andThen(mled.runPattern(LEDPattern.solid(Color.kRed).blink(Seconds.of(0.45)))))
+        .whileFalse(
+            Commands.runOnce(() -> elevator.setPosition(Constants.Elevator.intake), elevator));
+    james1
+        .button(22)
+        .whileTrue(
+            Commands.runOnce(() -> elevator.setPosition(Constants.Elevator.algae2), elevator))
+        .whileFalse(
+            Commands.runOnce(() -> elevator.setPosition(Constants.Elevator.intake), elevator));
+    james1
+        .button(8)
+        .whileTrue(
+            UtilCommands.runToSetpoint(elevator, coral, Constants.Elevator.L4)
+                .alongWith(
+                    mled.runPattern(
+                            LEDPattern.progressMaskLayer(
+                                () -> elevator.getPosition() / Constants.Elevator.L4))
+                        .andThen(
+                            mled.runPattern(LEDPattern.solid(Color.kRed).blink(Seconds.of(0.45))))))
+        .whileFalse(
+            Commands.runOnce(() -> elevator.setPosition(Constants.Elevator.intake), elevator));
   }
 
   /**

@@ -12,8 +12,8 @@ import edu.wpi.first.wpilibj2.command.SubsystemBase;
 
 public class led extends SubsystemBase {
 
-  AddressableLED m_led = new AddressableLED(7);
-  AddressableLEDBuffer m_ledBuffer = new AddressableLEDBuffer(60);
+  AddressableLED m_led = new AddressableLED(6);
+  AddressableLEDBuffer m_ledBuffer = new AddressableLEDBuffer(105);
 
   public led() {
     m_led.setLength(m_ledBuffer.getLength());
