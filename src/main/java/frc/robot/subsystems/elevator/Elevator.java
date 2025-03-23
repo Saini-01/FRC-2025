@@ -47,7 +47,7 @@ public class Elevator extends SubsystemBase {
   }
 
   public boolean elevatorReached(Double setpoint) {
-      double dist = mElevator.getPosition() - setpoint;
-      return Math.abs(dist) < 1;
+    double dist = mElevator.getPosition() - setpoint;
+    return Math.abs(dist) < 0.5;
   }
 }

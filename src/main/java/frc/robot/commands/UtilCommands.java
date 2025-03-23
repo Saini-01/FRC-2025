@@ -93,16 +93,17 @@ public class UtilCommands {
   }
 
   public static Command intakeScoreL4New(Coral coral, Elevator elevator) {
-    return new SequentialCommandGroup(intakeCoral(coral).andThen(
-      () -> runToSetpoint(elevator, coral, Constants.Elevator.L4), elevator))
-    .until(() -> elevator.elevatorReached(Constants.Elevator.L4))
-    .andThen(Commands.run(
-      () -> coral.setSpeed(-0.15), coral)
-    .until(() -> !coral.getLimitState())
-    .andThen(() -> {
-      coral.stop();
-      elevator.setPosition(Constants.Elevator.intake);
-    }));
-
+    return new SequentialCommandGroup(
+            intakeCoral(coral)
+                .andThen(() -> runToSetpoint(elevator, coral, Constants.Elevator.L4), elevator))
+        .until(() -> elevator.elevatorReached(Constants.Elevator.L4))
+        .andThen(
+            Commands.run(() -> coral.setSpeed(-0.15), coral)
+                .until(() -> !coral.getLimitState())
+                .andThen(
+                    () -> {
+                      coral.stop();
+                      elevator.setPosition(Constants.Elevator.intake);
+                    }));
   }
 }

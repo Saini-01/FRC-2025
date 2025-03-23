@@ -96,7 +96,6 @@ public class DriveCommands {
                   ? DriverStation.getAlliance().orElse(Constants.backupAlliance) == Alliance.Red
                   : Constants.backupAlliance == Alliance.Red;
 
-          
           // drive.runVelocity(
           //     ChassisSpeeds.fromFieldRelativeSpeeds(
           //         speeds,
@@ -105,16 +104,15 @@ public class DriveCommands {
           //             : drive.getRotation()));
 
           if (drive.getFieldRelative()) {
-          drive.runVelocity(
-              ChassisSpeeds.fromFieldRelativeSpeeds(
-                  speeds,
-                  isFlipped
-                      ? drive.getRotation().plus(new Rotation2d(Math.PI))
-                      : drive.getRotation()));
-                    }
-          else {drive.runVelocity(speeds);
+            drive.runVelocity(
+                ChassisSpeeds.fromFieldRelativeSpeeds(
+                    speeds,
+                    isFlipped
+                        ? drive.getRotation().plus(new Rotation2d(Math.PI))
+                        : drive.getRotation()));
+          } else {
+            drive.runVelocity(speeds);
           }
-
         },
         drive);
   }
@@ -312,6 +310,4 @@ public class DriveCommands {
     Rotation2d lastAngle = Rotation2d.kZero;
     double gyroDelta = 0.0;
   }
-
-  
 }

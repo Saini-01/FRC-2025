@@ -357,37 +357,31 @@ public class Drive extends SubsystemBase {
   }
 
   public boolean checkReefPose() {
-
-    Pose2d idealPose = null;
     double currentX = getPose().getX();
     double currentY = getPose().getY();
     double currentDist;
     if (DriverStation.getAlliance().orElse(Constants.backupAlliance) == Alliance.Red) {
       for (int i = 0; i < reefPosListBlue.length; i++) {
         Pose2d pos = FlippingUtil.flipFieldPose(reefPosListBlue[i]);
-        currentDist = Math.sqrt(Math.pow(currentX - pos.getX(), 2) + Math.pow(currentY - pos.getY(), 2));
+        currentDist =
+            Math.sqrt(Math.pow(currentX - pos.getX(), 2) + Math.pow(currentY - pos.getY(), 2));
         if (currentDist < 0.05) {
           return true;
-          
+        }
       }
-    }} else {
+    } else {
       for (Pose2d pos : reefPosListBlue) {
         currentDist = Math.pow(currentX - pos.getX(), 2) + Math.pow(currentY - pos.getY(), 2);
         if (currentDist < 0.05) {
           return true;
+        }
       }
-    }}
+    }
     return false;
   }
 
-  public Command testReefPos() {
-    return AutoBuilder.pathfindToPoseFlipped(Constants.Poses.C, constraints);
-  }
-
   public Command goToPosAlliance(Pose2d pose) {
-
     return new DeferredCommand(
-            () -> AutoBuilder.pathfindToPoseFlipped(pose, constraints), Set.of(this))
-        .andThen();
+            () -> AutoBuilder.pathfindToPoseFlipped(pose, constraints), Set.of(this));
   }
 }
