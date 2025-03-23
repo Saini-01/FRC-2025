@@ -328,9 +328,9 @@ public class RobotContainer {
     james1
         .button(7)
         .whileTrue(
-            Commands.runOnce(() -> elevator.setPosition(Constants.Elevator.processor), elevator))
-        .whileFalse(
-            Commands.runOnce(() -> elevator.setPosition(Constants.Elevator.intake), elevator));
+            Commands.runOnce(() -> elevator.setPosition(Constants.Elevator.processor), elevator));
+        // .whileFalse(
+        //     Commands.runOnce(() -> elevator.setPosition(Constants.Elevator.intake), elevator));
     james1
         .button(9)
         .whileTrue(
@@ -341,9 +341,9 @@ public class RobotContainer {
                             () -> elevator.getPosition() / Constants.Elevator.L2)))
                 .until(() -> elevator.elevatorReached(Constants.Elevator.L2))
                 .andThen(
-                    mled.runPattern(LEDPattern.solid(mled.getColor()).blink(Seconds.of(0.45)))))
-        .whileFalse(
-            Commands.runOnce(() -> elevator.setPosition(Constants.Elevator.intake), elevator));
+                    mled.runPattern(LEDPattern.solid(mled.getColor()).blink(Seconds.of(0.45)))));
+        // .whileFalse(
+        //     Commands.runOnce(() -> elevator.setPosition(Constants.Elevator.intake), elevator));
 
     james2
         .button(4)
@@ -355,9 +355,9 @@ public class RobotContainer {
                             () -> elevator.getPosition() / Constants.Elevator.algae1)))
                 .until(() -> elevator.elevatorReached(Constants.Elevator.algae1))
                 .andThen(
-                    mled.runPattern(LEDPattern.solid(mled.getColor()).blink(Seconds.of(0.45)))))
-        .whileFalse(
-            Commands.runOnce(() -> elevator.setPosition(Constants.Elevator.intake), elevator));
+                    mled.runPattern(LEDPattern.solid(mled.getColor()).blink(Seconds.of(0.45)))));
+        // .whileFalse(
+        //     Commands.runOnce(() -> elevator.setPosition(Constants.Elevator.intake), elevator));
     james1
         .button(19)
         .whileTrue(
@@ -368,9 +368,9 @@ public class RobotContainer {
                             () -> elevator.getPosition() / Constants.Elevator.L3)))
                 .until(() -> elevator.elevatorReached(Constants.Elevator.L3))
                 .andThen(
-                    mled.runPattern(LEDPattern.solid(mled.getColor()).blink(Seconds.of(0.45)))))
-        .whileFalse(
-            Commands.runOnce(() -> elevator.setPosition(Constants.Elevator.intake), elevator));
+                    mled.runPattern(LEDPattern.solid(mled.getColor()).blink(Seconds.of(0.45)))));
+        // .whileFalse(
+        //     Commands.runOnce(() -> elevator.setPosition(Constants.Elevator.intake), elevator));
     james1
         .button(22)
         .whileTrue(
@@ -381,9 +381,9 @@ public class RobotContainer {
                             () -> elevator.getPosition() / Constants.Elevator.algae2)))
                 .until(() -> elevator.elevatorReached(Constants.Elevator.algae2))
                 .andThen(
-                    mled.runPattern(LEDPattern.solid(mled.getColor()).blink(Seconds.of(0.45)))))
-        .whileFalse(
-            Commands.runOnce(() -> elevator.setPosition(Constants.Elevator.intake), elevator));
+                    mled.runPattern(LEDPattern.solid(mled.getColor()).blink(Seconds.of(0.45)))));
+        // .whileFalse(
+        //     Commands.runOnce(() -> elevator.setPosition(Constants.Elevator.intake), elevator));
 
     //
     james1
@@ -397,9 +397,9 @@ public class RobotContainer {
                         .until(() -> elevator.elevatorReached(Constants.Elevator.L4))
                         .andThen(
                             mled.runPattern(
-                                LEDPattern.solid(mled.getColor()).blink(Seconds.of(0.45))))))
-        .whileFalse(
-            Commands.runOnce(() -> elevator.setPosition(Constants.Elevator.intake), elevator));
+                                LEDPattern.solid(mled.getColor()).blink(Seconds.of(0.45))))));
+        // .whileFalse(
+        //     Commands.runOnce(() -> elevator.setPosition(Constants.Elevator.intake), elevator));
 
     // // Bring arms up
     // controller
