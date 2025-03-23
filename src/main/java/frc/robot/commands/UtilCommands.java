@@ -91,4 +91,18 @@ public class UtilCommands {
             .andThen(new WaitCommand(3.0))
             .andThen(() -> algae.runAlgae(0.2)));
   }
+
+  public static Command intakeScoreL4New(Coral coral, Elevator elevator) {
+    return new SequentialCommandGroup(intakeCoral(coral).andThen(
+      () -> runToSetpoint(elevator, coral, Constants.Elevator.L4), elevator))
+    .until(() -> elevator.elevatorReached(Constants.Elevator.L4))
+    .andThen(Commands.run(
+      () -> coral.setSpeed(-0.15), coral)
+    .until(() -> !coral.getLimitState())
+    .andThen(() -> {
+      coral.stop();
+      elevator.setPosition(Constants.Elevator.intake);
+    }));
+
+  }
 }

@@ -14,6 +14,7 @@ public class led extends SubsystemBase {
 
   AddressableLED m_led = new AddressableLED(6);
   AddressableLEDBuffer m_ledBuffer = new AddressableLEDBuffer(105);
+  private Color currentColor = Color.kWhite;
 
   public led() {
     m_led.setLength(m_ledBuffer.getLength());
@@ -33,5 +34,13 @@ public class led extends SubsystemBase {
   @Override
   public void periodic() {
     m_led.setData(m_ledBuffer);
+  }
+
+  public void setColor(Color color) {
+    currentColor = color;
+  }
+
+  public Color getColor() {
+    return currentColor;
   }
 }

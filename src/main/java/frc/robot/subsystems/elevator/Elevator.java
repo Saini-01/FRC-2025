@@ -45,4 +45,9 @@ public class Elevator extends SubsystemBase {
   public void resetEncoders() {
     mElevator.resetEncoder();
   }
+
+  public boolean elevatorReached(Double setpoint) {
+      double dist = mElevator.getPosition() - setpoint;
+      return Math.abs(dist) < 1;
+  }
 }

@@ -9,7 +9,7 @@
       "prevControl": null,
       "nextControl": {
         "x": 6.410466378210674,
-        "y": 2.555031523542637
+        "y": 2.5550315235426364
       },
       "isLocked": false,
       "linkedName": "Reef HG"
@@ -50,7 +50,7 @@
   "eventMarkers": [],
   "globalConstraints": {
     "maxVelocity": 4.5,
-    "maxAcceleration": 2.0,
+    "maxAcceleration": 1.5,
     "maxAngularVelocity": 540.0,
     "maxAngularAcceleration": 360.0,
     "nominalVoltage": 12.0,

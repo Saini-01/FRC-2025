@@ -1,0 +1,49 @@
+{
+  "version": "2025.0",
+  "command": {
+    "type": "sequential",
+    "data": {
+      "commands": [
+        {
+          "type": "parallel",
+          "data": {
+            "commands": []
+          }
+        },
+        {
+          "type": "path",
+          "data": {
+            "pathName": "Left - Reef J"
+          }
+        },
+        {
+          "type": "path",
+          "data": {
+            "pathName": "Reef J - Left Coral Station"
+          }
+        },
+        {
+          "type": "path",
+          "data": {
+            "pathName": "Left Coral Station - Reef K"
+          }
+        },
+        {
+          "type": "path",
+          "data": {
+            "pathName": "Reef K - Left Coral Station"
+          }
+        },
+        {
+          "type": "path",
+          "data": {
+            "pathName": "Left Coral Station - Reef L"
+          }
+        }
+      ]
+    }
+  },
+  "resetOdom": true,
+  "folder": null,
+  "choreoAuto": false
+}

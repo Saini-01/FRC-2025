@@ -8,25 +8,36 @@
       },
       "prevControl": null,
       "nextControl": {
-        "x": 4.94901652960112,
-        "y": 6.1463918921447664
+        "x": 6.831414473684211,
+        "y": 6.33421052631579
       },
       "isLocked": false,
       "linkedName": "Left Start Point"
     },
     {
       "anchor": {
-        "x": 3.902281526882945,
-        "y": 5.263842524734
+        "x": 4.507705479452055,
+        "y": 6.43662243150685
       },
       "prevControl": {
-<<<<<<< HEAD
-        "x": 2.7222443181818194,
-        "y": 6.93171875
-=======
-        "x": 4.590695461309174,
-        "y": 5.891918344406131
->>>>>>> a3ebd113869d96d0621bc7371355284259f4d61a
+        "x": 5.574529109589041,
+        "y": 6.571853595890412
+      },
+      "nextControl": {
+        "x": 3.704971145619613,
+        "y": 6.334867375105554
+      },
+      "isLocked": false,
+      "linkedName": null
+    },
+    {
+      "anchor": {
+        "x": 3.958721590909091,
+        "y": 5.246519886363636
+      },
+      "prevControl": {
+        "x": 3.5460616438356163,
+        "y": 6.00087756849315
       },
       "nextControl": null,
       "isLocked": false,
@@ -38,8 +49,8 @@
   "pointTowardsZones": [],
   "eventMarkers": [],
   "globalConstraints": {
-    "maxVelocity": 2.5,
-    "maxAcceleration": 1.0,
+    "maxVelocity": 4.5,
+    "maxAcceleration": 1.5,
     "maxAngularVelocity": 540.0,
     "maxAngularAcceleration": 360.0,
     "nominalVoltage": 12.0,
