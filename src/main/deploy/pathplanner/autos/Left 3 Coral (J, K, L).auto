@@ -5,9 +5,9 @@
     "data": {
       "commands": [
         {
-          "type": "parallel",
+          "type": "named",
           "data": {
-            "commands": []
+            "name": "goToL3"
           }
         },
         {
@@ -17,9 +17,27 @@
           }
         },
         {
+          "type": "named",
+          "data": {
+            "name": "scoreL4New"
+          }
+        },
+        {
           "type": "path",
           "data": {
             "pathName": "Reef J - Left Coral Station"
+          }
+        },
+        {
+          "type": "named",
+          "data": {
+            "name": "intakeWithStop"
+          }
+        },
+        {
+          "type": "named",
+          "data": {
+            "name": "goToL3"
           }
         },
         {
@@ -29,15 +47,39 @@
           }
         },
         {
+          "type": "named",
+          "data": {
+            "name": "scoreL4New"
+          }
+        },
+        {
           "type": "path",
           "data": {
             "pathName": "Reef K - Left Coral Station"
           }
         },
         {
+          "type": "named",
+          "data": {
+            "name": "intakeWithStop"
+          }
+        },
+        {
+          "type": "named",
+          "data": {
+            "name": "goToL3"
+          }
+        },
+        {
           "type": "path",
           "data": {
             "pathName": "Left Coral Station - Reef L"
+          }
+        },
+        {
+          "type": "named",
+          "data": {
+            "name": "scoreL4New"
           }
         }
       ]

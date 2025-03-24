@@ -382,6 +382,6 @@ public class Drive extends SubsystemBase {
 
   public Command goToPosAlliance(Pose2d pose) {
     return new DeferredCommand(
-            () -> AutoBuilder.pathfindToPoseFlipped(pose, constraints), Set.of(this));
+        () -> AutoBuilder.pathfindToPoseFlipped(pose, constraints), Set.of(this));
   }
 }

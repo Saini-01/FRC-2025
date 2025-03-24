@@ -13,10 +13,15 @@ import edu.wpi.first.wpilibj2.command.SubsystemBase;
 public class led extends SubsystemBase {
 
   AddressableLED m_led = new AddressableLED(6);
+
   AddressableLEDBuffer m_ledBuffer = new AddressableLEDBuffer(105);
+  // AddressableLEDBufferView m_left = m_ledBuffer.createView(0, 105);
+  // AddressableLEDBufferView m_right = m_ledBuffer.createView(106, 210);
+
   private Color currentColor = Color.kWhite;
 
   public led() {
+
     m_led.setLength(m_ledBuffer.getLength());
 
     m_led.start();
@@ -28,7 +33,10 @@ public class led extends SubsystemBase {
   }
 
   public Command runPattern(LEDPattern pattern) {
-    return run(() -> pattern.applyTo(m_ledBuffer));
+    return run(
+        () -> {
+          pattern.applyTo(m_ledBuffer);
+        });
   }
 
   @Override

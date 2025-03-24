@@ -131,6 +131,7 @@ public class RobotContainer {
 
         // Replayed robot, disable IO implementations
         mled = new led();
+
         elevator = new Elevator(new ElevatorIO() {});
         algae = new Algae(new AlgaeIO() {});
         coral = new Coral(new CoralIO() {});
@@ -175,8 +176,9 @@ public class RobotContainer {
     NamedCommands.registerCommand("intakeWithStop", UtilCommands.intakeCoralAuto(coral));
     NamedCommands.registerCommand("scoreL2", UtilCommands.scoreL2(coral, elevator));
     NamedCommands.registerCommand("scoreL3", UtilCommands.scoreL3(coral, elevator));
-    NamedCommands.registerCommand("scoreProcessor", UtilCommands.scoreProcessor(algae, elevator));
+    NamedCommands.registerCommand("scoreL4New", UtilCommands.intakeScoreL4New(coral, elevator));
     NamedCommands.registerCommand("scoreL4", UtilCommands.scoreL4(coral, elevator));
+    NamedCommands.registerCommand("goToL3", UtilCommands.goToL3(elevator));
     NamedCommands.registerCommand(
         "movetoL4", Commands.runOnce(() -> elevator.setPosition(Constants.Elevator.L4)));
   }
@@ -245,50 +247,21 @@ public class RobotContainer {
 
     controller
         .R2()
-        .whileTrue(new InstantCommand(() -> drive.setFieldRelative(false)))
-        .whileFalse(new InstantCommand(() -> drive.setFieldRelative(true)));
+        .onTrue(new InstantCommand(() -> drive.setFieldRelative(false)))
+        .onFalse(new InstantCommand(() -> drive.setFieldRelative(true)));
 
     james1.button(10).whileTrue(drive.goToPosAlliance(Constants.Poses.A));
     james2.button(22).whileTrue(drive.goToPosAlliance(Constants.Poses.B));
-    james1
-        .button(11)
-        .whileTrue(
-            getPath("AutoBuilder CD - Reef C")
-                .until(() -> drive.checkReefPose())
-                .andThen(new InstantCommand(() -> mled.setColor(Color.kPurple))));
-    james1.button(17).whileTrue(getPath("AutoBuilder CD - Reef D"));
-    james1
-        .button(4)
-        .whileTrue(
-            drive.goToPosAlliance(Constants.Poses.EF).andThen(getPath("AutoBuilder EF - Reef E")));
-    james1
-        .button(21)
-        .whileTrue(
-            drive.goToPosAlliance(Constants.Poses.EF).andThen(getPath("AutoBuilder EF - Reef F")));
-    james1
-        .button(14)
-        .whileTrue(
-            drive.goToPosAlliance(Constants.Poses.GH).andThen(getPath("AutoBuilder GH - Reef G")));
-    james1
-        .button(18)
-        .whileTrue(
-            drive.goToPosAlliance(Constants.Poses.GH).andThen(getPath("AutoBuilder GH - Reef H")));
-    james2
-        .button(20)
-        .whileTrue(
-            drive.goToPosAlliance(Constants.Poses.IJ).andThen(getPath("AutoBuilder IJ - Reef I")));
-    james2
-        .button(2)
-        .whileTrue(
-            drive.goToPosAlliance(Constants.Poses.IJ).andThen(getPath("AutoBuilder IJ - Reef J")));
-    james2
-        .button(13)
-        .whileTrue(
-            drive.goToPosAlliance(Constants.Poses.KL).andThen(getPath("AutoBuilder KL- Reef K")));
-    james1
-        .button(5)
-        .whileTrue(
-            drive.goToPosAlliance(Constants.Poses.KL).andThen(getPath("AutoBuilder KL- Reef L")));
+    james1.button(11).whileTrue(drive.goToPosAlliance(Constants.Poses.C));
+    james1.button(17).whileTrue(drive.goToPosAlliance(Constants.Poses.D));
+    james1.button(4).whileTrue(drive.goToPosAlliance(Constants.Poses.EF));
+    james1.button(21).whileTrue(drive.goToPosAlliance(Constants.Poses.EF));
+    james1.button(14).whileTrue(drive.goToPosAlliance(Constants.Poses.GH));
+    james1.button(18).whileTrue(drive.goToPosAlliance(Constants.Poses.GH));
+    james2.button(20).whileTrue(drive.goToPosAlliance(Constants.Poses.IJ));
+    james2.button(2).whileTrue(drive.goToPosAlliance(Constants.Poses.IJ));
+    james2.button(13).whileTrue(drive.goToPosAlliance(Constants.Poses.KL));
+    james1.button(5).whileTrue(drive.goToPosAlliance(Constants.Poses.KL));
 
     james1.button(20).whileTrue(drive.goToPosAlliance(Constants.Poses.LCS));
     james2.button(10).whileTrue(drive.goToPosAlliance(Constants.Poses.RCS));
@@ -328,9 +301,9 @@ public class RobotContainer {
     james1
         .button(7)
         .whileTrue(
-            Commands.runOnce(() -> elevator.setPosition(Constants.Elevator.processor), elevator));
-        // .whileFalse(
-        //     Commands.runOnce(() -> elevator.setPosition(Constants.Elevator.intake), elevator));
+            Commands.runOnce(() -> elevator.setPosition(Constants.Elevator.processor), elevator))
+        .whileFalse(
+            Commands.runOnce(() -> elevator.setPosition(Constants.Elevator.intake), elevator));
     james1
         .button(9)
         .whileTrue(
@@ -341,9 +314,9 @@ public class RobotContainer {
                             () -> elevator.getPosition() / Constants.Elevator.L2)))
                 .until(() -> elevator.elevatorReached(Constants.Elevator.L2))
                 .andThen(
-                    mled.runPattern(LEDPattern.solid(mled.getColor()).blink(Seconds.of(0.45)))));
-        // .whileFalse(
-        //     Commands.runOnce(() -> elevator.setPosition(Constants.Elevator.intake), elevator));
+                    mled.runPattern(LEDPattern.solid(mled.getColor()).blink(Seconds.of(0.45)))))
+        .whileFalse(
+            Commands.runOnce(() -> elevator.setPosition(Constants.Elevator.intake), elevator));
 
     james2
         .button(4)
@@ -355,9 +328,9 @@ public class RobotContainer {
                             () -> elevator.getPosition() / Constants.Elevator.algae1)))
                 .until(() -> elevator.elevatorReached(Constants.Elevator.algae1))
                 .andThen(
-                    mled.runPattern(LEDPattern.solid(mled.getColor()).blink(Seconds.of(0.45)))));
-        // .whileFalse(
-        //     Commands.runOnce(() -> elevator.setPosition(Constants.Elevator.intake), elevator));
+                    mled.runPattern(LEDPattern.solid(mled.getColor()).blink(Seconds.of(0.45)))))
+        .whileFalse(
+            Commands.runOnce(() -> elevator.setPosition(Constants.Elevator.intake), elevator));
     james1
         .button(19)
         .whileTrue(
@@ -368,9 +341,9 @@ public class RobotContainer {
                             () -> elevator.getPosition() / Constants.Elevator.L3)))
                 .until(() -> elevator.elevatorReached(Constants.Elevator.L3))
                 .andThen(
-                    mled.runPattern(LEDPattern.solid(mled.getColor()).blink(Seconds.of(0.45)))));
-        // .whileFalse(
-        //     Commands.runOnce(() -> elevator.setPosition(Constants.Elevator.intake), elevator));
+                    mled.runPattern(LEDPattern.solid(mled.getColor()).blink(Seconds.of(0.45)))))
+        .whileFalse(
+            Commands.runOnce(() -> elevator.setPosition(Constants.Elevator.intake), elevator));
     james1
         .button(22)
         .whileTrue(
@@ -381,9 +354,9 @@ public class RobotContainer {
                             () -> elevator.getPosition() / Constants.Elevator.algae2)))
                 .until(() -> elevator.elevatorReached(Constants.Elevator.algae2))
                 .andThen(
-                    mled.runPattern(LEDPattern.solid(mled.getColor()).blink(Seconds.of(0.45)))));
-        // .whileFalse(
-        //     Commands.runOnce(() -> elevator.setPosition(Constants.Elevator.intake), elevator));
+                    mled.runPattern(LEDPattern.solid(mled.getColor()).blink(Seconds.of(0.45)))))
+        .whileFalse(
+            Commands.runOnce(() -> elevator.setPosition(Constants.Elevator.intake), elevator));
 
     //
     james1
@@ -397,9 +370,12 @@ public class RobotContainer {
                         .until(() -> elevator.elevatorReached(Constants.Elevator.L4))
                         .andThen(
                             mled.runPattern(
-                                LEDPattern.solid(mled.getColor()).blink(Seconds.of(0.45))))));
-        // .whileFalse(
-        //     Commands.runOnce(() -> elevator.setPosition(Constants.Elevator.intake), elevator));
+                                LEDPattern.solid(mled.getColor()).blink(Seconds.of(0.45))))))
+        .whileFalse(
+            james1.button(13).getAsBoolean()
+                ? Commands.none()
+                : Commands.runOnce(
+                    () -> elevator.setPosition(Constants.Elevator.intake), elevator));
 
     // // Bring arms up
     // controller
