@@ -3,13 +3,13 @@
   "waypoints": [
     {
       "anchor": {
-        "x": 7.588,
-        "y": 6.2
+        "x": 7.167251712328767,
+        "y": 6.271339897260273
       },
       "prevControl": null,
       "nextControl": {
-        "x": 7.33700238699203,
-        "y": 6.387051908039912
+        "x": 6.916254099320796,
+        "y": 6.458391805300185
       },
       "isLocked": false,
       "linkedName": "Left Start Point"
@@ -48,7 +48,7 @@
   "folder": "Left Start",
   "idealStartingState": {
     "velocity": 0,
-    "rotation": 180.0
+    "rotation": -135.0
   },
   "useDefaultConstraints": true
 }
