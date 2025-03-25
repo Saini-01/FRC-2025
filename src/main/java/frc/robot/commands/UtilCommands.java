@@ -94,7 +94,8 @@ public class UtilCommands {
 
   public static Command intakeScoreL4New(Coral coral, Elevator elevator) {
     return new SequentialCommandGroup(
-        UtilCommands.runToSetpoint(elevator, coral, Constants.Elevator.L4)
+        new LimitSwitchCommand(coral)
+        .andThen(UtilCommands.runToSetpoint(elevator, coral, Constants.Elevator.L4))
             .andThen(new ElevatorCommand(elevator, Constants.Elevator.L4))
             .andThen(
                 Commands.run(() -> coral.setSpeed(-0.15), coral)
