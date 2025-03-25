@@ -95,7 +95,7 @@ public class UtilCommands {
   public static Command intakeScoreL4New(Coral coral, Elevator elevator) {
     return new SequentialCommandGroup(
         new LimitSwitchCommand(coral)
-        .andThen(UtilCommands.runToSetpoint(elevator, coral, Constants.Elevator.L4))
+            .andThen(UtilCommands.runToSetpoint(elevator, coral, Constants.Elevator.L4))
             .andThen(new ElevatorCommand(elevator, Constants.Elevator.L4))
             .andThen(
                 Commands.run(() -> coral.setSpeed(-0.15), coral)
@@ -104,6 +104,20 @@ public class UtilCommands {
                         () -> {
                           coral.stop();
                           elevator.setPosition(Constants.Elevator.intake);
+                        })));
+  }
+
+  public static Command scoreL4Last(Coral coral, Elevator elevator) {
+    return new SequentialCommandGroup(
+        new LimitSwitchCommand(coral)
+            .andThen(UtilCommands.runToSetpoint(elevator, coral, Constants.Elevator.L4))
+            .andThen(new ElevatorCommand(elevator, Constants.Elevator.L4))
+            .andThen(
+                Commands.run(() -> coral.setSpeed(-0.15), coral)
+                    .raceWith(new CoralLeft(coral))
+                    .andThen(
+                        () -> {
+                          coral.stop();
                         })));
   }
 

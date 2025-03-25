@@ -95,10 +95,10 @@ public class DriveConstants {
   public static final double turnPIDMaxInput = 2 * Math.PI; // Radians
 
   // PathPlanner configuration
-  public static final double robotDrivekP = 5.0;
-  public static final double robotDrivekD = 0.08;
-  public static final double robotTurnkP = 2.0;
-  public static final double robotTurnkD = 0.07;
+  public static final double robotDrivekP = 3.2;
+  public static final double robotDrivekD = 0.14;
+  public static final double robotTurnkP = 3.5; // 2
+  public static final double robotTurnkD = 0.04; // 0.07
   public static final double robotMassKg = 54.4311;
   public static final double robotMOI = 5.2675;
   public static final double wheelCOF = 1.2;

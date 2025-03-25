@@ -15,6 +15,7 @@ package frc.robot;
 
 import edu.wpi.first.math.geometry.Pose2d;
 import edu.wpi.first.math.geometry.Rotation2d;
+import edu.wpi.first.math.util.Units;
 import edu.wpi.first.wpilibj.DriverStation.Alliance;
 import edu.wpi.first.wpilibj.RobotBase;
 
@@ -69,7 +70,8 @@ public final class Constants {
     public static final Pose2d H = new Pose2d(5.849, 4.238, new Rotation2d(Math.PI)); // H
     public static final Pose2d I = new Pose2d(5.264, 5.143, new Rotation2d(-2 * Math.PI / 3)); // I
     public static final Pose2d J = new Pose2d(4.987, 5.304, new Rotation2d(-2 * Math.PI / 3)); // J
-    public static final Pose2d K = new Pose2d(3.902, 5.264, new Rotation2d(-Math.PI / 3)); // K
+    public static final Pose2d K =
+        new Pose2d(3.955, 5.243, new Rotation2d(Units.degreesToRadians(-60))); // K
     public static final Pose2d L = new Pose2d(3.628, 5.099, new Rotation2d(-Math.PI / 3)); // L
 
     public static final Pose2d AB = new Pose2d(2.603, 4.015, Rotation2d.kZero);
@@ -91,5 +93,5 @@ public final class Constants {
   public static final int algaeLeft = 7;
   public static final int algaeRight = 45;
   public static final int algaeLift = 16;
-  public static final double limitSwitchValue = -2.2;
+  public static final double limitSwitchValue = -2.5;
 }

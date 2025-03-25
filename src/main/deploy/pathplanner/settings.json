@@ -14,7 +14,7 @@
     "Submissive"
   ],
   "defaultMaxVel": 4.5,
-  "defaultMaxAccel": 3.0,
+  "defaultMaxAccel": 2.9,
   "defaultMaxAngVel": 540.0,
   "defaultMaxAngAccel": 360.0,
   "defaultNominalVoltage": 12.0,

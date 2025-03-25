@@ -181,6 +181,7 @@ public class RobotContainer {
     NamedCommands.registerCommand("goToL3", UtilCommands.goToL3(elevator));
     NamedCommands.registerCommand(
         "movetoL4", Commands.runOnce(() -> elevator.setPosition(Constants.Elevator.L4)));
+    NamedCommands.registerCommand("scoreL4Last", UtilCommands.scoreL4Last(coral, elevator));
   }
 
   /**
@@ -254,14 +255,14 @@ public class RobotContainer {
     james2.button(22).whileTrue(drive.goToPosAlliance(Constants.Poses.B));
     james1.button(11).whileTrue(drive.goToPosAlliance(Constants.Poses.C));
     james1.button(17).whileTrue(drive.goToPosAlliance(Constants.Poses.D));
-    james1.button(4).whileTrue(drive.goToPosAlliance(Constants.Poses.EF));
-    james1.button(21).whileTrue(drive.goToPosAlliance(Constants.Poses.EF));
-    james1.button(14).whileTrue(drive.goToPosAlliance(Constants.Poses.GH));
-    james1.button(18).whileTrue(drive.goToPosAlliance(Constants.Poses.GH));
-    james2.button(20).whileTrue(drive.goToPosAlliance(Constants.Poses.IJ));
-    james2.button(2).whileTrue(drive.goToPosAlliance(Constants.Poses.IJ));
-    james2.button(13).whileTrue(drive.goToPosAlliance(Constants.Poses.KL));
-    james1.button(5).whileTrue(drive.goToPosAlliance(Constants.Poses.KL));
+    james1.button(4).whileTrue(drive.goToPosAlliance(Constants.Poses.E));
+    james1.button(21).whileTrue(drive.goToPosAlliance(Constants.Poses.F));
+    james1.button(14).whileTrue(drive.goToPosAlliance(Constants.Poses.G));
+    james1.button(18).whileTrue(drive.goToPosAlliance(Constants.Poses.H));
+    james2.button(20).whileTrue(drive.goToPosAlliance(Constants.Poses.I));
+    james2.button(2).whileTrue(drive.goToPosAlliance(Constants.Poses.J));
+    james2.button(13).whileTrue(drive.goToPosAlliance(Constants.Poses.K));
+    james1.button(5).whileTrue(drive.goToPosAlliance(Constants.Poses.L));
 
     james1.button(20).whileTrue(drive.goToPosAlliance(Constants.Poses.LCS));
     james2.button(10).whileTrue(drive.goToPosAlliance(Constants.Poses.RCS));
