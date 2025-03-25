@@ -3,25 +3,25 @@
   "waypoints": [
     {
       "anchor": {
-        "x": 1.482,
-        "y": 7.155
+        "x": 1.5476455479452054,
+        "y": 7.293086472602741
       },
       "prevControl": null,
       "nextControl": {
-        "x": 1.265236748275667,
-        "y": 7.40251088003436
+        "x": 1.3308822962208724,
+        "y": 7.540597352637101
       },
       "isLocked": false,
       "linkedName": "LCS"
     },
     {
       "anchor": {
-        "x": 3.958721590909091,
-        "y": 5.246519886363636
+        "x": 3.901247224776232,
+        "y": 5.215735882720303
       },
       "prevControl": {
-        "x": 2.7255671824402814,
-        "y": 6.141677785428949
+        "x": 2.6680928163074222,
+        "y": 6.110893781785616
       },
       "nextControl": null,
       "isLocked": false,
@@ -34,7 +34,7 @@
   "eventMarkers": [],
   "globalConstraints": {
     "maxVelocity": 4.5,
-    "maxAcceleration": 2.0,
+    "maxAcceleration": 3.0,
     "maxAngularVelocity": 540.0,
     "maxAngularAcceleration": 360.0,
     "nominalVoltage": 12.0,

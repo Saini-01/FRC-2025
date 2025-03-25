@@ -29,21 +29,48 @@
           }
         },
         {
-          "type": "named",
+          "type": "parallel",
           "data": {
-            "name": "intakeWithStop"
-          }
-        },
-        {
-          "type": "named",
-          "data": {
-            "name": "goToL3"
-          }
-        },
-        {
-          "type": "path",
-          "data": {
-            "pathName": "Left Coral Station - Reef K"
+            "commands": [
+              {
+                "type": "sequential",
+                "data": {
+                  "commands": [
+                    {
+                      "type": "wait",
+                      "data": {
+                        "waitTime": 0.75
+                      }
+                    },
+                    {
+                      "type": "path",
+                      "data": {
+                        "pathName": "Left Coral Station - Reef K"
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "type": "sequential",
+                "data": {
+                  "commands": [
+                    {
+                      "type": "named",
+                      "data": {
+                        "name": "intakeWithStop"
+                      }
+                    },
+                    {
+                      "type": "named",
+                      "data": {
+                        "name": "movetoL4"
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
           }
         },
         {
@@ -59,21 +86,48 @@
           }
         },
         {
-          "type": "named",
+          "type": "parallel",
           "data": {
-            "name": "intakeWithStop"
-          }
-        },
-        {
-          "type": "named",
-          "data": {
-            "name": "goToL3"
-          }
-        },
-        {
-          "type": "path",
-          "data": {
-            "pathName": "Left Coral Station - Reef L"
+            "commands": [
+              {
+                "type": "sequential",
+                "data": {
+                  "commands": [
+                    {
+                      "type": "wait",
+                      "data": {
+                        "waitTime": 0.75
+                      }
+                    },
+                    {
+                      "type": "path",
+                      "data": {
+                        "pathName": "Left Coral Station - Reef L"
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "type": "sequential",
+                "data": {
+                  "commands": [
+                    {
+                      "type": "named",
+                      "data": {
+                        "name": "intakeWithStop"
+                      }
+                    },
+                    {
+                      "type": "named",
+                      "data": {
+                        "name": "movetoL4"
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
           }
         },
         {
