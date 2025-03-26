@@ -8,20 +8,20 @@
       },
       "prevControl": null,
       "nextControl": {
-        "x": 1.4164418764807947,
-        "y": 7.6576390851625655
+        "x": 2.423096590909091,
+        "y": 6.532855113636362
       },
       "isLocked": false,
       "linkedName": "LCS"
     },
     {
       "anchor": {
-        "x": 3.573461538461538,
-        "y": 5.036410256410257
+        "x": 3.686987179487179,
+        "y": 5.088012820512821
       },
       "prevControl": {
-        "x": 2.9645512820512816,
-        "y": 5.975576923076924
+        "x": 3.2806534090909087,
+        "y": 5.814900568181818
       },
       "nextControl": null,
       "isLocked": false,
@@ -34,7 +34,7 @@
   "eventMarkers": [],
   "globalConstraints": {
     "maxVelocity": 4.5,
-    "maxAcceleration": 2.9,
+    "maxAcceleration": 2.4,
     "maxAngularVelocity": 540.0,
     "maxAngularAcceleration": 360.0,
     "nominalVoltage": 12.0,
