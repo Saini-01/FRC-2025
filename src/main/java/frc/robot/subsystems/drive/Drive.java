@@ -21,7 +21,6 @@ import com.pathplanner.lib.config.PIDConstants;
 import com.pathplanner.lib.controllers.PPHolonomicDriveController;
 import com.pathplanner.lib.path.PathConstraints;
 import com.pathplanner.lib.pathfinding.Pathfinding;
-import com.pathplanner.lib.util.FlippingUtil;
 import com.pathplanner.lib.util.PathPlannerLogging;
 import edu.wpi.first.hal.FRCNetComm.tInstances;
 import edu.wpi.first.hal.FRCNetComm.tResourceType;
@@ -75,7 +74,7 @@ public class Drive extends SubsystemBase {
   public boolean fieldRelative = true;
 
   private final PathConstraints constraints =
-      new PathConstraints(4.5, 3, Units.degreesToRadians(540), Units.degreesToRadians(360));
+      new PathConstraints(1.2, 0.5, Units.degreesToRadians(540), Units.degreesToRadians(360));
 
   static final Lock odometryLock = new ReentrantLock();
   private final GyroIO gyroIO;
