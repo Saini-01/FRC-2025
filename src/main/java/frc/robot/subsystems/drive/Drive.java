@@ -57,25 +57,25 @@ import org.littletonrobotics.junction.Logger;
 
 public class Drive extends SubsystemBase {
 
-  public static final Pose2d[] reefPosListBlue = {
-    Constants.Poses.A,
-    Constants.Poses.B,
-    Constants.Poses.C,
-    Constants.Poses.D,
-    Constants.Poses.E,
-    Constants.Poses.F,
-    Constants.Poses.G,
-    Constants.Poses.H,
-    Constants.Poses.I,
-    Constants.Poses.J,
-    Constants.Poses.K,
-    Constants.Poses.L
-  };
+  // public static final Pose2d[] reefPosListBlue = {
+  //   Constants.Poses.A,
+  //   Constants.Poses.B,
+  //   Constants.Poses.C,
+  //   Constants.Poses.D,
+  //   Constants.Poses.E,
+  //   Constants.Poses.F,
+  //   Constants.Poses.G,
+  //   Constants.Poses.H,
+  //   Constants.Poses.I,
+  //   Constants.Poses.J,
+  //   Constants.Poses.K,
+  //   Constants.Poses.L
+  // };
 
   public boolean fieldRelative = true;
 
   private final PathConstraints constraints =
-      new PathConstraints(1.2, 0.5, Units.degreesToRadians(540), Units.degreesToRadians(360));
+      new PathConstraints(4.5, 3, Units.degreesToRadians(540), Units.degreesToRadians(360));
 
   static final Lock odometryLock = new ReentrantLock();
   private final GyroIO gyroIO;
@@ -356,29 +356,29 @@ public class Drive extends SubsystemBase {
     return maxSpeedMetersPerSec / driveBaseRadius;
   }
 
-  public boolean checkReefPose() {
-    double currentX = getPose().getX();
-    double currentY = getPose().getY();
-    double currentDist;
-    if (DriverStation.getAlliance().orElse(Constants.backupAlliance) == Alliance.Red) {
-      for (int i = 0; i < reefPosListBlue.length; i++) {
-        Pose2d pos = FlippingUtil.flipFieldPose(reefPosListBlue[i]);
-        currentDist =
-            Math.sqrt(Math.pow(currentX - pos.getX(), 2) + Math.pow(currentY - pos.getY(), 2));
-        if (currentDist < 0.05) {
-          return true;
-        }
-      }
-    } else {
-      for (Pose2d pos : reefPosListBlue) {
-        currentDist = Math.pow(currentX - pos.getX(), 2) + Math.pow(currentY - pos.getY(), 2);
-        if (currentDist < 0.05) {
-          return true;
-        }
-      }
-    }
-    return false;
-  }
+  // public boolean checkReefPose() {
+  //   double currentX = getPose().getX();
+  //   double currentY = getPose().getY();
+  //   double currentDist;
+  //   if (DriverStation.getAlliance().orElse(Constants.backupAlliance) == Alliance.Red) {
+  //     for (int i = 0; i < reefPosListBlue.length; i++) {
+  //       Pose2d pos = FlippingUtil.flipFieldPose(reefPosListBlue[i]);
+  //       currentDist =
+  //           Math.sqrt(Math.pow(currentX - pos.getX(), 2) + Math.pow(currentY - pos.getY(), 2));
+  //       if (currentDist < 0.05) {
+  //         return true;
+  //       }
+  //     }
+  //   } else {
+  //     for (Pose2d pos : reefPosListBlue) {
+  //       currentDist = Math.pow(currentX - pos.getX(), 2) + Math.pow(currentY - pos.getY(), 2);
+  //       if (currentDist < 0.05) {
+  //         return true;
+  //       }
+  //     }
+  //   }
+  //   return false;
+  // }
 
   public Command goToPosAlliance(Pose2d pose) {
     return new DeferredCommand(
