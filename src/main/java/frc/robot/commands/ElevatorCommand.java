@@ -15,6 +15,6 @@ public class ElevatorCommand extends Command {
   // Returns true when the command should end.
   @Override
   public boolean isFinished() {
-    return (Math.abs(m_Elevator.getPosition() - m_setpoint) < 1);
+    return (Math.abs(m_Elevator.getPosition() - m_setpoint) < 0.5);
   }
 }

@@ -69,7 +69,6 @@ public class RobotContainer {
   private final Elevator elevator;
   private final Algae algae;
   private final Coral coral;
-  private boolean override;
 
   @SuppressWarnings("unused")
   private final Vision vision;
@@ -371,11 +370,6 @@ public class RobotContainer {
                 .andThen(new ElevatorCommand(elevator, Constants.Elevator.L4))
                 .andThen(
                     mled.runPattern(LEDPattern.solid(mled.getColor()).blink(Seconds.of(0.45)))));
-
-    james1
-        .button(3)
-        .onTrue(new InstantCommand(() -> override = true))
-        .onFalse(new InstantCommand(() -> override = false));
 
     // // Bring arms up
     // controller
