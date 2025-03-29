@@ -20,8 +20,8 @@
         "y": 5.2325
       },
       "prevControl": {
-        "x": 5.38398565692995,
-        "y": 6.195808625875875
+        "x": 5.565320512820513,
+        "y": 6.491602564102565
       },
       "nextControl": null,
       "isLocked": false,
@@ -60,7 +60,7 @@
   ],
   "globalConstraints": {
     "maxVelocity": 4.5,
-    "maxAcceleration": 2.9,
+    "maxAcceleration": 2.4,
     "maxAngularVelocity": 540.0,
     "maxAngularAcceleration": 360.0,
     "nominalVoltage": 12.0,

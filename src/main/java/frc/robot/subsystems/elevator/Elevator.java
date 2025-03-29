@@ -30,6 +30,14 @@ public class Elevator extends SubsystemBase {
     mElevator.goDown();
   }
 
+  public void setTargetVelocity() {
+    mElevator.setTargetVelocity();
+  }
+
+  public boolean getLimitState() {
+    return mElevator.getLimitState();
+  }
+
   public double getPosition() {
     return mElevator.getPosition();
   }

@@ -17,6 +17,12 @@ public interface ElevatorIO {
     return 0;
   }
 
+  public default boolean getLimitState() {
+    return true;
+  }
+
+  public default void setTargetVelocity() {}
+
   public default void setTargetPosition(double setpoint) {}
 
   public default void setVoltage(double voltage) {}

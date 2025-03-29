@@ -2,19 +2,24 @@ package frc.robot.subsystems.elevator;
 
 import com.ctre.phoenix6.configs.TalonFXConfiguration;
 import com.ctre.phoenix6.controls.Follower;
+import com.ctre.phoenix6.controls.MotionMagicVelocityVoltage;
 import com.ctre.phoenix6.controls.MotionMagicVoltage;
 import com.ctre.phoenix6.hardware.TalonFX;
 import com.ctre.phoenix6.signals.NeutralModeValue;
+import edu.wpi.first.wpilibj.DigitalInput;
 import frc.robot.Constants;
 
 public class ElevatorIOTalon implements ElevatorIO {
 
   private final TalonFX elevatorMotorLeft;
   private final TalonFX elevatorMotorRight;
+  private final DigitalInput limitSwitch;
 
   public ElevatorIOTalon() {
     elevatorMotorLeft = new TalonFX(Constants.Elevator.elevatorLeft);
     elevatorMotorRight = new TalonFX(Constants.Elevator.elevatorRight);
+
+    limitSwitch = new DigitalInput(5);
 
     var elevatorMotorLeftConfig = new TalonFXConfiguration();
 
@@ -50,17 +55,24 @@ public class ElevatorIOTalon implements ElevatorIO {
 
   public void goUp() {
     elevatorMotorLeft.set(0.1);
-    elevatorMotorRight.set(-0.1);
   }
 
   public void goDown() {
     elevatorMotorLeft.set(-0.1);
-    elevatorMotorRight.set(0.1);
   }
 
   public void setTargetPosition(double mSetpoint) {
     final MotionMagicVoltage m_request = new MotionMagicVoltage(0.0);
     elevatorMotorLeft.setControl(m_request.withPosition(mSetpoint));
+  }
+
+  public void setTargetVelocity() {
+    final MotionMagicVelocityVoltage m_request = new MotionMagicVelocityVoltage(-0.1);
+    elevatorMotorLeft.setControl(m_request);
+  }
+
+  public boolean getLimitState() {
+    return !limitSwitch.get();
   }
 
   public void applyVoltage(double volts) {
@@ -69,7 +81,6 @@ public class ElevatorIOTalon implements ElevatorIO {
 
   public void stop() {
     elevatorMotorLeft.stopMotor();
-    elevatorMotorRight.stopMotor();
   }
 
   public double getPosition() {
@@ -85,5 +96,6 @@ public class ElevatorIOTalon implements ElevatorIO {
 
   public void resetEncoder() {
     elevatorMotorLeft.setPosition(0);
+    elevatorMotorRight.setPosition(0);
   }
 }

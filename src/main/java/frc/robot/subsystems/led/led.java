@@ -68,8 +68,11 @@ public class led extends SubsystemBase {
   public Command runDefaultPattern() {
     return run(
         () -> {
-          LEDPattern.gradient(GradientType.kDiscontinuous, Color.kPurple, Color.kDarkCyan)
-              .scrollAtRelativeSpeed(Percent.per(Second).of(25));
+          LEDPattern pattern =
+              LEDPattern.gradient(GradientType.kDiscontinuous, Color.kPurple, Color.kDarkCyan)
+                  .scrollAtRelativeSpeed(Percent.per(Second).of(25));
+
+          pattern.applyTo(m_ledBuffer);
         });
   }
 }

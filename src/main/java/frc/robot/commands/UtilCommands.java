@@ -121,6 +121,13 @@ public class UtilCommands {
                         })));
   }
 
+  public static Command rezeroElevator(Elevator elevator) {
+    return Commands.runOnce(() -> elevator.setTargetVelocity(), elevator)
+        .andThen(new ElevatorLimitSwitchCommand(elevator))
+        .andThen(Commands.runOnce(() -> elevator.resetEncoders(), elevator))
+        .andThen(Commands.runOnce(() -> elevator.setPosition(Constants.Elevator.intake), elevator));
+  }
+
   public static Command goToL3(Elevator elevator) {
     return Commands.runOnce(() -> elevator.setPosition(Constants.Elevator.L3), elevator);
   }

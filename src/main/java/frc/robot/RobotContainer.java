@@ -232,20 +232,20 @@ public class RobotContainer {
                     drive)
                 .ignoringDisable(true));
     // // Manually bring elevator up
-    // controller.povUp().whileTrue(UtilCommands.runUp(elevator));
+    // controller.povUp().whileTrue(Commands.runEnd(() -> elevator., () -> , elevator));
     // // Manually bring elevator down
     // controller.povDown().whileTrue(UtilCommands.runDown(elevator));
 
     // Manually pivot algae down
     controller
         .L1()
-        .whileTrue(Commands.runEnd(() -> algae.setPivotSpeed(0.3), () -> algae.stopPivot(), algae));
+        .whileTrue(Commands.runEnd(() -> algae.setPivotSpeed(0.7), () -> algae.stopPivot(), algae));
 
     // Manually pivot algae up
     controller
         .R1()
         .whileTrue(
-            Commands.runEnd(() -> algae.setPivotSpeed(-0.3), () -> algae.stopPivot(), algae));
+            Commands.runEnd(() -> algae.setPivotSpeed(-0.7), () -> algae.stopPivot(), algae));
 
     controller
         .R2()
