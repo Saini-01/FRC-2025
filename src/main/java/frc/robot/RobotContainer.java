@@ -99,12 +99,11 @@ public class RobotContainer {
                 new ModuleIOSpark(0),
                 new ModuleIOSpark(1),
                 new ModuleIOSpark(2),
-                new ModuleIOSpark(3)
-                // new ModuleIOSim(),
-                // new ModuleIOSim(),
-                // new ModuleIOSim(),
-                // new ModuleIOSim()
-                );
+                new ModuleIOSpark(3));
+        // new ModuleIOSim(),
+        // new ModuleIOSim(),
+        // new ModuleIOSim(),
+        // new ModuleIOSim());
 
         vision =
             new Vision(
@@ -307,55 +306,57 @@ public class RobotContainer {
         .button(16)
         .whileTrue(
             UtilCommands.intakeCoral(coral)
-                .andThen(
+                .alongWith(
                     mled.runPattern(
-                        LEDPattern.solid(Color.kOrange).blink(Time.ofBaseUnits(0.5, Seconds)))));
+                        LEDPattern.solid(Color.kWhite).blink(Time.ofBaseUnits(0.5, Seconds)))));
 
     james2
         .button(17)
         .whileTrue(
-            Commands.runOnce(() -> elevator.setPosition(Constants.Elevator.intake), elevator));
+            Commands.runOnce(() -> elevator.setPosition(Constants.Elevator.intake), elevator))
+        .onTrue(mled.runDefaultPattern());
 
     james1
         .button(7)
         .whileTrue(
-            Commands.runOnce(() -> elevator.setPosition(Constants.Elevator.processor), elevator));
+            Commands.runOnce(() -> elevator.setPosition(Constants.Elevator.processor), elevator))
+        .onTrue(mled.runPattern(LEDPattern.solid(Color.kGreen).blink(Seconds.of(0.45))));
+
     james1
         .button(9)
-        .whileTrue(
-            UtilCommands.runToSetpoint(elevator, coral, Constants.Elevator.L2)
-                .alongWith(
-                    mled.runElevatorPattern(() -> elevator.getPosition() / Constants.Elevator.L2))
+        .whileTrue(UtilCommands.runToSetpoint(elevator, coral, Constants.Elevator.L2))
+        .onTrue(
+            mled.runElevatorPattern(
+                    () -> elevator.getPosition() / Constants.Elevator.L2, Color.kYellow)
                 .andThen(new ElevatorCommand(elevator, Constants.Elevator.L2))
-                .andThen(
-                    mled.runPattern(LEDPattern.solid(mled.getColor()).blink(Seconds.of(0.45)))));
+                .andThen(mled.runPattern(LEDPattern.solid(Color.kYellow).blink(Seconds.of(0.45)))));
 
     james2
         .button(4)
         .whileTrue(
-            Commands.runOnce(() -> elevator.setPosition(Constants.Elevator.algae1), elevator)
-                .alongWith(
-                    mled.runElevatorPattern(
-                        () -> elevator.getPosition() / Constants.Elevator.algae1))
+            Commands.runOnce(() -> elevator.setPosition(Constants.Elevator.algae1), elevator))
+        .onTrue(
+            mled.runElevatorPattern(
+                    () -> elevator.getPosition() / Constants.Elevator.algae1, Color.kGreen)
                 .andThen(new ElevatorCommand(elevator, Constants.Elevator.algae1))
-                .andThen(
-                    mled.runPattern(LEDPattern.solid(mled.getColor()).blink(Seconds.of(0.45)))));
+                .andThen(mled.runPattern(LEDPattern.solid(Color.kGreen).blink(Seconds.of(0.45)))));
+
     james1
         .button(19)
-        .whileTrue(
-            UtilCommands.runToSetpoint(elevator, coral, Constants.Elevator.L3)
-                .alongWith(
-                    mled.runElevatorPattern(() -> elevator.getPosition() / Constants.Elevator.L3))
+        .whileTrue(UtilCommands.runToSetpoint(elevator, coral, Constants.Elevator.L3))
+        .onTrue(
+            mled.runElevatorPattern(
+                    () -> elevator.getPosition() / Constants.Elevator.L3, Color.kOrange)
                 .andThen(new ElevatorCommand(elevator, Constants.Elevator.L3))
-                .andThen(
-                    mled.runPattern(LEDPattern.solid(mled.getColor()).blink(Seconds.of(0.45)))));
+                .andThen(mled.runPattern(LEDPattern.solid(Color.kOrange).blink(Seconds.of(0.45)))));
+
     james1
         .button(22)
         .whileTrue(
-            Commands.runOnce(() -> elevator.setPosition(Constants.Elevator.algae2), elevator)
-                .alongWith(
-                    mled.runElevatorPattern(
-                        () -> elevator.getPosition() / Constants.Elevator.algae2))
+            Commands.runOnce(() -> elevator.setPosition(Constants.Elevator.algae2), elevator))
+        .onTrue(
+            mled.runElevatorPattern(
+                    () -> elevator.getPosition() / Constants.Elevator.algae2, Color.kGreen)
                 .andThen(new ElevatorCommand(elevator, Constants.Elevator.algae2))
                 .andThen(
                     mled.runPattern(LEDPattern.solid(mled.getColor()).blink(Seconds.of(0.45)))));
@@ -363,10 +364,10 @@ public class RobotContainer {
     //
     james1
         .button(8)
-        .whileTrue(
-            UtilCommands.runToSetpoint(elevator, coral, Constants.Elevator.L4)
-                .alongWith(
-                    mled.runElevatorPattern(() -> elevator.getPosition() / Constants.Elevator.L4))
+        .whileTrue(UtilCommands.runToSetpoint(elevator, coral, Constants.Elevator.L4))
+        .onTrue(
+            mled.runElevatorPattern(
+                    () -> elevator.getPosition() / Constants.Elevator.L4, Color.kRed)
                 .andThen(new ElevatorCommand(elevator, Constants.Elevator.L4))
                 .andThen(
                     mled.runPattern(LEDPattern.solid(mled.getColor()).blink(Seconds.of(0.45)))));

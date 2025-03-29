@@ -3,13 +3,13 @@
   "waypoints": [
     {
       "anchor": {
-        "x": 5.8489014802582995,
-        "y": 4.237528283624111
+        "x": 5.761410256410255,
+        "y": 4.272692307692307
       },
       "prevControl": null,
       "nextControl": {
-        "x": 5.944052331079284,
-        "y": 4.468712875645385
+        "x": 5.85656110723124,
+        "y": 4.503876899713581
       },
       "isLocked": false,
       "linkedName": "Reef H"
@@ -50,7 +50,7 @@
   "eventMarkers": [],
   "globalConstraints": {
     "maxVelocity": 4.5,
-    "maxAcceleration": 2.4,
+    "maxAcceleration": 2.9,
     "maxAngularVelocity": 540.0,
     "maxAngularAcceleration": 360.0,
     "nominalVoltage": 12.0,

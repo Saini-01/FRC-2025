@@ -17,9 +17,9 @@ public class led extends SubsystemBase {
 
   AddressableLED m_led = new AddressableLED(3);
 
-  AddressableLEDBuffer m_ledBuffer = new AddressableLEDBuffer(114);
-  AddressableLEDBufferView m_left = m_ledBuffer.createView(0, 1);
-  AddressableLEDBufferView m_right = m_ledBuffer.createView(2, 3);
+  AddressableLEDBuffer m_ledBuffer = new AddressableLEDBuffer(55);
+  AddressableLEDBufferView m_left = m_ledBuffer.createView(0, 26);
+  AddressableLEDBufferView m_right = m_ledBuffer.createView(27, 54);
 
   private Color currentColor = Color.kWhite;
 
@@ -30,10 +30,9 @@ public class led extends SubsystemBase {
     m_led.setData(m_ledBuffer);
     m_led.start();
 
-    setDefaultCommand(
-        runPattern(
-            LEDPattern.gradient(GradientType.kDiscontinuous, Color.kPurple, Color.kDarkCyan)
-                .scrollAtRelativeSpeed(Percent.per(Second).of(10))));
+    runPattern(
+        LEDPattern.gradient(GradientType.kDiscontinuous, Color.kPurple, Color.kDarkCyan)
+            .scrollAtRelativeSpeed(Percent.per(Second).of(10)));
   }
 
   public Command runPattern(LEDPattern pattern) {
@@ -56,13 +55,21 @@ public class led extends SubsystemBase {
     return currentColor;
   }
 
-  public Command runElevatorPattern(DoubleSupplier progressSupplier) {
-    LEDPattern basePattern = LEDPattern.solid(Color.kWhite);
+  public Command runElevatorPattern(DoubleSupplier progressSupplier, Color color) {
+    LEDPattern basePattern = LEDPattern.solid(color);
     LEDPattern pattern = basePattern.mask(LEDPattern.progressMaskLayer(progressSupplier));
     return run(
         () -> {
           pattern.applyTo(m_left);
           pattern.applyTo(m_right);
+        });
+  }
+
+  public Command runDefaultPattern() {
+    return run(
+        () -> {
+          LEDPattern.gradient(GradientType.kDiscontinuous, Color.kPurple, Color.kDarkCyan)
+              .scrollAtRelativeSpeed(Percent.per(Second).of(25));
         });
   }
 }

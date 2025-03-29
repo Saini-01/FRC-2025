@@ -3,25 +3,25 @@
   "waypoints": [
     {
       "anchor": {
-        "x": 1.5299999999999994,
-        "y": 0.7740384615384619
+        "x": 1.5755113636363638,
+        "y": 0.6895028409090912
       },
       "prevControl": null,
       "nextControl": {
-        "x": 3.300138157894736,
-        "y": 2.90427201417004
+        "x": 3.345649521531101,
+        "y": 2.8197363935406696
       },
       "isLocked": false,
       "linkedName": "RCS"
     },
     {
       "anchor": {
-        "x": 3.790192307692307,
-        "y": 5.139615384615385
+        "x": 3.5997443181818185,
+        "y": 5.017173295454545
       },
       "prevControl": {
-        "x": 1.912612544978333,
-        "y": 5.1613339168806265
+        "x": 1.7221645554678446,
+        "y": 5.0388918277197865
       },
       "nextControl": null,
       "isLocked": false,
@@ -34,7 +34,7 @@
   "eventMarkers": [],
   "globalConstraints": {
     "maxVelocity": 4.5,
-    "maxAcceleration": 2.4,
+    "maxAcceleration": 2.9,
     "maxAngularVelocity": 540.0,
     "maxAngularAcceleration": 360.0,
     "nominalVoltage": 12.0,

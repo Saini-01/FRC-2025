@@ -3,25 +3,25 @@
   "waypoints": [
     {
       "anchor": {
-        "x": 5.2637332477045495,
-        "y": 5.143248350056897
+        "x": 5.195198863636364,
+        "y": 5.106917613636363
       },
       "prevControl": null,
       "nextControl": {
-        "x": 2.0222321793284825,
-        "y": 8.70194840904016
+        "x": 1.9536977952602967,
+        "y": 8.665617672619627
       },
       "isLocked": false,
       "linkedName": "Reef I"
     },
     {
       "anchor": {
-        "x": 1.5299999999999994,
-        "y": 0.7740384615384619
+        "x": 1.5755113636363638,
+        "y": 0.6895028409090912
       },
       "prevControl": {
-        "x": 3.0554751808133176,
-        "y": 2.3628590981378066
+        "x": 3.1009865444496816,
+        "y": 2.278323477508436
       },
       "nextControl": null,
       "isLocked": false,
@@ -34,7 +34,7 @@
   "eventMarkers": [],
   "globalConstraints": {
     "maxVelocity": 4.5,
-    "maxAcceleration": 2.4,
+    "maxAcceleration": 2.9,
     "maxAngularVelocity": 540.0,
     "maxAngularAcceleration": 360.0,
     "nominalVoltage": 12.0,

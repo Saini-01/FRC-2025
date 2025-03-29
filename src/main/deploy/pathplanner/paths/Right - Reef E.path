@@ -8,20 +8,20 @@
       },
       "prevControl": null,
       "nextControl": {
-        "x": 6.445070401100625,
-        "y": 2.0218446485490835
+        "x": 5.555,
+        "y": 1.8576923076923073
       },
       "isLocked": false,
       "linkedName": "Right Start Point"
     },
     {
       "anchor": {
-        "x": 5.079923010525073,
-        "y": 2.7986910049252334
+        "x": 5.085511363636364,
+        "y": 2.8932244318181812
       },
       "prevControl": {
-        "x": 5.956384409745169,
-        "y": 2.4765775087745845
+        "x": 5.405447261072261,
+        "y": 2.33591673951049
       },
       "nextControl": null,
       "isLocked": false,
@@ -29,12 +29,38 @@
     }
   ],
   "rotationTargets": [],
-  "constraintZones": [],
+  "constraintZones": [
+    {
+      "name": "Constraints Zone",
+      "minWaypointRelativePos": 0.6644518272425181,
+      "maxWaypointRelativePos": 1.0,
+      "constraints": {
+        "maxVelocity": 2.5,
+        "maxAcceleration": 1.5,
+        "maxAngularVelocity": 540.0,
+        "maxAngularAcceleration": 360.0,
+        "nominalVoltage": 12.0,
+        "unlimited": false
+      }
+    }
+  ],
   "pointTowardsZones": [],
-  "eventMarkers": [],
+  "eventMarkers": [
+    {
+      "name": "movetoL4",
+      "waypointRelativePos": 0.5758582502768539,
+      "endWaypointRelativePos": null,
+      "command": {
+        "type": "named",
+        "data": {
+          "name": "movetoL4"
+        }
+      }
+    }
+  ],
   "globalConstraints": {
     "maxVelocity": 4.5,
-    "maxAcceleration": 2.4,
+    "maxAcceleration": 2.9,
     "maxAngularVelocity": 540.0,
     "maxAngularAcceleration": 360.0,
     "nominalVoltage": 12.0,

@@ -53,7 +53,7 @@ public final class Constants {
     public static final double L1 = 5.0; // TODO: tune L1 value
     public static final double L2 = 20.5;
     public static final double L3 = 43.25;
-    public static final double L4 = 77.7;
+    public static final double L4 = 77.25;
     public static final double algae2 = 55.0;
     public static final double algae1 = 35.0;
     public static final double intake = 3.08;

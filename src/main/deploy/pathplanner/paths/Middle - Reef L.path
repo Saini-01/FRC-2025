@@ -16,12 +16,12 @@
     },
     {
       "anchor": {
-        "x": 3.790192307692307,
-        "y": 5.139615384615385
+        "x": 3.5997443181818185,
+        "y": 5.017173295454545
       },
       "prevControl": {
-        "x": 4.279210434364485,
-        "y": 6.34538666785238
+        "x": 4.088762444853996,
+        "y": 6.22294457869154
       },
       "nextControl": null,
       "isLocked": false,
@@ -34,7 +34,7 @@
   "eventMarkers": [],
   "globalConstraints": {
     "maxVelocity": 4.5,
-    "maxAcceleration": 2.4,
+    "maxAcceleration": 2.9,
     "maxAngularVelocity": 540.0,
     "maxAngularAcceleration": 360.0,
     "nominalVoltage": 12.0,
