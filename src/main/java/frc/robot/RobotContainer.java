@@ -249,8 +249,8 @@ public class RobotContainer {
 
     controller
         .R2()
-        .onTrue(new InstantCommand(() -> drive.setFieldRelative(false)))
-        .onFalse(new InstantCommand(() -> drive.setFieldRelative(true)));
+        .onTrue(new InstantCommand(() -> drive.setSlowSpeed(true)))
+        .onFalse(new InstantCommand(() -> drive.setSlowSpeed(false)));
 
     james1.button(10).whileTrue(getPath("AutoBuilder AB - Reef A"));
     james2.button(22).whileTrue(getPath("AutoBuilder AB - Reef B"));

@@ -75,6 +75,7 @@ public class DriveCommands {
       DoubleSupplier omegaSupplier) {
     return Commands.run(
         () -> {
+          ChassisSpeeds speeds;
           // Get linear velocity
           Translation2d linearVelocity =
               getLinearVelocityFromJoysticks(xSupplier.getAsDouble(), ySupplier.getAsDouble());
@@ -86,33 +87,31 @@ public class DriveCommands {
           omega = Math.copySign(omega * omega, omega);
 
           // Convert to field relative speeds & send command
-          ChassisSpeeds speeds =
-              new ChassisSpeeds(
-                  linearVelocity.getX() * drive.getMaxLinearSpeedMetersPerSec(),
-                  linearVelocity.getY() * drive.getMaxLinearSpeedMetersPerSec(),
-                  omega * drive.getMaxAngularSpeedRadPerSec());
+          if (drive.getSlowSpeed()) {
+            speeds =
+                new ChassisSpeeds(
+                    linearVelocity.getX() * DriveConstants.slowSpeedMetersPerSec,
+                    linearVelocity.getY() * DriveConstants.slowSpeedMetersPerSec,
+                    omega * drive.getSlowAngularSpeedRadPerSec());
+          } else {
+            speeds =
+                new ChassisSpeeds(
+                    linearVelocity.getX() * drive.getMaxLinearSpeedMetersPerSec(),
+                    linearVelocity.getY() * drive.getMaxLinearSpeedMetersPerSec(),
+                    omega * drive.getMaxAngularSpeedRadPerSec());
+          }
+
           boolean isFlipped =
               DriverStation.getAlliance().isPresent()
                   ? DriverStation.getAlliance().orElse(Constants.backupAlliance) == Alliance.Red
                   : Constants.backupAlliance == Alliance.Red;
 
-          // drive.runVelocity(
-          //     ChassisSpeeds.fromFieldRelativeSpeeds(
-          //         speeds,
-          //         isFlipped
-          //             ? drive.getRotation().plus(new Rotation2d(Math.PI))
-          //             : drive.getRotation()));
-
-          if (drive.getFieldRelative()) {
-            drive.runVelocity(
-                ChassisSpeeds.fromFieldRelativeSpeeds(
-                    speeds,
-                    isFlipped
-                        ? drive.getRotation().plus(new Rotation2d(Math.PI))
-                        : drive.getRotation()));
-          } else {
-            drive.runVelocity(speeds);
-          }
+          drive.runVelocity(
+              ChassisSpeeds.fromFieldRelativeSpeeds(
+                  speeds,
+                  isFlipped
+                      ? drive.getRotation().plus(new Rotation2d(Math.PI))
+                      : drive.getRotation()));
         },
         drive);
   }

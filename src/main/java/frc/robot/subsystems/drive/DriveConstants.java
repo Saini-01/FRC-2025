@@ -22,6 +22,7 @@ import edu.wpi.first.math.util.Units;
 
 public class DriveConstants {
   public static final double maxSpeedMetersPerSec = Units.feetToMeters(14);
+  public static final double slowSpeedMetersPerSec = Units.feetToMeters(2);
   public static final double odometryFrequency = 50.0; // Hz
   public static final double trackWidth = Units.inchesToMeters(25);
   public static final double wheelBase = Units.inchesToMeters(25);

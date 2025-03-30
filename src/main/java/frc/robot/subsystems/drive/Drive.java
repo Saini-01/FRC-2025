@@ -71,7 +71,7 @@ public class Drive extends SubsystemBase {
   //   Constants.Poses.L
   // };
 
-  public boolean fieldRelative = true;
+  public boolean slowSpeed = false;
 
   private final PathConstraints constraints =
       new PathConstraints(1.2, 0.5, Units.degreesToRadians(540), Units.degreesToRadians(360));
@@ -294,12 +294,12 @@ public class Drive extends SubsystemBase {
     return kinematics.toChassisSpeeds(getModuleStates());
   }
 
-  public boolean getFieldRelative() {
-    return fieldRelative;
+  public boolean getSlowSpeed() {
+    return slowSpeed;
   }
 
-  public void setFieldRelative(boolean setter) {
-    fieldRelative = setter;
+  public void setSlowSpeed(boolean setter) {
+    slowSpeed = setter;
   }
 
   /** Returns the position of each module in radians. */
@@ -353,6 +353,10 @@ public class Drive extends SubsystemBase {
   /** Returns the maximum angular speed in radians per sec. */
   public double getMaxAngularSpeedRadPerSec() {
     return maxSpeedMetersPerSec / driveBaseRadius;
+  }
+
+  public double getSlowAngularSpeedRadPerSec() {
+    return slowSpeedMetersPerSec / driveBaseRadius;
   }
 
   // public boolean checkReefPose() {
