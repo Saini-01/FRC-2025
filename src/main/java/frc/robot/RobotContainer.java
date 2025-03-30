@@ -239,13 +239,13 @@ public class RobotContainer {
     // Manually pivot algae down
     controller
         .L1()
-        .whileTrue(Commands.runEnd(() -> algae.setPivotSpeed(0.7), () -> algae.stopPivot(), algae));
+        .whileTrue(Commands.runEnd(() -> algae.setPivotSpeed(0.3), () -> algae.stopPivot(), algae));
 
     // Manually pivot algae up
     controller
         .R1()
         .whileTrue(
-            Commands.runEnd(() -> algae.setPivotSpeed(-0.7), () -> algae.stopPivot(), algae));
+            Commands.runEnd(() -> algae.setPivotSpeed(-0.3), () -> algae.stopPivot(), algae));
 
     controller
         .R2()

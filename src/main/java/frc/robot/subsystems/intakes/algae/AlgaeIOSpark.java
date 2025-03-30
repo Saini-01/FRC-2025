@@ -2,14 +2,14 @@ package frc.robot.subsystems.intakes.algae;
 
 import static frc.robot.util.SparkUtil.*;
 
+import com.ctre.phoenix6.configs.TalonFXConfiguration;
+import com.ctre.phoenix6.hardware.TalonFX;
+import com.ctre.phoenix6.signals.NeutralModeValue;
 import com.revrobotics.spark.SparkBase;
-import com.revrobotics.spark.SparkBase.ControlType;
 import com.revrobotics.spark.SparkBase.PersistMode;
 import com.revrobotics.spark.SparkBase.ResetMode;
-import com.revrobotics.spark.SparkClosedLoopController;
 import com.revrobotics.spark.SparkLowLevel.MotorType;
 import com.revrobotics.spark.SparkMax;
-import com.revrobotics.spark.config.ClosedLoopConfig.FeedbackSensor;
 import com.revrobotics.spark.config.SparkBaseConfig.IdleMode;
 import com.revrobotics.spark.config.SparkMaxConfig;
 import frc.robot.Constants;
@@ -17,13 +17,13 @@ import frc.robot.Constants;
 public class AlgaeIOSpark implements AlgaeIO {
   private final SparkBase algaeMotorLeft;
   private final SparkBase algaeMotorRight;
-  private final SparkBase algaeLiftMotor;
-  private final SparkClosedLoopController algaeLiftMotorController;
+  private final TalonFX algaeLiftMotor;
+  // private final SparkClosedLoopController algaeLiftMotorController;
 
   public AlgaeIOSpark() {
     algaeMotorLeft = new SparkMax(Constants.algaeLeft, MotorType.kBrushless);
     algaeMotorRight = new SparkMax(Constants.algaeRight, MotorType.kBrushless);
-    algaeLiftMotor = new SparkMax(Constants.algaeLift, MotorType.kBrushless);
+    algaeLiftMotor = new TalonFX(Constants.algaeLift);
     var algaeMotorLeftConfig = new SparkMaxConfig();
     algaeMotorLeftConfig.idleMode(IdleMode.kBrake).smartCurrentLimit(30);
     var algaeMotorRightConfig = new SparkMaxConfig();
@@ -45,25 +45,30 @@ public class AlgaeIOSpark implements AlgaeIO {
                 algaeMotorRightConfig,
                 ResetMode.kResetSafeParameters,
                 PersistMode.kPersistParameters));
-    var algaeLiftMotorConfig = new SparkMaxConfig();
-    algaeLiftMotorConfig.idleMode(IdleMode.kBrake);
-    algaeLiftMotorConfig.smartCurrentLimit(40);
-    algaeLiftMotorConfig.closedLoop.pid(0.05, 0.0, 0.0005);
-    algaeLiftMotorConfig.closedLoop.feedbackSensor(FeedbackSensor.kAbsoluteEncoder);
-    tryUntilOk(
-        algaeLiftMotor,
-        5,
-        () ->
-            algaeLiftMotor.configure(
-                algaeLiftMotorConfig,
-                ResetMode.kResetSafeParameters,
-                PersistMode.kPersistParameters));
-    algaeLiftMotorController = algaeLiftMotor.getClosedLoopController();
+
+    var algaeLiftMotorConfig = new TalonFXConfiguration();
+    algaeLiftMotorConfig.CurrentLimits.SupplyCurrentLimitEnable = true;
+    algaeLiftMotorConfig.CurrentLimits.SupplyCurrentLimit = 40;
+    algaeLiftMotorConfig.MotorOutput.NeutralMode = NeutralModeValue.Brake;
+    // var algaeLiftMotorConfig = new SparkMaxConfig();
+    // algaeLiftMotorConfig.idleMode(IdleMode.kBrake);
+    // algaeLiftMotorConfig.smartCurrentLimit(40);
+    // algaeLiftMotorConfig.closedLoop.pid(0.05, 0.0, 0.0005);
+    // algaeLiftMotorConfig.closedLoop.feedbackSensor(FeedbackSensor.kAbsoluteEncoder);
+    // tryUntilOk(
+    //     algaeLiftMotor,
+    //     5,
+    //     () ->
+    //         algaeLiftMotor.configure(
+    //             algaeLiftMotorConfig,
+    //             ResetMode.kResetSafeParameters,
+    //             PersistMode.kPersistParameters));
+    // algaeLiftMotorController = algaeLiftMotor.getClosedLoopController();
   }
 
   @Override
   public void setPivot(double setpoint) {
-    algaeLiftMotorController.setReference(setpoint, ControlType.kPosition);
+    // algaeLiftMotorController.setReference(setpoint, ControlType.kPosition);
   }
 
   @Override
@@ -97,6 +102,6 @@ public class AlgaeIOSpark implements AlgaeIO {
 
   @Override
   public void updateInputs(AlgaeIOInputs inputs) {
-    inputs.position = algaeLiftMotor.getEncoder().getPosition();
+    inputs.position = algaeLiftMotor.getPosition().getValueAsDouble();
   }
 }
