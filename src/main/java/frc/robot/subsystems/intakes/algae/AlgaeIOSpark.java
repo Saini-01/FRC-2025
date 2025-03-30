@@ -4,6 +4,7 @@ import static frc.robot.util.SparkUtil.*;
 
 import com.ctre.phoenix6.configs.TalonFXConfiguration;
 import com.ctre.phoenix6.hardware.TalonFX;
+import com.ctre.phoenix6.signals.InvertedValue;
 import com.ctre.phoenix6.signals.NeutralModeValue;
 import com.revrobotics.spark.SparkBase;
 import com.revrobotics.spark.SparkBase.PersistMode;
@@ -49,6 +50,7 @@ public class AlgaeIOSpark implements AlgaeIO {
     var algaeLiftMotorConfig = new TalonFXConfiguration();
     algaeLiftMotorConfig.CurrentLimits.SupplyCurrentLimitEnable = true;
     algaeLiftMotorConfig.CurrentLimits.SupplyCurrentLimit = 40;
+    algaeLiftMotorConfig.MotorOutput.Inverted = InvertedValue.CounterClockwise_Positive;
     algaeLiftMotorConfig.MotorOutput.NeutralMode = NeutralModeValue.Brake;
     // var algaeLiftMotorConfig = new SparkMaxConfig();
     // algaeLiftMotorConfig.idleMode(IdleMode.kBrake);
