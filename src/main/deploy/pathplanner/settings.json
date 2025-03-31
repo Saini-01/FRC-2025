@@ -14,10 +14,10 @@
     "Submissive"
   ],
   "defaultMaxVel": 4.5,
-  "defaultMaxAccel": 2.7,
+  "defaultMaxAccel": 2.8,
   "defaultMaxAngVel": 540.0,
   "defaultMaxAngAccel": 360.0,
-  "defaultNominalVoltage": 12.0,
+  "defaultNominalVoltage": 11.8,
   "robotMass": 54.4311,
   "robotMOI": 5.2675,
   "robotTrackwidth": 0.546,

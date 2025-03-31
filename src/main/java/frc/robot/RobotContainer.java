@@ -374,152 +374,152 @@ public class RobotContainer {
                 .andThen(
                     mled.runPattern(LEDPattern.solid(mled.getColor()).blink(Seconds.of(0.45)))));
 
-    james1
-        .button(10)
-        .and(james1.button(9))
-        .whileTrue(UtilCommands.autoAlignScoreL2(elevator, coral, "AutoBuilder AB - Reef A"));
-    james2
-        .button(22)
-        .and(james1.button(9))
-        .whileTrue(UtilCommands.autoAlignScoreL2(elevator, coral, "AutoBuilder AB - Reef B"));
-    james1
-        .button(11)
-        .and(james1.button(9))
-        .whileTrue(UtilCommands.autoAlignScoreL2(elevator, coral, "AutoBuilder CD - Reef C"));
-    james1
-        .button(17)
-        .and(james1.button(9))
-        .whileTrue(UtilCommands.autoAlignScoreL2(elevator, coral, "AutoBuilder CD - Reef D"));
-    james1
-        .button(4)
-        .and(james1.button(9))
-        .whileTrue(UtilCommands.autoAlignScoreL2(elevator, coral, "AutoBuilder EF - Reef E"));
-    james1
-        .button(21)
-        .and(james1.button(9))
-        .whileTrue(UtilCommands.autoAlignScoreL2(elevator, coral, "AutoBuilder EF - Reef F"));
-    james1
-        .button(14)
-        .and(james1.button(9))
-        .whileTrue(UtilCommands.autoAlignScoreL2(elevator, coral, "AutoBuilder GH - Reef G"));
-    james1
-        .button(18)
-        .and(james1.button(9))
-        .whileTrue(UtilCommands.autoAlignScoreL2(elevator, coral, "AutoBuilder GH - Reef H"));
-    james2
-        .button(20)
-        .and(james1.button(9))
-        .whileTrue(UtilCommands.autoAlignScoreL2(elevator, coral, "AutoBuilder IJ - Reef I"));
-    james2
-        .button(2)
-        .and(james1.button(9))
-        .whileTrue(UtilCommands.autoAlignScoreL2(elevator, coral, "AutoBuilder IJ - Reef J"));
-    james2
-        .button(13)
-        .and(james1.button(9))
-        .whileTrue(UtilCommands.autoAlignScoreL2(elevator, coral, "AutoBuilder KL - Reef K"));
-    james1
-        .button(5)
-        .and(james1.button(9))
-        .whileTrue(UtilCommands.autoAlignScoreL2(elevator, coral, "AutoBuilder KL - Reef L"));
+    // james1
+    //     .button(10)
+    //     .and(james1.button(9))
+    //     .whileTrue(UtilCommands.autoAlignScoreL2(elevator, coral, "AutoBuilder AB - Reef A"));
+    // james2
+    //     .button(22)
+    //     .and(james1.button(9))
+    //     .whileTrue(UtilCommands.autoAlignScoreL2(elevator, coral, "AutoBuilder AB - Reef B"));
+    // james1
+    //     .button(11)
+    //     .and(james1.button(9))
+    //     .whileTrue(UtilCommands.autoAlignScoreL2(elevator, coral, "AutoBuilder CD - Reef C"));
+    // james1
+    //     .button(17)
+    //     .and(james1.button(9))
+    //     .whileTrue(UtilCommands.autoAlignScoreL2(elevator, coral, "AutoBuilder CD - Reef D"));
+    // james1
+    //     .button(4)
+    //     .and(james1.button(9))
+    //     .whileTrue(UtilCommands.autoAlignScoreL2(elevator, coral, "AutoBuilder EF - Reef E"));
+    // james1
+    //     .button(21)
+    //     .and(james1.button(9))
+    //     .whileTrue(UtilCommands.autoAlignScoreL2(elevator, coral, "AutoBuilder EF - Reef F"));
+    // james1
+    //     .button(14)
+    //     .and(james1.button(9))
+    //     .whileTrue(UtilCommands.autoAlignScoreL2(elevator, coral, "AutoBuilder GH - Reef G"));
+    // james1
+    //     .button(18)
+    //     .and(james1.button(9))
+    //     .whileTrue(UtilCommands.autoAlignScoreL2(elevator, coral, "AutoBuilder GH - Reef H"));
+    // james2
+    //     .button(20)
+    //     .and(james1.button(9))
+    //     .whileTrue(UtilCommands.autoAlignScoreL2(elevator, coral, "AutoBuilder IJ - Reef I"));
+    // james2
+    //     .button(2)
+    //     .and(james1.button(9))
+    //     .whileTrue(UtilCommands.autoAlignScoreL2(elevator, coral, "AutoBuilder IJ - Reef J"));
+    // james2
+    //     .button(13)
+    //     .and(james1.button(9))
+    //     .whileTrue(UtilCommands.autoAlignScoreL2(elevator, coral, "AutoBuilder KL - Reef K"));
+    // james1
+    //     .button(5)
+    //     .and(james1.button(9))
+    //     .whileTrue(UtilCommands.autoAlignScoreL2(elevator, coral, "AutoBuilder KL - Reef L"));
 
-    james1
-        .button(10)
-        .and(james1.button(19))
-        .whileTrue(UtilCommands.autoAlignScoreL3(elevator, coral, "AutoBuilder AB - Reef A"));
-    james2
-        .button(22)
-        .and(james1.button(19))
-        .whileTrue(UtilCommands.autoAlignScoreL3(elevator, coral, "AutoBuilder AB - Reef B"));
-    james1
-        .button(11)
-        .and(james1.button(19))
-        .whileTrue(UtilCommands.autoAlignScoreL3(elevator, coral, "AutoBuilder CD - Reef C"));
-    james1
-        .button(17)
-        .and(james1.button(19))
-        .whileTrue(UtilCommands.autoAlignScoreL3(elevator, coral, "AutoBuilder CD - Reef D"));
-    james1
-        .button(4)
-        .and(james1.button(19))
-        .whileTrue(UtilCommands.autoAlignScoreL3(elevator, coral, "AutoBuilder EF - Reef E"));
-    james1
-        .button(21)
-        .and(james1.button(19))
-        .whileTrue(UtilCommands.autoAlignScoreL3(elevator, coral, "AutoBuilder EF - Reef F"));
-    james1
-        .button(14)
-        .and(james1.button(19))
-        .whileTrue(UtilCommands.autoAlignScoreL3(elevator, coral, "AutoBuilder GH - Reef G"));
-    james1
-        .button(18)
-        .and(james1.button(19))
-        .whileTrue(UtilCommands.autoAlignScoreL3(elevator, coral, "AutoBuilder GH - Reef H"));
-    james2
-        .button(20)
-        .and(james1.button(19))
-        .whileTrue(UtilCommands.autoAlignScoreL3(elevator, coral, "AutoBuilder IJ - Reef I"));
-    james2
-        .button(2)
-        .and(james1.button(19))
-        .whileTrue(UtilCommands.autoAlignScoreL3(elevator, coral, "AutoBuilder IJ - Reef J"));
-    james2
-        .button(13)
-        .and(james1.button(19))
-        .whileTrue(UtilCommands.autoAlignScoreL3(elevator, coral, "AutoBuilder KL - Reef K"));
-    james1
-        .button(5)
-        .and(james1.button(19))
-        .whileTrue(UtilCommands.autoAlignScoreL3(elevator, coral, "AutoBuilder KL - Reef L"));
+    // james1
+    //     .button(10)
+    //     .and(james1.button(19))
+    //     .whileTrue(UtilCommands.autoAlignScoreL3(elevator, coral, "AutoBuilder AB - Reef A"));
+    // james2
+    //     .button(22)
+    //     .and(james1.button(19))
+    //     .whileTrue(UtilCommands.autoAlignScoreL3(elevator, coral, "AutoBuilder AB - Reef B"));
+    // james1
+    //     .button(11)
+    //     .and(james1.button(19))
+    //     .whileTrue(UtilCommands.autoAlignScoreL3(elevator, coral, "AutoBuilder CD - Reef C"));
+    // james1
+    //     .button(17)
+    //     .and(james1.button(19))
+    //     .whileTrue(UtilCommands.autoAlignScoreL3(elevator, coral, "AutoBuilder CD - Reef D"));
+    // james1
+    //     .button(4)
+    //     .and(james1.button(19))
+    //     .whileTrue(UtilCommands.autoAlignScoreL3(elevator, coral, "AutoBuilder EF - Reef E"));
+    // james1
+    //     .button(21)
+    //     .and(james1.button(19))
+    //     .whileTrue(UtilCommands.autoAlignScoreL3(elevator, coral, "AutoBuilder EF - Reef F"));
+    // james1
+    //     .button(14)
+    //     .and(james1.button(19))
+    //     .whileTrue(UtilCommands.autoAlignScoreL3(elevator, coral, "AutoBuilder GH - Reef G"));
+    // james1
+    //     .button(18)
+    //     .and(james1.button(19))
+    //     .whileTrue(UtilCommands.autoAlignScoreL3(elevator, coral, "AutoBuilder GH - Reef H"));
+    // james2
+    //     .button(20)
+    //     .and(james1.button(19))
+    //     .whileTrue(UtilCommands.autoAlignScoreL3(elevator, coral, "AutoBuilder IJ - Reef I"));
+    // james2
+    //     .button(2)
+    //     .and(james1.button(19))
+    //     .whileTrue(UtilCommands.autoAlignScoreL3(elevator, coral, "AutoBuilder IJ - Reef J"));
+    // james2
+    //     .button(13)
+    //     .and(james1.button(19))
+    //     .whileTrue(UtilCommands.autoAlignScoreL3(elevator, coral, "AutoBuilder KL - Reef K"));
+    // james1
+    //     .button(5)
+    //     .and(james1.button(19))
+    //     .whileTrue(UtilCommands.autoAlignScoreL3(elevator, coral, "AutoBuilder KL - Reef L"));
 
-    james1
-        .button(10)
-        .and(james1.button(18))
-        .whileTrue(UtilCommands.autoAlignScoreL4(elevator, coral, "AutoBuilder AB - Reef A"));
-    james2
-        .button(22)
-        .and(james1.button(18))
-        .whileTrue(UtilCommands.autoAlignScoreL4(elevator, coral, "AutoBuilder AB - Reef B"));
-    james1
-        .button(11)
-        .and(james1.button(18))
-        .whileTrue(UtilCommands.autoAlignScoreL4(elevator, coral, "AutoBuilder CD - Reef C"));
-    james1
-        .button(17)
-        .and(james1.button(18))
-        .whileTrue(UtilCommands.autoAlignScoreL4(elevator, coral, "AutoBuilder CD - Reef D"));
-    james1
-        .button(4)
-        .and(james1.button(18))
-        .whileTrue(UtilCommands.autoAlignScoreL4(elevator, coral, "AutoBuilder EF - Reef E"));
-    james1
-        .button(21)
-        .and(james1.button(18))
-        .whileTrue(UtilCommands.autoAlignScoreL4(elevator, coral, "AutoBuilder EF - Reef F"));
-    james1
-        .button(14)
-        .and(james1.button(18))
-        .whileTrue(UtilCommands.autoAlignScoreL4(elevator, coral, "AutoBuilder GH - Reef G"));
-    james1
-        .button(18)
-        .and(james1.button(18))
-        .whileTrue(UtilCommands.autoAlignScoreL4(elevator, coral, "AutoBuilder GH - Reef H"));
-    james2
-        .button(20)
-        .and(james1.button(18))
-        .whileTrue(UtilCommands.autoAlignScoreL4(elevator, coral, "AutoBuilder IJ - Reef I"));
-    james2
-        .button(2)
-        .and(james1.button(18))
-        .whileTrue(UtilCommands.autoAlignScoreL4(elevator, coral, "AutoBuilder IJ - Reef J"));
-    james2
-        .button(13)
-        .and(james1.button(18))
-        .whileTrue(UtilCommands.autoAlignScoreL4(elevator, coral, "AutoBuilder KL - Reef K"));
-    james1
-        .button(5)
-        .and(james1.button(18))
-        .whileTrue(UtilCommands.autoAlignScoreL4(elevator, coral, "AutoBuilder KL - Reef L"));
+    // james1
+    //     .button(10)
+    //     .and(james1.button(18))
+    //     .whileTrue(UtilCommands.autoAlignScoreL4(elevator, coral, "AutoBuilder AB - Reef A"));
+    // james2
+    //     .button(22)
+    //     .and(james1.button(18))
+    //     .whileTrue(UtilCommands.autoAlignScoreL4(elevator, coral, "AutoBuilder AB - Reef B"));
+    // james1
+    //     .button(11)
+    //     .and(james1.button(18))
+    //     .whileTrue(UtilCommands.autoAlignScoreL4(elevator, coral, "AutoBuilder CD - Reef C"));
+    // james1
+    //     .button(17)
+    //     .and(james1.button(18))
+    //     .whileTrue(UtilCommands.autoAlignScoreL4(elevator, coral, "AutoBuilder CD - Reef D"));
+    // james1
+    //     .button(4)
+    //     .and(james1.button(18))
+    //     .whileTrue(UtilCommands.autoAlignScoreL4(elevator, coral, "AutoBuilder EF - Reef E"));
+    // james1
+    //     .button(21)
+    //     .and(james1.button(18))
+    //     .whileTrue(UtilCommands.autoAlignScoreL4(elevator, coral, "AutoBuilder EF - Reef F"));
+    // james1
+    //     .button(14)
+    //     .and(james1.button(18))
+    //     .whileTrue(UtilCommands.autoAlignScoreL4(elevator, coral, "AutoBuilder GH - Reef G"));
+    // james1
+    //     .button(18)
+    //     .and(james1.button(18))
+    //     .whileTrue(UtilCommands.autoAlignScoreL4(elevator, coral, "AutoBuilder GH - Reef H"));
+    // james2
+    //     .button(20)
+    //     .and(james1.button(18))
+    //     .whileTrue(UtilCommands.autoAlignScoreL4(elevator, coral, "AutoBuilder IJ - Reef I"));
+    // james2
+    //     .button(2)
+    //     .and(james1.button(18))
+    //     .whileTrue(UtilCommands.autoAlignScoreL4(elevator, coral, "AutoBuilder IJ - Reef J"));
+    // james2
+    //     .button(13)
+    //     .and(james1.button(18))
+    //     .whileTrue(UtilCommands.autoAlignScoreL4(elevator, coral, "AutoBuilder KL - Reef K"));
+    // james1
+    //     .button(5)
+    //     .and(james1.button(18))
+    //     .whileTrue(UtilCommands.autoAlignScoreL4(elevator, coral, "AutoBuilder KL - Reef L"));
 
     // // Bring arms up
     // controller

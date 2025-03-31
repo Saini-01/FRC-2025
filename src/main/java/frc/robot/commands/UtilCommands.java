@@ -126,7 +126,7 @@ public class UtilCommands {
             .andThen(UtilCommands.runToSetpoint(elevator, coral, Constants.Elevator.L4))
             .andThen(new ElevatorCommand(elevator, Constants.Elevator.L4))
             .andThen(
-                Commands.run(() -> coral.setSpeed(-0.15), coral)
+                Commands.run(() -> coral.setSpeed(-0.60), coral)
                     .raceWith(new CoralLeft(coral))
                     .andThen(
                         () -> {
