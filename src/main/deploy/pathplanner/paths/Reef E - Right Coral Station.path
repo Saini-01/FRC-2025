@@ -9,7 +9,7 @@
       "prevControl": null,
       "nextControl": {
         "x": 5.3345993589743586,
-        "y": 1.7903252476689988
+        "y": 1.790325247668999
       },
       "isLocked": false,
       "linkedName": "Reef E"
@@ -34,7 +34,7 @@
   "eventMarkers": [],
   "globalConstraints": {
     "maxVelocity": 4.5,
-    "maxAcceleration": 2.4,
+    "maxAcceleration": 2.7,
     "maxAngularVelocity": 540.0,
     "maxAngularAcceleration": 360.0,
     "nominalVoltage": 12.0,

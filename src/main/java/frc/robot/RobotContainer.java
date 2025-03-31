@@ -17,11 +17,9 @@ import static edu.wpi.first.units.Units.Seconds;
 
 import com.pathplanner.lib.auto.AutoBuilder;
 import com.pathplanner.lib.auto.NamedCommands;
-import com.pathplanner.lib.path.PathPlannerPath;
 import edu.wpi.first.math.geometry.Pose2d;
 import edu.wpi.first.math.geometry.Rotation2d;
 import edu.wpi.first.units.measure.Time;
-import edu.wpi.first.wpilibj.DriverStation;
 import edu.wpi.first.wpilibj.GenericHID;
 import edu.wpi.first.wpilibj.LEDPattern;
 import edu.wpi.first.wpilibj.XboxController;
@@ -253,22 +251,24 @@ public class RobotContainer {
         .onTrue(new InstantCommand(() -> drive.setSlowSpeed(true)))
         .onFalse(new InstantCommand(() -> drive.setSlowSpeed(false)));
 
-    james1.button(10).whileTrue(getPath("AutoBuilder AB - Reef A"));
-    james2.button(22).whileTrue(getPath("AutoBuilder AB - Reef B"));
-    james1.button(11).whileTrue(getPath("AutoBuilder CD - Reef C"));
-    james1.button(17).whileTrue(getPath("AutoBuilder CD - Reef D"));
-    james1.button(4).whileTrue(getPath("AutoBuilder EF - Reef E"));
-    james1.button(21).whileTrue(getPath("AutoBuilder EF - Reef F"));
-    james1.button(14).whileTrue(getPath("AutoBuilder GH - Reef G"));
-    james1.button(18).whileTrue(getPath("AutoBuilder GH - Reef H"));
-    james2.button(20).whileTrue(getPath("AutoBuilder IJ - Reef I"));
-    james2.button(2).whileTrue(getPath("AutoBuilder IJ - Reef J"));
-    james2.button(13).whileTrue(getPath("AutoBuilder KL - Reef K"));
-    james1.button(5).whileTrue(getPath("AutoBuilder KL - Reef L"));
+    james1.button(10).whileTrue(UtilCommands.getPath("AutoBuilder AB - Reef A"));
+    james2.button(22).whileTrue(UtilCommands.getPath("AutoBuilder AB - Reef B"));
+    james1.button(11).whileTrue(UtilCommands.getPath("AutoBuilder CD - Reef C"));
+    james1.button(17).whileTrue(UtilCommands.getPath("AutoBuilder CD - Reef D"));
+    james1.button(4).whileTrue(UtilCommands.getPath("AutoBuilder EF - Reef E"));
+    james1.button(21).whileTrue(UtilCommands.getPath("AutoBuilder EF - Reef F"));
+    james1.button(14).whileTrue(UtilCommands.getPath("AutoBuilder GH - Reef G"));
+    james1.button(18).whileTrue(UtilCommands.getPath("AutoBuilder GH - Reef H"));
+    james2.button(20).whileTrue(UtilCommands.getPath("AutoBuilder IJ - Reef I"));
+    james2.button(2).whileTrue(UtilCommands.getPath("AutoBuilder IJ - Reef J"));
+    james2.button(13).whileTrue(UtilCommands.getPath("AutoBuilder KL - Reef K"));
+    james1.button(5).whileTrue(UtilCommands.getPath("AutoBuilder KL - Reef L"));
 
     james1.button(20).whileTrue(drive.goToPosAlliance(Constants.Poses.LCS));
     james2.button(10).whileTrue(drive.goToPosAlliance(Constants.Poses.RCS));
     // james.button(14).whileTrue(drive.goToPosAlliance(Constants.Poses.processor));
+
+    james1.button(13).onTrue(new InstantCommand(() -> UtilCommands.toggleOverrideLimitSwitch()));
 
     james2
         .button(14)
@@ -284,6 +284,7 @@ public class RobotContainer {
                     () ->
                         mled.runPattern(
                             LEDPattern.solid(Color.kBlue).blink(Time.ofBaseUnits(0.5, Seconds)))));
+    james2.button(15).and(james2.button(1)).whileTrue(getAutonomousCommand());
 
     // james
     //     .button(17)
@@ -325,7 +326,7 @@ public class RobotContainer {
 
     james1
         .button(9)
-        .whileTrue(UtilCommands.runToSetpoint(elevator, coral, Constants.Elevator.L2))
+        .whileTrue(UtilCommands.getRunToSetpoint(elevator, coral, Constants.Elevator.L2))
         .onTrue(
             mled.runElevatorPattern(
                     () -> elevator.getPosition() / Constants.Elevator.L2, Color.kYellow)
@@ -344,7 +345,7 @@ public class RobotContainer {
 
     james1
         .button(19)
-        .whileTrue(UtilCommands.runToSetpoint(elevator, coral, Constants.Elevator.L3))
+        .whileTrue(UtilCommands.getRunToSetpoint(elevator, coral, Constants.Elevator.L3))
         .onTrue(
             mled.runElevatorPattern(
                     () -> elevator.getPosition() / Constants.Elevator.L3, Color.kOrange)
@@ -365,13 +366,160 @@ public class RobotContainer {
     //
     james1
         .button(8)
-        .whileTrue(UtilCommands.runToSetpoint(elevator, coral, Constants.Elevator.L4))
+        .whileTrue(UtilCommands.getRunToSetpoint(elevator, coral, Constants.Elevator.L4))
         .onTrue(
             mled.runElevatorPattern(
                     () -> elevator.getPosition() / Constants.Elevator.L4, Color.kRed)
                 .andThen(new ElevatorCommand(elevator, Constants.Elevator.L4))
                 .andThen(
                     mled.runPattern(LEDPattern.solid(mled.getColor()).blink(Seconds.of(0.45)))));
+
+    james1
+        .button(10)
+        .and(james1.button(9))
+        .whileTrue(UtilCommands.autoAlignScoreL2(elevator, coral, "AutoBuilder AB - Reef A"));
+    james2
+        .button(22)
+        .and(james1.button(9))
+        .whileTrue(UtilCommands.autoAlignScoreL2(elevator, coral, "AutoBuilder AB - Reef B"));
+    james1
+        .button(11)
+        .and(james1.button(9))
+        .whileTrue(UtilCommands.autoAlignScoreL2(elevator, coral, "AutoBuilder CD - Reef C"));
+    james1
+        .button(17)
+        .and(james1.button(9))
+        .whileTrue(UtilCommands.autoAlignScoreL2(elevator, coral, "AutoBuilder CD - Reef D"));
+    james1
+        .button(4)
+        .and(james1.button(9))
+        .whileTrue(UtilCommands.autoAlignScoreL2(elevator, coral, "AutoBuilder EF - Reef E"));
+    james1
+        .button(21)
+        .and(james1.button(9))
+        .whileTrue(UtilCommands.autoAlignScoreL2(elevator, coral, "AutoBuilder EF - Reef F"));
+    james1
+        .button(14)
+        .and(james1.button(9))
+        .whileTrue(UtilCommands.autoAlignScoreL2(elevator, coral, "AutoBuilder GH - Reef G"));
+    james1
+        .button(18)
+        .and(james1.button(9))
+        .whileTrue(UtilCommands.autoAlignScoreL2(elevator, coral, "AutoBuilder GH - Reef H"));
+    james2
+        .button(20)
+        .and(james1.button(9))
+        .whileTrue(UtilCommands.autoAlignScoreL2(elevator, coral, "AutoBuilder IJ - Reef I"));
+    james2
+        .button(2)
+        .and(james1.button(9))
+        .whileTrue(UtilCommands.autoAlignScoreL2(elevator, coral, "AutoBuilder IJ - Reef J"));
+    james2
+        .button(13)
+        .and(james1.button(9))
+        .whileTrue(UtilCommands.autoAlignScoreL2(elevator, coral, "AutoBuilder KL - Reef K"));
+    james1
+        .button(5)
+        .and(james1.button(9))
+        .whileTrue(UtilCommands.autoAlignScoreL2(elevator, coral, "AutoBuilder KL - Reef L"));
+
+    james1
+        .button(10)
+        .and(james1.button(19))
+        .whileTrue(UtilCommands.autoAlignScoreL3(elevator, coral, "AutoBuilder AB - Reef A"));
+    james2
+        .button(22)
+        .and(james1.button(19))
+        .whileTrue(UtilCommands.autoAlignScoreL3(elevator, coral, "AutoBuilder AB - Reef B"));
+    james1
+        .button(11)
+        .and(james1.button(19))
+        .whileTrue(UtilCommands.autoAlignScoreL3(elevator, coral, "AutoBuilder CD - Reef C"));
+    james1
+        .button(17)
+        .and(james1.button(19))
+        .whileTrue(UtilCommands.autoAlignScoreL3(elevator, coral, "AutoBuilder CD - Reef D"));
+    james1
+        .button(4)
+        .and(james1.button(19))
+        .whileTrue(UtilCommands.autoAlignScoreL3(elevator, coral, "AutoBuilder EF - Reef E"));
+    james1
+        .button(21)
+        .and(james1.button(19))
+        .whileTrue(UtilCommands.autoAlignScoreL3(elevator, coral, "AutoBuilder EF - Reef F"));
+    james1
+        .button(14)
+        .and(james1.button(19))
+        .whileTrue(UtilCommands.autoAlignScoreL3(elevator, coral, "AutoBuilder GH - Reef G"));
+    james1
+        .button(18)
+        .and(james1.button(19))
+        .whileTrue(UtilCommands.autoAlignScoreL3(elevator, coral, "AutoBuilder GH - Reef H"));
+    james2
+        .button(20)
+        .and(james1.button(19))
+        .whileTrue(UtilCommands.autoAlignScoreL3(elevator, coral, "AutoBuilder IJ - Reef I"));
+    james2
+        .button(2)
+        .and(james1.button(19))
+        .whileTrue(UtilCommands.autoAlignScoreL3(elevator, coral, "AutoBuilder IJ - Reef J"));
+    james2
+        .button(13)
+        .and(james1.button(19))
+        .whileTrue(UtilCommands.autoAlignScoreL3(elevator, coral, "AutoBuilder KL - Reef K"));
+    james1
+        .button(5)
+        .and(james1.button(19))
+        .whileTrue(UtilCommands.autoAlignScoreL3(elevator, coral, "AutoBuilder KL - Reef L"));
+
+    james1
+        .button(10)
+        .and(james1.button(18))
+        .whileTrue(UtilCommands.autoAlignScoreL4(elevator, coral, "AutoBuilder AB - Reef A"));
+    james2
+        .button(22)
+        .and(james1.button(18))
+        .whileTrue(UtilCommands.autoAlignScoreL4(elevator, coral, "AutoBuilder AB - Reef B"));
+    james1
+        .button(11)
+        .and(james1.button(18))
+        .whileTrue(UtilCommands.autoAlignScoreL4(elevator, coral, "AutoBuilder CD - Reef C"));
+    james1
+        .button(17)
+        .and(james1.button(18))
+        .whileTrue(UtilCommands.autoAlignScoreL4(elevator, coral, "AutoBuilder CD - Reef D"));
+    james1
+        .button(4)
+        .and(james1.button(18))
+        .whileTrue(UtilCommands.autoAlignScoreL4(elevator, coral, "AutoBuilder EF - Reef E"));
+    james1
+        .button(21)
+        .and(james1.button(18))
+        .whileTrue(UtilCommands.autoAlignScoreL4(elevator, coral, "AutoBuilder EF - Reef F"));
+    james1
+        .button(14)
+        .and(james1.button(18))
+        .whileTrue(UtilCommands.autoAlignScoreL4(elevator, coral, "AutoBuilder GH - Reef G"));
+    james1
+        .button(18)
+        .and(james1.button(18))
+        .whileTrue(UtilCommands.autoAlignScoreL4(elevator, coral, "AutoBuilder GH - Reef H"));
+    james2
+        .button(20)
+        .and(james1.button(18))
+        .whileTrue(UtilCommands.autoAlignScoreL4(elevator, coral, "AutoBuilder IJ - Reef I"));
+    james2
+        .button(2)
+        .and(james1.button(18))
+        .whileTrue(UtilCommands.autoAlignScoreL4(elevator, coral, "AutoBuilder IJ - Reef J"));
+    james2
+        .button(13)
+        .and(james1.button(18))
+        .whileTrue(UtilCommands.autoAlignScoreL4(elevator, coral, "AutoBuilder KL - Reef K"));
+    james1
+        .button(5)
+        .and(james1.button(18))
+        .whileTrue(UtilCommands.autoAlignScoreL4(elevator, coral, "AutoBuilder KL - Reef L"));
 
     // // Bring arms up
     // controller
@@ -494,19 +642,6 @@ public class RobotContainer {
       return new Command() {};
     } else {
       return autoChooser.get();
-    }
-  }
-
-  public Command getPath(String fileName) {
-    try {
-      // Load the path you want to follow using its name in the GUI
-      PathPlannerPath path = PathPlannerPath.fromPathFile(fileName);
-
-      // Create a path following command using AutoBuilder. This will also trigger event markers.
-      return AutoBuilder.followPath(path);
-    } catch (Exception e) {
-      DriverStation.reportError("Big oops: " + e.getMessage(), e.getStackTrace());
-      return Commands.none();
     }
   }
 }

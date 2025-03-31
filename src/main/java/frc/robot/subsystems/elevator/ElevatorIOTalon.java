@@ -19,7 +19,7 @@ public class ElevatorIOTalon implements ElevatorIO {
     elevatorMotorLeft = new TalonFX(Constants.Elevator.elevatorLeft);
     elevatorMotorRight = new TalonFX(Constants.Elevator.elevatorRight);
 
-    limitSwitch = new DigitalInput(5);
+    limitSwitch = new DigitalInput(0);
 
     var elevatorMotorLeftConfig = new TalonFXConfiguration();
 
