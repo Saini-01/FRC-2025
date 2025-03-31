@@ -18,12 +18,14 @@ public class CoralIOSpark implements CoralIO {
   private final SparkBase inOut;
   private final SparkMaxConfig inOutConfig;
   private final DigitalInput limitSwitch;
+  private final DigitalInput limitSwitch1;
 
   private final SparkClosedLoopController coralPID;
 
   public CoralIOSpark() {
 
     limitSwitch = new DigitalInput(7);
+    limitSwitch1 = new DigitalInput(8);
     inOut = new SparkMax(Constants.inOut, MotorType.kBrushless);
     inOutConfig = new SparkMaxConfig();
     inOutConfig.closedLoop.pid(0.5, 0, 0);
@@ -61,7 +63,7 @@ public class CoralIOSpark implements CoralIO {
   }
 
   public boolean getLimitState() {
-    return !limitSwitch.get();
+    return (!limitSwitch.get()) || (!limitSwitch1.get());
   }
 
   public void limitCoral() {
