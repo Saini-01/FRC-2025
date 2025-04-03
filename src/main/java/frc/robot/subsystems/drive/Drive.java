@@ -49,6 +49,7 @@ import edu.wpi.first.wpilibj2.command.SubsystemBase;
 import edu.wpi.first.wpilibj2.command.sysid.SysIdRoutine;
 import frc.robot.Constants;
 import frc.robot.Constants.Mode;
+import frc.robot.commands.UtilCommands;
 import frc.robot.util.LocalADStarAK;
 import java.util.Set;
 import java.util.concurrent.locks.Lock;
@@ -172,6 +173,8 @@ public class Drive extends SubsystemBase {
 
     SmartDashboard.putData("Field", m_field);
     m_field.setRobotPose(getPose());
+
+    SmartDashboard.putBoolean("OverrideLimitSwitch", UtilCommands.getLimitToggleState());
 
     // Log empty setpoint states when disabled
     if (DriverStation.isDisabled()) {

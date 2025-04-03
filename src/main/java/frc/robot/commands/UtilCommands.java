@@ -22,6 +22,10 @@ public class UtilCommands {
     overrideLimitSwitch = !overrideLimitSwitch;
   }
 
+  public static boolean getLimitToggleState() {
+    return overrideLimitSwitch;
+  }
+
   public static Command intakeCoral(Coral coral) {
     return Commands.runEnd(() -> coral.setSpeed(-0.15), () -> coral.stop(), coral)
         .raceWith(new LimitSwitchCommand(coral))
