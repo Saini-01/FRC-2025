@@ -22,10 +22,6 @@ public class UtilCommands {
     overrideLimitSwitch = !overrideLimitSwitch;
   }
 
-  public static boolean getLimitState() {
-    return overrideLimitSwitch;
-  }
-
   public static Command intakeCoral(Coral coral) {
     return Commands.runEnd(() -> coral.setSpeed(-0.15), () -> coral.stop(), coral)
         .raceWith(new LimitSwitchCommand(coral))
@@ -34,7 +30,7 @@ public class UtilCommands {
   }
 
   public static Command getRunToSetpoint(Elevator elevator, Coral coral, double setpoint) {
-    if (getLimitState()) {
+    if (overrideLimitSwitch) {
       return runToSetpoint(elevator, coral, setpoint);
     } else {
       return runToSetpointnoLimitSwitch(elevator, setpoint);
