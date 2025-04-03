@@ -268,7 +268,7 @@ public class RobotContainer {
     james2.button(10).whileTrue(drive.goToPosAlliance(Constants.Poses.RCS));
     // james.button(14).whileTrue(drive.goToPosAlliance(Constants.Poses.processor));
 
-    james1.button(13).onTrue(new InstantCommand(() -> UtilCommands.toggleOverrideLimitSwitch()));
+    james1.button(13).onTrue(Commands.runOnce(() -> UtilCommands.toggleOverrideLimitSwitch()));
 
     james2
         .button(14)
