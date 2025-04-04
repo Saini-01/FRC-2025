@@ -33,14 +33,6 @@ public class UtilCommands {
         .andThen(Commands.runEnd(() -> coral.intakeCoral(), () -> coral.stop(), coral));
   }
 
-  public static Command getRunToSetpoint(Elevator elevator, Coral coral, double setpoint) {
-    if (overrideLimitSwitch) {
-      return runToSetpoint(elevator, coral, setpoint);
-    } else {
-      return runToSetpointnoLimitSwitch(elevator, setpoint);
-    }
-  }
-
   public static Command runToSetpoint(Elevator elevator, Coral coral, double setpoint) {
     return new LimitSwitchCommand(coral)
         .andThen(new WaitCommand(0.1))

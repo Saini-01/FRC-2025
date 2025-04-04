@@ -183,6 +183,15 @@ public class RobotContainer {
     NamedCommands.registerCommand("scoreL4Last", UtilCommands.scoreL4Last(coral, elevator));
   }
 
+  public static Command getRunToSetpoint(Elevator elevator, Coral coral, double setpoint) {
+    // if (UtilCommands.getLimitToggleState()) {
+    //   return UtilCommands.runToSetpoint(elevator, coral, setpoint);
+    // } else {
+    //   return UtilCommands.runToSetpointnoLimitSwitch(elevator, setpoint);
+    // }
+    return UtilCommands.runToSetpoint(elevator, coral, setpoint);
+  }
+
   /**
    * Use this method to define your button->command mappings. Buttons can be created by
    * instantiating a {@link GenericHID} or one of its subclasses ({@link
@@ -302,7 +311,7 @@ public class RobotContainer {
 
     james2
         .button(18)
-        .whileTrue(Commands.runEnd(() -> coral.setSpeed(-0.4), () -> coral.setSpeed(0), coral));
+        .whileTrue(Commands.runEnd(() -> coral.setSpeed(-0.45), () -> coral.setSpeed(0), coral));
 
     james1
         .button(16)
@@ -326,7 +335,7 @@ public class RobotContainer {
 
     james1
         .button(9)
-        .whileTrue(UtilCommands.getRunToSetpoint(elevator, coral, Constants.Elevator.L2))
+        .whileTrue(getRunToSetpoint(elevator, coral, Constants.Elevator.L2))
         .onTrue(
             mled.runElevatorPattern(
                     () -> elevator.getPosition() / Constants.Elevator.L2, Color.kYellow)
@@ -345,7 +354,7 @@ public class RobotContainer {
 
     james1
         .button(19)
-        .whileTrue(UtilCommands.getRunToSetpoint(elevator, coral, Constants.Elevator.L3))
+        .whileTrue(getRunToSetpoint(elevator, coral, Constants.Elevator.L3))
         .onTrue(
             mled.runElevatorPattern(
                     () -> elevator.getPosition() / Constants.Elevator.L3, Color.kOrange)
@@ -366,7 +375,7 @@ public class RobotContainer {
     //
     james1
         .button(8)
-        .whileTrue(UtilCommands.getRunToSetpoint(elevator, coral, Constants.Elevator.L4))
+        .whileTrue(getRunToSetpoint(elevator, coral, Constants.Elevator.L4))
         .onTrue(
             mled.runElevatorPattern(
                     () -> elevator.getPosition() / Constants.Elevator.L4, Color.kRed)
